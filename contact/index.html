@@ -2,483 +2,494 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Contact | Engr. Muhammad Areeb Rizwan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!-- Tailwind Configuration and Custom Styles for Green Theme and Header -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        // Defined colors used in the footer and main content
-                        'gray-50': '#f9fafb',
-                        'gray-100': '#f3f4f6', 
-                        // New colors from the navigation header
-                        'custom-green': '#4caf50', // Primary accent green (Success)
-                        'dark-bg': '#111', // Header background
-                        'text-light': '#e0e0e0', // Header link text
-                        'green-100-light': '#e8f5e9', // Lightest shade for icons
-                        'green-200-light': '#c8e6c9', // For input focus ring
-                    }
-                }
-            }
-        }
-    </script>
+    <meta name="description" content="Get in touch with Engr. Muhammad Areeb Rizwan for projects, collaborations or a conversation. Based in Karachi, Pakistan.">
+    <link rel="canonical" href="https://areebrizwan.com/contact">
+    <meta name="theme-color" content="#111111">
+
+    <link rel="icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://areebrizwan.com/contact">
+    <meta property="og:title" content="Contact | Engr. Muhammad Areeb Rizwan">
+    <meta property="og:description" content="Let's build something great. Send me a message.">
+    <meta property="og:image" content="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://formsubmit.co">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+
     <style>
-        /* Ensures smooth scrolling behavior when clicking the "Back to Top" arrow */
-        html {
-            scroll-behavior: smooth;
+        :root {
+            --green: #4caf50;
+            --green-dark: #3d8b40;
+            --green-soft: rgba(76, 175, 80, 0.1);
+            --dark: #111;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --light: #e0e0e0;
+            --border: #e5e7eb;
+            --bg: #f9fafb;
+            --radius: 16px;
+            --header-h: 60px;
         }
-        
-        /* Set the primary font to Inter (or system sans-serif fallback) */
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        html.lock { overflow: hidden; }
         body {
-            font-family: 'Inter', sans-serif;
-            /* Added padding-top to account for the fixed header */
-            padding-top: 60px;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text); background: var(--bg); line-height: 1.5;
+            padding-top: var(--header-h); overflow-x: hidden; min-height: 100vh;
         }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; }
+        button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+        [hidden] { display: none !important; }
 
-        /* Custom hover effect for the main call to action button */
-        .submit-button {
-            transition: all 300ms ease;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+        @media (min-width: 768px) { .container { padding: 0 32px; } }
+        .green { color: var(--green); }
+        .glow { text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+
+        .skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; background: var(--green); color: #fff; padding: 8px 14px; border-radius: 8px; }
+        .skip-link:focus { top: 8px; }
+
+        /* ---------- Header ---------- */
+        .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: var(--header-h); background: var(--dark); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5); }
+        .nav-content { max-width: 1600px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; }
+        @media (min-width: 768px) { .nav-content { padding: 0 32px; } }
+        .logo { display: flex; align-items: center; min-width: 0; user-select: none; }
+        .logo img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--green); margin-right: 12px; flex-shrink: 0; }
+        .logo span { color: var(--green); font-weight: 700; font-size: 1.125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        @media (min-width: 640px) { .logo span { font-size: 1.25rem; } }
+
+        .desktop-nav { display: none; align-items: center; gap: 40px; }
+        @media (min-width: 1024px) { .desktop-nav { display: flex; } }
+        @media (min-width: 1280px) { .desktop-nav { gap: 64px; } }
+        .nav-links { display: flex; align-items: center; gap: 24px; }
+        .nav-link { color: var(--light); font-size: 1rem; font-weight: 500; display: inline-flex; align-items: center; gap: 4px; transition: color 0.3s, text-shadow 0.3s; }
+        .nav-link:hover, .nav-link:focus-visible, .nav-link.active { color: var(--green); text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+
+        .dropdown { position: relative; }
+        .dropdown-menu {
+            position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%);
+            min-width: 240px; padding: 4px 0; border-radius: 6px; z-index: 1000;
+            background: rgba(0, 0, 0, 0.85); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(76, 175, 80, 0.15);
         }
-        .submit-button:hover {
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-            transform: translateY(-2px);
+        .dropdown-menu a { display: block; padding: 8px 16px; font-size: 0.875rem; color: var(--light); transition: background 0.2s, color 0.2s; }
+        .dropdown-menu a:hover, .dropdown-menu a.active { background: rgba(255, 255, 255, 0.1); color: var(--green); }
+        .dropdown-menu hr { border: 0; border-top: 1px solid #374151; margin: 4px 8px; }
+        .caret { transition: transform 0.2s; }
+        .rotated { transform: rotate(180deg); }
+
+        .socials { display: flex; align-items: center; gap: 16px; }
+        .socials a { color: var(--light); font-size: 1.25rem; transition: color 0.3s; }
+        .socials a:hover { color: var(--green); }
+
+        .menu-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -8px; color: var(--light); font-size: 1.5rem; }
+        .menu-btn:hover { color: var(--green); }
+        @media (min-width: 1024px) { .menu-btn { display: none; } }
+
+        .mobile-menu {
+            position: absolute; top: 100%; left: 0; right: 0;
+            background: rgba(17, 17, 17, 0.97); border-top: 1px solid rgba(76, 175, 80, 0.3);
+            max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h));
+            overflow-y: auto; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); animation: fadeDown 0.2s ease-out;
         }
+        @media (min-width: 1024px) { .mobile-menu { display: none !important; } }
+        @keyframes fadeDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+        .mobile-menu nav { padding: 8px 20px 12px; }
+        .m-link { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 14px 0; color: var(--light); font-size: 1.05rem; font-weight: 500; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+        .m-link:last-child { border-bottom: 0; }
+        .m-link:hover, .m-link.active { color: var(--green); }
+        .m-sub { margin: 4px 0 8px 4px; padding-left: 12px; border-left: 2px solid rgba(76, 175, 80, 0.4); }
+        .m-sub a { display: block; padding: 10px 12px; color: #cfcfcf; font-size: 0.95rem; }
+        .m-sub a:hover, .m-sub a.active { color: var(--green); }
+        .m-socials { display: flex; justify-content: center; gap: 32px; padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .m-socials a { color: var(--light); font-size: 1.25rem; }
+
+        /* ---------- Layout ---------- */
+        .contact { max-width: 1152px; margin: 0 auto; padding: 48px 20px 72px; display: grid; gap: 40px; }
+        @media (min-width: 640px) { .contact { padding: 64px 32px 80px; } }
+        @media (min-width: 1024px) { .contact { grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; } }
+        .contact > * { min-width: 0; }
+
+        /* ---------- Left: info ---------- */
+        .contact h1 { font-size: clamp(2.6rem, 9vw, 3.75rem); font-weight: 800; line-height: 1.05; color: #111827; margin-bottom: 12px; letter-spacing: -0.02em; }
+        .tagline { font-size: clamp(1.6rem, 6vw, 2.25rem); font-weight: 300; color: var(--green); text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); line-height: 1.2; margin-bottom: 24px; }
+        .intro { font-size: 1.1rem; line-height: 1.7; color: #4b5563; margin-bottom: 36px; }
+        .info { list-style: none; display: grid; gap: 22px; }
+        .info li { display: flex; align-items: flex-start; gap: 18px; }
+        .info .ic { flex-shrink: 0; width: 54px; height: 54px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #e8f5e9; color: var(--green); font-size: 1.2rem; box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06); }
+        .info h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 2px; }
+        .info a, .info span { color: #4b5563; word-break: break-word; transition: color 0.2s; }
+        .info a:hover { color: var(--green); }
+
+        .connect { margin-top: 40px; }
+        .connect h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 16px; }
+        .connect h3 span { color: var(--green); text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+        .social-row { display: flex; flex-wrap: wrap; gap: 14px; }
+        .social-row a { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #f3f4f6; font-size: 1.2rem; color: var(--text); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); transition: all 0.3s; }
+        .social-row a:hover, .social-row a:focus-visible { background: var(--green); color: #fff; transform: translateY(-2px); }
+
+        /* ---------- Right: form ---------- */
+        .card { background: #fff; border: 1px solid #f3f4f6; border-radius: 16px; padding: 24px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+        @media (min-width: 640px) { .card { padding: 40px; } }
+        .card h2 { font-size: clamp(1.6rem, 5vw, 1.9rem); font-weight: 700; color: #111827; margin-bottom: 28px; }
+        .field { margin-bottom: 20px; }
+        .field label { display: block; font-size: 0.875rem; font-weight: 600; color: #374151; margin-bottom: 8px; }
+        .field input, .field textarea {
+            width: 100%; padding: 12px 16px; border: 1px solid #d1d5db; border-radius: 12px;
+            font: inherit; font-size: 16px; /* 16px stops iOS zooming in */
+            color: var(--text); background: #fff; outline: none; transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .field textarea { resize: vertical; min-height: 140px; }
+        .field input:focus, .field textarea:focus { border-color: var(--green); box-shadow: 0 0 0 4px #c8e6c9; }
+        .field input::placeholder, .field textarea::placeholder { color: #9ca3af; }
+        .was-validated .field input:invalid, .was-validated .field textarea:invalid { border-color: #ef4444; }
+        .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+
+        .submit { width: 100%; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px; border-radius: 12px; background: #000; color: #fff; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.05em; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); transition: all 0.3s ease; }
+        .submit:hover:not(:disabled) { background: #1f2937; transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1); }
+        .submit:disabled { opacity: 0.7; cursor: wait; }
+        .form-note { margin-top: 14px; font-size: 0.82rem; color: var(--muted); text-align: center; }
+        .form-note a { color: var(--green-dark); text-decoration: underline; }
+
+        /* ---------- Toasts ---------- */
+        .toasts { position: fixed; z-index: 60; right: 20px; bottom: 20px; left: 20px; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; }
+        @media (max-width: 479px) { .toasts { align-items: stretch; } }
+        .toast { max-width: 340px; padding: 12px 16px; border-radius: 12px; background: #111827; color: #fff; font-size: 0.9rem; font-weight: 500; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25); opacity: 0; transform: translateY(8px); transition: opacity 0.3s, transform 0.3s; pointer-events: auto; display: flex; gap: 10px; align-items: flex-start; }
+        @media (max-width: 479px) { .toast { max-width: none; } }
+        .toast.show { opacity: 1; transform: none; }
+        .toast i { margin-top: 2px; }
+        .toast.ok i { color: #4ade80; }
+        .toast.err i { color: #f87171; }
+        .toast a { color: #86efac; text-decoration: underline; }
         
-        /* Custom Text Shadow for the green glow effect (from new header) */
-        .text-shadow-green {
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.8);
-        }
+        .footer { position: relative; background: #f3f4f6; box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.05); padding: 40px 0 24px; color: var(--muted); }
+        .footer::before { content: ''; position: absolute; top: -30px; left: 50%; transform: translateX(-50%); width: 200px; height: 60px; background: var(--bg); border-radius: 0 0 100px 100px; box-shadow: 0 3px 5px rgba(0, 0, 0, 0.05); z-index: 1; }
+        .to-top { position: absolute; top: -20px; left: 50%; transform: translateX(-50%); z-index: 2; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
+        .to-top:hover { transform: translateX(-50%) scale(1.1); }
+        .to-top:hover svg { stroke: var(--green); }
+        .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+        @media (min-width: 1024px) { .footer-inner { flex-direction: row-reverse; justify-content: space-between; } }
+        .footer ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 0.95rem; font-weight: 500; }
+        .footer a:hover { color: var(--green); }
+        .footer small { font-size: 0.95rem; font-weight: 500; }
 
-        /* --- Mobile Responsive Header Styles (from new header) --- */
-        @media (max-width: 640px) {
-            .main-header {
-                height: 110px; 
-            }
-            
-            .nav-content {
-                flex-direction: column;
-                padding: 10px 15px 5px 15px;
-                height: 100%; 
-            }
 
-            .nav-right-wrapper {
-                flex-direction: column; 
-                width: 100%;
-                align-items: center;
-                margin-top: 5px;
-            }
-            
-            .logo {
-                margin-bottom: 5px;
-                font-size: 1.2rem;
-            }
-            
-            .nav-links {
-                display: flex;
-                justify-content: center;
-                width: 100%;
-                margin-bottom: 5px;
-            }
-            
-            .nav-links a {
-                margin: 0 8px;
-                font-size: 0.8rem;
-                padding: 3px 0;
-            }
-
-            .social-icons {
-                justify-content: center;
-                width: 100%;
-            }
-            
-            body {
-                /* Adjust padding for taller mobile header */
-                padding-top: 110px; 
-            }
-        }
-
-        /* --- Footer Bulge Styles --- */
-
-        .footer-bulge {
-            position: relative;
-            background-color: #f3f4ff; /* bg-gray-100 */ 
-            box-shadow: inset 0px 1px 4px 0px rgba(0, 0, 0, 0.1);
-        }
-
-        .footer-bulge::before {
-            content: '';
-            position: absolute;
-            top: -30px; 
-            left: 50%;
-            transform: translateX(-50%);
-            width: 200px; 
-            height: 60px; 
-            background-color: #f9fafb; /* Matches bg-gray-50 */
-            border-radius: 0 0 100px 100px; 
-            box-shadow: 0 3px 5px rgba(0,0,0,0.05); 
-            z-index: 10;
-        }
-
-        .top-button-container {
-            position: absolute;
-            width: 40px; 
-            height: 40px; 
-            left: 50%;
-            top: -20px; 
-            transform: translateX(-50%);
-            cursor: pointer;
-            transition: transform 0.3s ease, color 0.3s ease;
-            z-index: 20; 
-        }
-
-        .top-button-container:hover {
-            transform: scale(1.1) translateX(-50%); 
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
         }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800 antialiased min-h-screen" id="top">
+<body id="top">
+    <a href="#contact-form" class="skip-link">Skip to form</a>
 
-    <!-- Header (Replaced with new dark, responsive, green-accented header) -->
-    <header class="main-header fixed top-0 left-0 w-full h-[60px] bg-dark-bg shadow-lg shadow-black/50 z-50">
-        <div class="nav-content max-w-[1600px] mx-auto flex justify-between items-center px-4 md:px-8 h-full">
-                        <!-- Logo/Name Area - Now includes the image logo followed by the name -->
-            <div class="logo-container text-white select-none flex items-center">
-                
-                <!-- Image Logo -->
-                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" 
-                     alt="Logo A" 
-                     class="w-8 h-8 rounded-full mr-3 shadow-md border-2 border-custom-green"
-                     onerror="this.onerror=null; this.src='https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png'" />
-                     
-                <span class="text-lg sm:text-xl font-bold text-custom-green text-shadow-green">
-                    Areeb Rizwan
-                </span>
-            </div>
-            
-            <!-- RIGHT SIDE GROUP: Navigation Links + Social Icons -->
-            <div class="nav-right-wrapper flex items-center space-x-16">
-                
-                <!-- Nav Links -->
-                <nav class="nav-links flex">
-                    <!-- Updated links to use navigateState -->
-                    <a href="https://areebrizwan.com" id="home-link" onclick="navigateState('center', this.href, 'home-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Home</a>
-                    <a href="https://areebrizwan.com/about" id="about-link" onclick="navigateState('left', this.href, 'about-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">About</a>
-                    <a href="https://areebrizwan.com/portfolio" id="portfolio-link" onclick="navigateState('right', this.href, 'portfolio-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Portfolio</a>
-                    <a href="https://areebrizwan.com/blog" id="blog-link" onclick="navigateState('none', this.href, 'blog-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Blog</a>
-                    <a href="https://areebrizwan.com/contact" id="contact-link" onclick="navigateState('none', this.href, 'contact-link'); return false;" class="link-item text-custom-green text-shadow-green no-underline ml-6 text-base font-medium transition-colors duration-300">Contact</a>
+    <!-- Header -->
+    <header class="site-header" id="main-header">
+        <div class="nav-content">
+            <a href="https://areebrizwan.com" class="logo">
+                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" alt="Areeb Rizwan logo" width="32" height="32">
+                <span class="glow">Areeb Rizwan</span>
+            </a>
+            <div class="desktop-nav">
+                <nav class="nav-links" aria-label="Main">
+                    <a href="https://areebrizwan.com" class="nav-link">Home</a>
+                    <a href="https://areebrizwan.com/about" class="nav-link">About</a>
+                    <div class="dropdown">
+                        <button type="button" id="portfolio-btn" class="nav-link" aria-expanded="false" aria-controls="portfolio-menu" aria-haspopup="true">
+                            Portfolio <i class="fas fa-caret-down caret" aria-hidden="true"></i>
+                        </button>
+                        <div id="portfolio-menu" class="dropdown-menu" role="menu" hidden>
+                            <a href="https://areebrizwan.com/portfolio" role="menuitem"><strong>View All Portfolio</strong></a>
+                            <hr>
+                            <a href="https://areebrizwan.com/portfolio/projects" role="menuitem">Projects</a>
+                            <a href="https://areebrizwan.com/portfolio/professionalexperience" role="menuitem">Professional Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" role="menuitem">Entrepreneurial Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/researches" role="menuitem">Researches</a>
+                            <a href="https://areebrizwan.com/Certifications" role="menuitem">Certifications</a>
+                            <a href="https://areebrizwan.com/portfolio/achievements" role="menuitem">Achievements</a>
+                        </div>
+                    </div>
+                    <a href="https://areebrizwan.com/blog" class="nav-link">Blog</a>
+                    <a href="https://areebrizwan.com/contact" class="nav-link active" aria-current="page">Contact</a>
                 </nav>
-                
-                <!-- Social Icons -->
-                <div class="social-icons flex items-center space-x-4">
-                    <a href="https://www.linkedin.com/in/areebrizwan" aria-label="LinkedIn" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://www.instagram.com/areeb.riz" aria-label="Instagram" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.github.com/AreebRizz" aria-label="GitHub" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.twitter.com/areebrizz" aria-label="Twitter" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-twitter"></i>
-                    </a>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
                 </div>
+            </div>
+            <button type="button" id="menu-btn" class="menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
 
+        <div id="mobile-menu" class="mobile-menu" hidden>
+            <nav aria-label="Mobile">
+                <a href="https://areebrizwan.com" class="m-link">Home</a>
+                <a href="https://areebrizwan.com/about" class="m-link">About</a>
+                <button type="button" id="m-portfolio-btn" class="m-link" aria-expanded="false" aria-controls="m-portfolio-menu">
+                    Portfolio <i class="fas fa-chevron-down caret" aria-hidden="true" style="font-size:.8rem"></i>
+                </button>
+                <div id="m-portfolio-menu" class="m-sub" hidden>
+                    <a href="https://areebrizwan.com/portfolio"><strong>View All Portfolio</strong></a>
+                    <a href="https://areebrizwan.com/portfolio/projects">Projects</a>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience">Professional Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience">Entrepreneurial Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/researches">Researches</a>
+                    <a href="https://areebrizwan.com/Certifications">Certifications</a>
+                    <a href="https://areebrizwan.com/portfolio/achievements">Achievements</a>
+                </div>
+                <a href="https://areebrizwan.com/blog" class="m-link">Blog</a>
+                <a href="https://areebrizwan.com/contact" class="m-link active" aria-current="page">Contact</a>
+            </nav>
+            <div class="m-socials">
+                <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
             </div>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <div class="max-w-6xl mx-auto px-4 sm:px-8 py-16">
-        <div class="flex flex-col lg:flex-row gap-16">
-            <!-- Left Side - Contact Information -->
-            <div class="lg:w-1/2">
-                <h1 class="text-5xl sm:text-6xl font-extrabold mb-4 text-gray-900">Get in Touch</h1>
-                <!-- Green Accent Applied -->
-                <h2 class="text-4xl font-light text-custom-green mb-8 text-shadow-green">Let's build something great.</h2>
-                
-                <p class="text-lg mb-12 text-gray-600">
-                    I'm always interested in new opportunities, collaborations, and conversations. Feel free to reach out if you'd like to discuss a project or say hello. I aim to respond within one business day!
-                </p>
-                
-                <div class="space-y-8">
-                    <!-- Phone -->
-                    <div class="flex items-start">
-                        <!-- Green Accent Applied: bg-amber-100 -> bg-green-100-light -->
-                        <div class="bg-green-100-light p-4 rounded-xl mr-5 shadow-inner">
-                            <!-- Green Accent Applied: text-amber-600 -> text-custom-green -->
-                            <i class="fas fa-phone text-custom-green text-xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-xl mb-1">Phone</h3>
-                            <!-- Green Accent Applied: hover:text-amber-600 -> hover:text-custom-green -->
-                            <p class="text-gray-600 transition-colors hover:text-custom-green">+92 323 8177564</p>
-                        </div>
-                    </div>
-                    
-                    <!-- Email -->
-                    <div class="flex items-start">
-                        <!-- Green Accent Applied: bg-amber-100 -> bg-green-100-light -->
-                        <div class="bg-green-100-light p-4 rounded-xl mr-5 shadow-inner">
-                            <!-- Green Accent Applied: text-amber-600 -> text-custom-green -->
-                            <i class="fas fa-envelope text-custom-green text-xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-xl mb-1">Email</h3>
-                            <!-- Green Accent Applied: hover:text-amber-600 -> hover:text-custom-green -->
-                            <p class="text-gray-600 transition-colors hover:text-custom-green">connect@areebrizwan.com</p>
-                        </div>
-                    </div>
-                    
-                    <!-- Location -->
-                    <div class="flex items-start">
-                        <!-- Green Accent Applied: bg-amber-100 -> bg-green-100-light -->
-                        <div class="bg-green-100-light p-4 rounded-xl mr-5 shadow-inner">
-                            <!-- Green Accent Applied: text-amber-600 -> text-custom-green -->
-                            <i class="fas fa-map-marker-alt text-custom-green text-xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-xl mb-1">Location</h3>
-                            <p class="text-gray-600">Based in Karachi, Pakistan</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Social Media Links -->
-                <div class="mt-12">
-                    <h3 class="font-bold text-xl mb-5 text-gray-800">Let's <span class="text-custom-green font-bold text-shadow-green">Connect!</span></h3>
-                    <div class="flex space-x-4">
-                        <!-- Green Accent Applied: hover:bg-amber-500 -> hover:bg-custom-green -->
-                        <a href="https://www.linkedin.com/in/areebrizwan" class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-full hover:bg-custom-green hover:text-white transition-all duration-300 shadow-md">
-                            <i class="fab fa-linkedin-in text-xl"></i>
-                        </a>
-                        <a href="https://www.twitter.com/areebrizz" class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-full hover:bg-custom-green hover:text-white transition-all duration-300 shadow-md">
-                            <i class="fab fa-twitter text-xl"></i>
-                        </a>
-                        <a href="https://www.github.com/areebrizz" class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-full hover:bg-custom-green hover:text-white transition-all duration-300 shadow-md">
-                            <i class="fab fa-github text-xl"></i>
-                        </a>
-                        <a href="https://www.instagram.com/areeb.riz" class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-full hover:bg-custom-green hover:text-white transition-all duration-300 shadow-md">
-                            <i class="fab fa-instagram text-xl"></i>
-                        </a>
-                    </div>
+    <main class="contact">
+        <!-- Left: contact information -->
+        <section aria-labelledby="contact-title">
+            <h1 id="contact-title">Get in Touch</h1>
+            <p class="tagline">Let's build something great.</p>
+            <p class="intro">I'm always interested in new opportunities, collaborations, and conversations. Feel free to reach out if you'd like to discuss a project or say hello. I aim to respond within one business day!</p>
+
+            <ul class="info">
+                <li>
+                    <span class="ic"><i class="fas fa-phone" aria-hidden="true"></i></span>
+                    <div><h3>Phone</h3><a href="tel:+923238177564">+92 323 8177564</a></div>
+                </li>
+                <li>
+                    <span class="ic"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                    <div><h3>Email</h3><a href="mailto:connect@areebrizwan.com">connect@areebrizwan.com</a></div>
+                </li>
+                <li>
+                    <span class="ic"><i class="fas fa-location-dot" aria-hidden="true"></i></span>
+                    <div><h3>Location</h3><span>Based in Karachi, Pakistan</span></div>
+                </li>
+            </ul>
+
+            <div class="connect">
+                <h3>Let's <span>Connect!</span></h3>
+                <div class="social-row">
+                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                    <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
                 </div>
             </div>
-            
-            <!-- Right Side - Contact Form -->
-            <div class="lg:w-1/2">
-                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-xl border border-gray-100">
-                    <h2 class="text-3xl font-bold mb-8 text-gray-900">Send Me a Message</h2>
-                    <!-- Added id for easy targeting in JavaScript -->
-                    <form id="contact-form" class="space-y-6"> 
-                        <!-- Input field styles updated for better focus state -->
-                        <div class="relative">
-                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Your Name</label>
-                            <!-- Green Accent Applied: focus:ring-amber-200 -> focus:ring-green-200-light, focus:border-amber-500 -> focus:border-custom-green -->
-                            <input type="text" id="name" placeholder="John Doe" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-4 focus:ring-green-200-light focus:border-custom-green outline-none transition-all duration-200" required>
-                        </div>
-                        
-                        <div class="relative">
-                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Your Email</label>
-                            <!-- Green Accent Applied -->
-                            <input type="email" id="email" placeholder="you@example.com" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-4 focus:ring-green-200-light focus:border-custom-green outline-none transition-all duration-200" required>
-                        </div>
-                        
-                        <div class="relative">
-                            <label for="subject" class="block text-sm font-semibold text-gray-700 mb-2">Subject</label>
-                            <!-- Green Accent Applied -->
-                            <input type="text" id="subject" placeholder="Project Inquiry or Collaboration" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-4 focus:ring-green-200-light focus:border-custom-green outline-none transition-all duration-200" required>
-                        </div>
-                        
-                        <div class="relative">
-                            <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">Your Message</label>
-                            <!-- Green Accent Applied -->
-                            <textarea id="message" rows="5" placeholder="Tell me about your project or idea..." class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-4 focus:ring-green-200-light focus:border-custom-green outline-none transition-all duration-200" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="submit-button w-full bg-black text-white py-4 rounded-xl font-bold tracking-wider hover:bg-gray-800 transition-all duration-300 flex items-center justify-center text-lg">
-                            <i class="fas fa-paper-plane mr-3"></i> SEND MESSAGE
-                        </button>
-                    </form>
+        </section>
+
+        <!-- Right: contact form (sends real email through FormSubmit, free) -->
+        <section class="card" aria-labelledby="form-title">
+            <h2 id="form-title">Send Me a Message</h2>
+            <form id="contact-form" action="https://formsubmit.co/connect@areebrizwan.com" method="POST" novalidate>
+                <div class="field">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" maxlength="100" required>
                 </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Toast Notification Container (Used instead of alert()) -->
-    <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2">
-        <!-- Toast messages will be injected here -->
-    </div>
-
-    <!-- Sculpted Footer -->
-    <footer id="footer" role="contentinfo" class="footer-bulge text-gray-600 text-base pt-10 pb-6 relative mt-16">
-        <div class="max-w-screen-xl mx-auto px-5">
-
-            <!-- Arrow Container (Integrated into the bulge) -->
-            <a href="#top" class="top-button-container flex items-center justify-center" aria-label="Back to top">
-                <!-- SVG stroke color is light gray, but hover is dark gray (standard) -->
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="hover:stroke-custom-green transition duration-300">
-                    <polyline points="18 15 12 9 6 15"></polyline>
-                </svg>
-            </a>
-            
-            <!-- Main footer content: Copyright and Nav -->
-            <div class="flex flex-col lg:flex-row items-center justify-between">
-                
-                <!-- Left Section (Copyright) -->
-                <div class="order-2 lg:order-1 text-center lg:text-left mt-4 lg:mt-0">
-                    <a href="https://areebrizwan.com" class="hover:text-custom-green transition duration-300">
-                        © 2025 Muhammad Areeb Rizwan Siddiqui
-                    </a>
+                <div class="field">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="150" required>
                 </div>
-                
-                <!-- Right Section (Navigation) -->
-                <nav id="nav-footer" class="order-1 lg:order-2">
-                    <ul class="flex flex-wrap justify-center space-x-3 sm:space-x-5 text-sm sm:text-base">
-                        <!-- Updated footer links to use the custom-green hover -->
-                        <li><a href="https://areebrizwan.com" class="hover:text-custom-green transition duration-300 rounded-sm">Home</a></li>
-                        <li><a href="https://areebrizwan.com/about" class="hover:text-custom-green transition duration-300 rounded-sm">About</a></li>
-                        <li><a href="https://areebrizwan.com/portfolio" class="hover:text-custom-green transition duration-300 rounded-sm">Portfolio</a></li>
-                        <li><a href="https://areebrizwan.com/blog" class="hover:text-custom-green transition duration-300 rounded-sm">Blog</a></li>
-                        <li><a href="https://areebrizwan.com/contact" class="hover:text-custom-green transition duration-300 rounded-sm">Contact</a></li>
-                    </ul>
-                </nav>
-            </div>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry or Collaboration" maxlength="150" required>
+                </div>
+                <div class="field">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." maxlength="5000" required></textarea>
+                </div>
+
+                <!-- Spam trap: real people never see or fill this -->
+                <div class="hp" aria-hidden="true">
+                    <label for="_honey">Leave this empty</label>
+                    <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off">
+                </div>
+                <!-- Used only if JavaScript is off (normal page-submit fallback) -->
+                <input type="hidden" name="_next" value="https://areebrizwan.com/contact">
+                <input type="hidden" name="_template" value="table">
+
+                <button type="submit" class="submit" id="submit-btn"><i class="fas fa-paper-plane" aria-hidden="true"></i> <span>SEND MESSAGE</span></button>
+                <p class="form-note">Prefer email? Write to <a href="mailto:connect@areebrizwan.com">connect@areebrizwan.com</a></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Toast notifications -->
+    <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <a href="#top" class="to-top" aria-label="Back to top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+        <div class="container footer-inner">
+            <nav aria-label="Footer">
+                <ul>
+                    <li><a href="https://areebrizwan.com">Home</a></li>
+                    <li><a href="https://areebrizwan.com/about">About</a></li>
+                    <li><a href="https://areebrizwan.com/portfolio">Portfolio</a></li>
+                    <li><a href="https://areebrizwan.com/blog">Blog</a></li>
+                    <li><a href="https://areebrizwan.com/contact">Contact</a></li>
+                </ul>
+            </nav>
+            <small><a href="https://areebrizwan.com">© <span id="footer-year">2026</span> Muhammad Areeb Rizwan Siddiqui</a></small>
         </div>
     </footer>
 
     <script>
-        const navLinks = document.querySelectorAll('.link-item');
-        
-        // --- Custom Toast Notification implementation (Replaces alert()) ---
-        function showToast(message) {
-            const container = document.getElementById('toast-container');
-            if (!container) return;
+    (function () {
+        'use strict';
 
-            // Create the toast element
-            const toast = document.createElement('div');
-            toast.className = 'bg-gray-900 text-white px-4 py-3 rounded-xl shadow-xl transition-opacity duration-300 opacity-0 transform translate-y-2 max-w-xs';
-            toast.innerHTML = `<p class="font-medium text-sm">${message}</p>`;
+        /* ================= Contact form =================
+           Messages are emailed to you for free by FormSubmit (formsubmit.co).
+           After your first test, FormSubmit emails you a random code;
+           replace the email address below with that code to hide your address from spam bots,
+           e.g. 'https://formsubmit.co/ajax/a1b2c3d4e5...' */
+        var FORM_ENDPOINT = 'https://formsubmit.co/ajax/connect@areebrizwan.com';
+        var FALLBACK_EMAIL = 'connect@areebrizwan.com';
 
-            // Append and show
-            container.appendChild(toast);
-            
-            // Trigger transition (must be in the next frame)
-            setTimeout(() => {
-                toast.classList.remove('opacity-0', 'translate-y-2');
-                toast.classList.add('opacity-100', 'translate-y-0');
-            }, 10);
-
-            // Auto-hide after 3 seconds
-            setTimeout(() => {
-                toast.classList.remove('opacity-100', 'translate-y-0');
-                toast.classList.add('opacity-0', 'translate-y-2');
-
-                // Remove from DOM after transition completes
-                toast.addEventListener('transitionend', () => toast.remove());
-            }, 3000);
-        }
-        // --- End Toast Notification implementation ---
-
-
-        /**
-         * Sets the visual active state for a given link ID.
-         * @param {string} linkId - The ID of the link that is currently active.
-         */
-        function setState(linkId) {
-            // Reset all link active states
-            navLinks.forEach(link => {
-                link.classList.remove('active-link', 'text-custom-green', 'text-shadow-green');
-                link.classList.add('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
-            });
-
-            // Set the new active state/link
-            const activeLink = document.getElementById(linkId);
-            if (activeLink) {
-                activeLink.classList.add('active-link', 'text-custom-green', 'text-shadow-green');
-                activeLink.classList.remove('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
-            }
+        var toasts = document.getElementById('toasts');
+        function showToast(text, type, html) {
+            var t = document.createElement('div');
+            t.className = 'toast ' + (type || '');
+            var icon = document.createElement('i');
+            icon.className = 'fas ' + (type === 'ok' ? 'fa-circle-check' : type === 'err' ? 'fa-circle-exclamation' : 'fa-circle-info');
+            icon.setAttribute('aria-hidden', 'true');
+            var p = document.createElement('p');
+            p.textContent = text;
+            if (html) { p.appendChild(document.createTextNode(' ')); p.appendChild(html); }
+            t.appendChild(icon); t.appendChild(p);
+            toasts.appendChild(t);
+            requestAnimationFrame(function () { requestAnimationFrame(function () { t.classList.add('show'); }); });
+            setTimeout(function () {
+                t.classList.remove('show');
+                setTimeout(function () { t.remove(); }, 350);
+            }, type === 'err' ? 8000 : 4500);
         }
 
+        var form = document.getElementById('contact-form');
+        var btn = document.getElementById('submit-btn');
+        var btnLabel = btn.querySelector('span');
+        var btnIcon = btn.querySelector('i');
 
-        /**
-         * Triggers the visual transition via setState, shows a toast, then navigates to the external URL after a delay.
-         * @param {string} targetState - 'left', 'center', 'right', or 'none'. (For logging/context, not used for visuals here).
-         * @param {string} url - The external URL to navigate to.
-         * @param {string} linkId - The ID of the link that was clicked.
-         */
-        function navigateState(targetState, url, linkId) {
-            // 1. Update active link state visually
-            setState(linkId);
-
-            // 2. Show toast notification immediately
-            const linkText = document.getElementById(linkId)?.textContent.trim() || 'another page';
-            showToast(`Navigating to ${linkText}...`);
-            
-            // 3. Wait for the transition/toast to start (300ms) and then navigate
-            if (url) {
-                setTimeout(() => {
-                    console.log(`Redirecting to: ${url}`);
-                    window.location.href = url; 
-                }, 300); // 300ms matches the transition-all duration
-            }
+        function setBusy(busy) {
+            btn.disabled = busy;
+            btnLabel.textContent = busy ? 'SENDING...' : 'SEND MESSAGE';
+            btnIcon.className = busy ? 'fas fa-spinner fa-spin' : 'fas fa-paper-plane';
+        }
+        function mailtoLink() {
+            var a = document.createElement('a');
+            var body = form.message.value + '\n\n— ' + form.name.value + ' (' + form.email.value + ')';
+            a.href = 'mailto:' + FALLBACK_EMAIL + '?subject=' + encodeURIComponent(form.subject.value) + '&body=' + encodeURIComponent(body);
+            a.textContent = 'Send it by email instead.';
+            return a;
         }
 
-        document.addEventListener('DOMContentLoaded', () => {
-            const contactForm = document.getElementById('contact-form');
-            if (contactForm) {
-                contactForm.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    
-                    // Basic validation check
-                    if (!this.checkValidity()) {
-                        showToast('Please fill out all required fields correctly.');
-                        return;
-                    }
-
-                    // 1. Show processing message (Toast for feedback)
-                    const submitButton = this.querySelector('button[type="submit"]');
-                    submitButton.disabled = true;
-                    submitButton.innerHTML = '<i class="fas fa-spinner fa-spin mr-3"></i> SENDING...';
-
-                    showToast('Sending your message, please wait...');
-                    
-                    // 2. Simulate API call delay (1.5 seconds)
-                    setTimeout(() => {
-                        // In a real application, you would handle the server response here.
-                        
-                        // Simulate success
-                        showToast('Message sent successfully! I will respond soon.');
-                        
-                        // Reset the form and button state
-                        contactForm.reset();
-                        submitButton.disabled = false;
-                        submitButton.innerHTML = '<i class="fas fa-paper-plane mr-3"></i> SEND MESSAGE';
-
-                    }, 1500); // Simulated delay
-                });
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            form.classList.add('was-validated');
+            if (!form.checkValidity()) {
+                var bad = form.querySelector(':invalid');
+                if (bad) bad.focus();
+                showToast('Please fill out all fields correctly.', 'err');
+                return;
             }
+            if (form._honey.value) { form.reset(); return; } // bot
 
-
-            // Initialize with 'Contact' active on load
-            window.onload = () => {
-                // Use a slight delay to ensure all DOM elements are registered
-                setTimeout(() => {
-                    // Set 'contact-link' as active since this is the contact page
-                    setState('contact-link'); 
-                }, 50);
+            setBusy(true);
+            var payload = {
+                name: form.name.value.trim(),
+                email: form.email.value.trim(),
+                subject: form.subject.value.trim(),
+                message: form.message.value.trim(),
+                _subject: 'Website message: ' + form.subject.value.trim(),
+                _replyto: form.email.value.trim(),
+                _template: 'table',
+                _honey: ''
             };
+
+            fetch(FORM_ENDPOINT, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+            .then(function (res) { return res.json().catch(function () { return {}; }).then(function (data) { return { ok: res.ok, data: data }; }); })
+            .then(function (r) {
+                if (r.ok && String(r.data.success) === 'true') {
+                    showToast('Message sent! I\'ll get back to you soon.', 'ok');
+                    form.reset();
+                    form.classList.remove('was-validated');
+                } else {
+                    showToast((r.data && r.data.message) ? r.data.message : 'Sorry, the message could not be sent.', 'err', mailtoLink());
+                }
+            })
+            .catch(function () {
+                showToast('Network problem: the message was not sent.', 'err', mailtoLink());
+            })
+            .then(function () { setBusy(false); });
         });
+
+        /* ---------- Desktop dropdown ---------- */
+        var pBtn = document.getElementById('portfolio-btn');
+        var pMenu = document.getElementById('portfolio-menu');
+        function setDropdown(open) {
+            pMenu.hidden = !open;
+            pBtn.setAttribute('aria-expanded', String(open));
+            pBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        pBtn.addEventListener('click', function (e) { e.stopPropagation(); setDropdown(pMenu.hidden); });
+        document.addEventListener('click', function (e) { if (!e.target.closest('.dropdown')) setDropdown(false); });
+
+        /* ---------- Mobile menu ---------- */
+        var mBtn = document.getElementById('menu-btn');
+        var mMenu = document.getElementById('mobile-menu');
+        var mpBtn = document.getElementById('m-portfolio-btn');
+        var mpMenu = document.getElementById('m-portfolio-menu');
+        function setSub(open) {
+            mpMenu.hidden = !open;
+            mpBtn.setAttribute('aria-expanded', String(open));
+            mpBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        function setMenu(open) {
+            mMenu.hidden = !open;
+            mBtn.setAttribute('aria-expanded', String(open));
+            mBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            mBtn.querySelector('i').className = open ? 'fas fa-xmark' : 'fas fa-bars';
+            document.documentElement.classList.toggle('lock', open);
+            if (!open) setSub(false);
+        }
+        mBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(mMenu.hidden); });
+        mpBtn.addEventListener('click', function () { setSub(mpMenu.hidden); });
+        mMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+        document.addEventListener('click', function (e) { if (!mMenu.hidden && !e.target.closest('#main-header')) setMenu(false); });
+        window.addEventListener('resize', function () { if (window.innerWidth >= 1024 && !mMenu.hidden) setMenu(false); });
+        document.addEventListener('keydown', function (e) {
+            if (e.key !== 'Escape') return;
+            setDropdown(false);
+            if (!mMenu.hidden) { setMenu(false); mBtn.focus(); }
+        });
+
+        var y = document.getElementById('footer-year');
+        if (y) y.textContent = new Date().getFullYear();
+    })();
     </script>
 </body>
 </html>
