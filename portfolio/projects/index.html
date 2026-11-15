@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
@@ -130,6 +130,24 @@
         .btn-ghost:hover { background: var(--green); color: #fff; }
         @media (max-width: 479px) { .hero .btn-row .btn { flex: 1 1 100%; } }
 
+        .hero-grid { display: grid; gap: 28px; align-items: center; }
+        @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 48px; } }
+
+        /* Floating photo collage (right of the heading on desktop, a strip on phones) */
+        .floating { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .float-img { border-radius: 14px; overflow: hidden; background: #e5e7eb; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12); border: 3px solid #fff; aspect-ratio: 4 / 3; }
+        .float-img img { width: 100%; height: 100%; object-fit: cover; }
+        @media (min-width: 900px) {
+            .floating { display: block; height: 380px; }
+            .floating::before { content: ''; position: absolute; top: 0; right: 0; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(76, 175, 80, 0.2), transparent 70%); }
+            .float-img { position: absolute; aspect-ratio: auto; animation: float 6s ease-in-out infinite; transition: border-color 0.3s, transform 0.3s; }
+            .float-img:hover { border-color: var(--green); animation-play-state: paused; }
+            .float-img:nth-child(1) { top: 10px; right: 10px; width: 62%; height: 52%; z-index: 1; }
+            .float-img:nth-child(2) { top: 34%; left: 0; width: 52%; height: 42%; z-index: 2; animation-delay: 1.5s; }
+            .float-img:nth-child(3) { bottom: 0; right: 4%; width: 50%; height: 40%; z-index: 3; animation-delay: 3s; }
+        }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+
         .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 36px; }
         @media (min-width: 768px) { .stats { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
         .stat { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 16px 12px; text-align: center; }
@@ -235,8 +253,6 @@
         .tag { padding: 5px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 500; background: var(--green-soft); border: 1px solid rgba(76, 175, 80, 0.2); }
         .pd-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
         .pd-links .btn { padding: 10px 16px; font-size: 0.9rem; }
-        .pd-credit { font-size: 0.72rem; color: var(--muted); margin-bottom: 16px; }
-        .pd-credit a { text-decoration: underline; }
 
         .pd-foot { display: flex; justify-content: space-between; gap: 8px; padding: 10px 16px; padding-bottom: max(10px, env(safe-area-inset-bottom)); border-top: 1px solid var(--border); background: #fff; }
         .pd-nav { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; color: var(--muted); max-width: 48%; }
@@ -340,11 +356,21 @@
 
     <main class="container">
         <section class="hero">
-            <h1>My <span class="green">Projects</span></h1>
-            <p>Things I've built on the shop floor, in the lab and on my laptop: production systems, robots, aircraft, computer vision and engineering tools. Tap any project for the short story behind it.</p>
-            <div class="btn-row">
-                <a href="https://areebrizwan.com/portfolio" class="btn btn-primary"><i class="fas fa-rocket" aria-hidden="true"></i> View Portfolio</a>
-                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-github" aria-hidden="true"></i> GitHub Profile</a>
+            <div class="hero-grid">
+                <div>
+                    <h1>My <span class="green">Projects</span></h1>
+                    <p>Things I've built on the shop floor, in the lab and on my laptop: production systems, robots, aircraft, computer vision and engineering tools. Tap any project for the short story behind it.</p>
+                    <div class="btn-row">
+                        <a href="https://areebrizwan.com/portfolio" class="btn btn-primary"><i class="fas fa-rocket" aria-hidden="true"></i> View Portfolio</a>
+                        <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-github" aria-hidden="true"></i> GitHub Profile</a>
+                    </div>
+                </div>
+                <!-- Swap these three for your own photos any time -->
+                <div class="floating" aria-hidden="true">
+                    <div class="float-img"><img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=700&q=70" alt="" decoding="async" fetchpriority="high"></div>
+                    <div class="float-img"><img src="https://images.unsplash.com/photo-1606206873764-fd15e242df52?auto=format&fit=crop&w=600&q=70" alt="" decoding="async"></div>
+                    <div class="float-img"><img src="https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&fit=crop&w=600&q=70" alt="" decoding="async"></div>
+                </div>
             </div>
         </section>
 
@@ -422,27 +448,23 @@
 
         /* =================================================================
            PROJECTS — edit everything here.
-           img:     thumbnail URL. Commons placeholders use commons(file).
-                    Swap in your own photo URL any time.
-           credit:  photo credit shown in the details window (keep it for
-                    Wikimedia photos — their licences require attribution).
+           u:       Unsplash photo ID used for the thumbnail and popup photo.
+           own:     to use your own photo instead, add  own: 'file.jpg'
+                    (a file in /portfolio/images/) — it overrides u.
            links:   [label, url, icon] buttons shown in the details window.
            ================================================================= */
         var OWN = 'https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/';
-        function commons(file, w) {
-            return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file) + '?width=' + (w || 640);
+        function unsplash(id, w) {
+            return 'https://images.unsplash.com/photo-' + id + '?auto=format&fit=crop&w=' + (w || 640) + '&q=70';
         }
-        function commonsPage(file) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(file); }
-
-        var CATS = { industry: 'Industry & Production', robotics: 'Robotics & Mechanical', software: 'AI & Software' };
 
         var projects = [
             /* ---------------- Industry & Production ---------------- */
             {
                 slug: 'production-mes', cat: 'industry', icon: 'fa-industry',
                 title: 'Production MES', org: 'Master Motor', date: 'Aug 2025 – Jan 2026', status: 'Deployed',
+                u: '1639246473723-5d6946d45878',
                 summary: 'Live tracking of cycle time, downtime, OEE and first-pass yield.',
-                own: 'MMCL.png',
                 overview: 'Production tracking, quality checks and user management weren\'t in one place at Master Motor, so nobody had a live picture of how the line was doing. I built a full-stack Manufacturing Execution System to bring it together.',
                 did: ['Live dashboards for cycle time, downtime, OEE and first-pass yield', 'Production-line view and quality metrics tracking', 'User logins and an audit log of every change'],
                 tags: ['MES', 'Python', 'Supabase', 'Streamlit', 'OEE'],
@@ -451,8 +473,8 @@
             {
                 slug: 'vr-digital-shadow', cat: 'industry', icon: 'fa-vr-cardboard',
                 title: 'VR Digital Shadow of an Assembly Line', org: 'NED University', date: 'Oct 2026 – Present', status: 'Ongoing',
+                u: '1767958465025-75c050ab10c4',
                 summary: 'An automotive assembly line you can walk through on a Meta Quest 3S.',
-                file: 'Oculus_Quest_II_(50844634326).jpg', author: 'Maximilian Prandstätter',
                 overview: 'An independent research collaboration with Dr Muhammad Wasif in NED\'s Industrial & Manufacturing Engineering department. I\'m building a digital shadow of an automotive assembly line in Unity that runs on a Meta Quest 3S headset.',
                 did: ['Modelling the assembly line in Unity', 'Running it standalone on Meta Quest 3S', 'Built for layout visualisation, workflow analysis and operator training'],
                 tags: ['Unity', 'Meta Quest 3S', 'VR/AR', 'Digital Shadow']
@@ -460,8 +482,8 @@
             {
                 slug: 'smart-air-monitoring', cat: 'industry', icon: 'fa-wind',
                 title: 'Smart Air Monitoring System', org: 'Master Motor', date: 'Jul – Aug 2025',
+                u: '1786840671711-bdabee8634cf',
                 summary: 'My award-winning university IoT prototype, scaled up for the shop floor.',
-                file: 'Air_Quality_Sensor_Provides_Big_Data_for_Visualization.jpg', author: 'Wikimedia Commons',
                 overview: 'This started as my IoT air-monitoring prototype at NED. At Master Motor I took it from a lab prototype to an industrial HVAC application on the shop floor.',
                 did: ['Closed-loop workflow: sensor readings drive the HVAC response', 'Scaled from a university prototype to an industrial setting', 'Part of Master Motor\'s AI & digital manufacturing work'],
                 outcome: 'The original prototype won Best IoT Project – Air Monitoring at NED\'s Intelligent Mechanical Engineering Systems Lab (Apr 2024).',
@@ -470,8 +492,8 @@
             {
                 slug: 'spare-parts-system', cat: 'industry', icon: 'fa-boxes-stacked',
                 title: 'Automated Spare-Parts System', org: 'SM Denim Mills', date: 'Jun – Nov 2024',
+                u: '1770910278198-eed8b040554b',
                 summary: 'A structured spare-parts system that cut downtime by 15%.',
-                own: 'smdenim.png',
                 overview: 'After analysing a plant shutdown at SM Denim, I led a 25-member team to put a structured, automated spare-parts system in place.',
                 did: ['Shutdown analysis to find where time was lost', 'Led a 25-member team', 'Structured, automated spare-parts system'],
                 outcome: 'Machine downtime cut by 15%.',
@@ -482,8 +504,8 @@
             {
                 slug: 'agv', cat: 'robotics', icon: 'fa-robot',
                 title: 'Automated Guided Vehicle', org: 'Robotics', date: 'Oct 2026 – Present', status: 'Ongoing',
+                u: '1665238456957-48788e0a3e16',
                 summary: 'Designing and building an AGV for loads up to 30 kg.',
-                file: 'AGV_-_Automated_Guided_Vehicle.jpg', author: 'Marta Veverica',
                 overview: 'An automated guided vehicle I\'m designing, simulating and building end to end.',
                 did: ['Mechanical design', 'Simulation', 'Fabrication'],
                 outcome: 'Target payload: up to 30 kg.',
@@ -492,8 +514,8 @@
             {
                 slug: 'lower-limb-exoskeleton', cat: 'robotics', icon: 'fa-person-walking',
                 title: 'Lower-Limb Exoskeleton', org: 'Biomechanics', date: 'Feb – Jun 2026',
+                u: '1773558057882-5a9015d6db28',
                 summary: 'Modelling how an exoskeleton should assist human walking.',
-                file: 'Pneumatically_Energized_and_Actuated_Robotic_Leg_(PEARL).jpg', author: 'Wikimedia Commons',
                 overview: 'A study of what a lower-limb exoskeleton needs to do to help someone walk. I worked through the research and built mechanical models of the problem.',
                 did: ['Literature review of existing exoskeletons', 'Gait mechanics and actuation requirements', 'Adaptive assistance strategies'],
                 tags: ['Gait Mechanics', 'Mechanical Modelling', 'Actuation']
@@ -501,8 +523,8 @@
             {
                 slug: 'weedbot', cat: 'robotics', icon: 'fa-seedling',
                 title: 'WeedBot', org: 'NCAI, NED University', date: 'Apr 2022 – Mar 2023',
+                u: '1560493676-04071c5f467b',
                 summary: 'A weeding robot, about 30% cheaper after a design rethink.',
-                file: 'Titan_FT35_FarmWise3.jpg', author: 'PaulineCant',
                 overview: 'Part of the Smart Agriculture Initiative at the National Center of Artificial Intelligence (NCAI), NED. I led a 3-member team designing a robot to remove weeds.',
                 did: ['Led a 3-member design team', 'Reworked the design and materials to bring cost down'],
                 outcome: 'About 30% cost reduction through design and material optimisation.',
@@ -511,8 +533,8 @@
             {
                 slug: 'h-tail-rc-aircraft', cat: 'robotics', icon: 'fa-plane',
                 title: 'H-Tail RC Aircraft', org: 'PropellAir National Competition', date: 'Jul 2022', status: 'Award',
+                u: '1717645730191-b0e2d1962a2b',
                 summary: 'Our RC plane won the Safest Design Award.',
-                file: 'Gwsformosabrushless.jpg', author: 'SayCheese!',
                 overview: 'For the PropellAir National Competition I led a 5-member team to design and build an H-tail radio-controlled aircraft.',
                 did: ['Led a 5-member team', 'Airframe design with an H-tail layout', 'Build and test'],
                 outcome: 'Safest Design Award and a PKR 60,000 sponsorship.',
@@ -521,8 +543,8 @@
             {
                 slug: 'eaf-de-dusting-plant', cat: 'robotics', icon: 'fa-smog',
                 title: 'De-Dusting Plant for an Arc Furnace', org: 'Final-Year Thesis, NED', date: '2024',
+                u: '1613970351372-9804e380bd09',
                 summary: 'Fume extraction for an electric arc furnace, sized for 150,000 CFM.',
-                file: 'Melt_Down_uddeholm.jpg', author: 'Uddeholms AB',
                 overview: 'My final-year project at NED: design automation and a feasibility study for an advanced de-dusting plant that pulls 150,000 CFM of fumes and waste gases away from an electric arc furnace.',
                 did: ['Design automation for the extraction system', 'Feasibility analysis of the plant'],
                 tags: ['Design Automation', 'Air Handling', 'Feasibility Study']
@@ -532,8 +554,8 @@
             {
                 slug: 'human-safety-detection', cat: 'software', icon: 'fa-user-shield',
                 title: 'Human Safety Detection System', org: 'Computer Vision · Edge AI', date: 'Jul – Sep 2026',
+                u: '1643123182527-3bd30840e7ed',
                 summary: 'Real-time person detection on a Jetson Nano.',
-                file: 'NVIDIA_Jetson_Nano_Developer_Kit_(40790261993).jpg', author: 'Thomas Amberg',
                 overview: 'A computer-vision system on a Jetson Nano that spots people in real time in an operational cargo-unloading area.',
                 did: ['Real-time human detection', 'Runs on the edge, on a Jetson Nano', 'Set up in a live cargo-unloading area'],
                 tags: ['Jetson Nano', 'Computer Vision', 'Edge AI']
@@ -541,8 +563,8 @@
             {
                 slug: 'weld-quality-detection', cat: 'software', icon: 'fa-eye',
                 title: 'Automated Weld Quality Detection', org: 'Master Motor', date: '2026', status: 'Ongoing',
+                u: '1504328345606-18bbc8c9d7d1',
                 summary: 'AI-based weld quality checks for the production line.',
-                file: 'Modern_Mig_Welding.jpg', author: 'Prowelder87',
                 overview: 'I\'m co-leading automated welding quality detection as part of Master Motor\'s AI and digital manufacturing programme, alongside the Production MES and Smart Air Monitoring.',
                 did: ['Co-leading the initiative', 'AI-based detection of weld quality'],
                 tags: ['AI', 'Computer Vision', 'Quality Control']
@@ -550,8 +572,8 @@
             {
                 slug: 'hybrid-energy-designer', cat: 'software', icon: 'fa-solar-panel',
                 title: 'Hybrid Energy System Designer', org: 'Energy Tool', date: 'Jan 2023',
+                u: '1497435334941-8c899ee9e8e9',
                 summary: 'Sizes solar, grid and battery systems for industrial sites.',
-                file: 'Tesvolt_battery_energy_storage_system_Rheineck.jpg', author: 'Wikimedia Commons',
                 overview: 'Industrial sites pay a lot for electricity, need reliable power and are under pressure to cut emissions, but renewable systems are often sized badly. This tool sizes solar, grid and battery combinations against an industrial load.',
                 did: ['Compares solar, grid and battery combinations', 'Weighs cost, reliability and emissions side by side'],
                 tags: ['Streamlit', 'scikit-learn', 'Pandas', 'NumPy', 'Plotly'],
@@ -560,8 +582,8 @@
             {
                 slug: 'additive-manufacturing-twin', cat: 'software', icon: 'fa-layer-group',
                 title: 'Additive Manufacturing Digital Twin', org: 'Additive Manufacturing', date: 'Aug 2023',
+                u: '1758387933125-5ac945b4e2cd',
                 summary: 'Predicts melt pool, grain size and defect risk in metal 3D printing.',
-                file: 'FZU_3Dprinting_1.jpg', author: 'Wikimedia Commons',
                 overview: 'Predicting thermal history, microstructure and defects in Laser Powder Bed Fusion usually needs specialist knowledge. I built a physics-informed simulation with data-driven parts to make that easier.',
                 did: ['Melt-pool geometry prediction', 'Grain-size evolution', 'Defect-risk estimates'],
                 tags: ['Python', 'NumPy', 'SciPy', 'TensorFlow', 'Streamlit'],
@@ -570,8 +592,8 @@
             {
                 slug: 'ecolens', cat: 'software', icon: 'fa-leaf',
                 title: 'EcoLens – LCA Platform', org: 'Sustainability', date: 'Nov 2023',
+                u: '1595278069441-2cf29f8005a4',
                 summary: 'Life cycle assessment that non-experts can actually use.',
-                file: 'Plastic_bottles_for_recycling.jpg', author: 'Wikimedia Commons',
                 overview: 'Life Cycle Assessment software is expensive and hard to learn, and preparing ISO-compliant Environmental Product Declarations takes a long time. EcoLens offers guided workflows for beginners and deeper tools for experts.',
                 did: ['Guided LCA workflows for beginners', 'Aligned with ISO 14040/44', 'Statistical validation and automated EPD preparation'],
                 tags: ['Django', 'PostgreSQL', 'Pandas', 'NumPy', 'Plotly']
@@ -579,8 +601,8 @@
             {
                 slug: 'virtual-materials-lab', cat: 'software', icon: 'fa-flask',
                 title: 'Virtual Materials Testing Lab', org: 'Materials Engineering', date: 'Jun 2023',
+                u: '1602052577122-f73b9710adba',
                 summary: 'Run materials tests without the lab equipment.',
-                file: 'Modern_universal_testing_machine.jpg', author: 'Wikimedia Commons',
                 overview: 'Real materials testing needs expensive machines and facilities, which keeps it out of reach for a lot of students and researchers. VMTL simulates the tests instead.',
                 did: ['Virtual material tests aligned with ISO 6892-1', 'Microstructure design', 'Alloy development experiments'],
                 tags: ['Python', 'Streamlit', 'SciPy', 'Pandas', 'Plotly']
@@ -588,8 +610,8 @@
             {
                 slug: 'composite-strength-predictor', cat: 'software', icon: 'fa-cube',
                 title: 'Composite Strength Predictor', org: 'Machine Learning', date: 'Apr 2023',
+                u: '1758563920442-280b4e7afe7a',
                 summary: 'Predicts composite tensile strength from 9+ material parameters.',
-                file: 'Carbon_fibre_weave.jpg', author: 'Christine Twigg',
                 overview: 'Finding a composite\'s tensile strength normally means a lot of physical testing. This app predicts it from the material parameters instead.',
                 did: ['Two models side by side: neural network and linear regression', 'Takes 9+ material parameters as input'],
                 tags: ['scikit-learn', 'TensorFlow', 'Streamlit', 'Pandas', 'Plotly'],
@@ -598,8 +620,8 @@
             {
                 slug: 'solar-pv-fault-detection', cat: 'software', icon: 'fa-solar-panel',
                 title: 'Solar PV Fault Detection', org: 'AI · Renewable Energy', date: 'Sep 2023',
+                u: '1509391366360-2e959784a276',
                 summary: 'AI fault detection and monitoring for solar PV plants.',
-                file: 'Photovoltaik.jpg', author: 'Lutz Weidner',
                 overview: 'Faults in solar PV systems are easy to miss until output drops or something breaks. This is a decision-support tool that flags them early.',
                 did: ['Anomaly detection and fault diagnosis', 'Performance monitoring following IEC 61724'],
                 tags: ['Python', 'scikit-learn', 'TensorFlow', 'Streamlit', 'IEC 61724'],
@@ -608,8 +630,8 @@
             {
                 slug: 'factory-energy-retrofit', cat: 'software', icon: 'fa-bolt',
                 title: 'Factory Energy Retrofit Simulator', org: 'Energy Audit Tool', date: 'Mar 2024',
+                u: '1563456020111-f02d832ae94c',
                 summary: 'Models motor, VFD and LED upgrades with financial projections.',
-                file: 'Detailed_view_of_a_cutaway_electric_motor_showing_internal_parts_and_design.jpg', author: 'Wikimedia Commons',
                 overview: 'Factories lose a lot of money to old motors and lighting, but a proper energy audit takes time. This tool lets you test retrofit options quickly.',
                 did: ['Simulates motor upgrades, VFDs and LED retrofits', 'Financial projections for each option', 'Ranks recommendations by priority'],
                 tags: ['Python', 'Streamlit', 'Pandas', 'Plotly']
@@ -617,8 +639,8 @@
             {
                 slug: 'supply-chain-optimizer', cat: 'software', icon: 'fa-truck',
                 title: 'Supply Chain Optimization System', org: 'Operations', date: 'Oct 2023',
+                u: '1494412519320-aa613dfb7738',
                 summary: 'Tracking, forecasting and inventory in one platform.',
-                file: 'Cranes_at_Seaforth_Container_Terminal_1.jpg', author: 'Rodhullandemu',
                 overview: 'Manufacturers often struggle to coordinate suppliers, plants and distributors and to keep inventory under control. This platform puts that in one place.',
                 did: ['Real-time tracking', 'Demand forecasting', 'Automated inventory management and supplier integration'],
                 tags: ['Python', 'Pandas', 'scikit-learn', 'Streamlit', 'Supabase']
@@ -631,7 +653,7 @@
                 return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
             });
         }
-        function imgFor(p, w) { return p.own ? OWN + p.own : commons(p.file, w); }
+        function imgFor(p, w) { return p.own ? OWN + p.own : unsplash(p.u, w); }
 
         /* ---------- Render tiles ---------- */
         var grid = document.getElementById('project-grid');
@@ -710,9 +732,6 @@
                 b += '<div class="pd-links">' + p.links.map(function (l) {
                     return '<a class="btn btn-ghost" href="' + esc(l[1]) + '" target="_blank" rel="noopener"><i class="' + l[2] + '" aria-hidden="true"></i> ' + esc(l[0]) + '</a>';
                 }).join('') + '</div>';
-            }
-            if (p.file) {
-                b += '<p class="pd-credit">Placeholder photo: ' + esc(p.author) + ', via <a href="' + commonsPage(p.file) + '" target="_blank" rel="noopener">Wikimedia Commons</a> (see page for licence).</p>';
             }
             dBody.innerHTML = b;
             scroller.scrollTop = 0;
