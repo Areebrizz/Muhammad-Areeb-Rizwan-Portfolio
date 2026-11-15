@@ -2,1507 +2,850 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Areeb Rizwan</title>
-    <!-- Favicon Links -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Projects | Engr. Muhammad Areeb Rizwan</title>
+    <meta name="description" content="Engineering and software projects by Mechanical Engineer Muhammad Areeb Rizwan: production MES, VR digital shadow, AGV, computer-vision safety and weld inspection, robotics, IoT and engineering tools.">
+    <link rel="canonical" href="https://areebrizwan.com/portfolio/projects">
+    <meta name="theme-color" content="#111111">
+
     <link rel="icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" type="image/png">
-    <link rel="shortcut icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" type="image/png">
     <link rel="apple-touch-icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
 
-    <!-- For better Google Search appearance, also add Open Graph and Twitter Cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://areebrizwan.com/portfolio/projects">
+    <meta property="og:title" content="Projects | Engr. Muhammad Areeb Rizwan">
+    <meta property="og:description" content="Industry, robotics and AI/software projects by Mechanical Engineer & Automation Specialist Muhammad Areeb Rizwan.">
     <meta property="og:image" content="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
-    <meta name="twitter:image" content="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
-    <!-- Load Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Load Font Awesome for social icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!-- Configure Tailwind for custom theme and use of Inter font -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        // Using your provided hex codes
-                        'primary-blue': '#1D4ED8',
-                        'secondary-gray': '#E5E7EB',
-                        'dark-text': '#1F2937',
-                        'accent-green': '#10B981',
-                        'accent-purple': '#8B5CF6',
-                        'custom-green': '#4caf50',
-                        'dark-bg': '#111',
-                        'text-light': '#e0e0e0',
-                        'brand-primary': '#4caf50',
-                        // Added missing colors
-                        'light-bg': '#f9fafb',
-                        'text-dark': '#1F2937',
-                        'text-medium': '#6B7280',
-                        'border-light': '#E5E7EB'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'fade-in': 'fadeIn 0.5s ease-in-out',
-                        'slide-up': 'slideUp 0.5s ease-out',
-                        'zoom-in': 'zoomIn 0.3s ease-out',
-                        'float': 'float 6s ease-in-out infinite',
-                        'count-up': 'countUp 2s ease-out forwards',
-                    },
-                    keyframes: {
-                        fadeIn: {
-                            '0%': { opacity: '0' },
-                            '100%': { opacity: '1' },
-                        },
-                        slideUp: {
-                            '0%': { transform: 'translateY(20px)', opacity: '0' },
-                            '100%': { transform: 'translateY(0)', opacity: '1' },
-                        },
-                        zoomIn: {
-                            '0%': { transform: 'scale(0.9)', opacity: '0' },
-                            '100%': { transform: 'scale(1)', opacity: '1' },
-                        },
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-20px)' },
-                        },
-                        countUp: {
-                            '0%': { content: '"0"' },
-                            '100%': { content: 'attr(data-count)' }
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <meta name="twitter:card" content="summary">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-        
-        /* Custom Text Shadow for the green glow effect */
-        .text-shadow-green {
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.8);
+        :root {
+            --green: #4caf50;
+            --green-dark: #3d8b40;
+            --green-soft: rgba(76, 175, 80, 0.1);
+            --dark: #111;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --light: #e0e0e0;
+            --border: #e5e7eb;
+            --bg: #f9fafb;
+            --radius: 16px;
+            --header-h: 60px;
         }
-        
-        /* Ensures body uses the Inter font throughout */
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        html.lock { overflow: hidden; }
         body {
-            font-family: 'Inter', sans-serif;
-            padding-top: 60px; /* Default for desktop */
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text); background: var(--bg); line-height: 1.5;
+            padding-top: var(--header-h); overflow-x: hidden; min-height: 100vh;
+        }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; }
+        button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+        [hidden] { display: none !important; }
+
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+        @media (min-width: 768px) { .container { padding: 0 32px; } }
+        .green { color: var(--green); }
+        .glow { text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+
+        .skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; background: var(--green); color: #fff; padding: 8px 14px; border-radius: 8px; }
+        .skip-link:focus { top: 8px; }
+
+        /* ---------- Header ---------- */
+        .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: var(--header-h); background: var(--dark); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5); }
+        .nav-content { max-width: 1600px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; }
+        @media (min-width: 768px) { .nav-content { padding: 0 32px; } }
+        .logo { display: flex; align-items: center; min-width: 0; user-select: none; }
+        .logo img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--green); margin-right: 12px; flex-shrink: 0; }
+        .logo span { color: var(--green); font-weight: 700; font-size: 1.125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        @media (min-width: 640px) { .logo span { font-size: 1.25rem; } }
+
+        .desktop-nav { display: none; align-items: center; gap: 40px; }
+        @media (min-width: 1024px) { .desktop-nav { display: flex; } }
+        @media (min-width: 1280px) { .desktop-nav { gap: 64px; } }
+        .nav-links { display: flex; align-items: center; gap: 24px; }
+        .nav-link { color: var(--light); font-size: 1rem; font-weight: 500; display: inline-flex; align-items: center; gap: 4px; transition: color 0.3s, text-shadow 0.3s; }
+        .nav-link:hover, .nav-link:focus-visible, .nav-link.active { color: var(--green); text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+
+        .dropdown { position: relative; }
+        .dropdown-menu {
+            position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%);
+            min-width: 240px; padding: 4px 0; border-radius: 6px; z-index: 1000;
+            background: rgba(0, 0, 0, 0.85); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(76, 175, 80, 0.15);
+        }
+        .dropdown-menu a { display: block; padding: 8px 16px; font-size: 0.875rem; color: var(--light); transition: background 0.2s, color 0.2s; }
+        .dropdown-menu a:hover, .dropdown-menu a.active { background: rgba(255, 255, 255, 0.1); color: var(--green); }
+        .dropdown-menu hr { border: 0; border-top: 1px solid #374151; margin: 4px 8px; }
+        .caret { transition: transform 0.2s; }
+        .rotated { transform: rotate(180deg); }
+
+        .socials { display: flex; align-items: center; gap: 16px; }
+        .socials a { color: var(--light); font-size: 1.25rem; transition: color 0.3s; }
+        .socials a:hover { color: var(--green); }
+
+        .menu-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -8px; color: var(--light); font-size: 1.5rem; }
+        .menu-btn:hover { color: var(--green); }
+        @media (min-width: 1024px) { .menu-btn { display: none; } }
+
+        .mobile-menu {
+            position: absolute; top: 100%; left: 0; right: 0;
+            background: rgba(17, 17, 17, 0.97); border-top: 1px solid rgba(76, 175, 80, 0.3);
+            max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h));
+            overflow-y: auto; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); animation: fadeDown 0.2s ease-out;
+        }
+        @media (min-width: 1024px) { .mobile-menu { display: none !important; } }
+        @keyframes fadeDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+        .mobile-menu nav { padding: 8px 20px 12px; }
+        .m-link { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 14px 0; color: var(--light); font-size: 1.05rem; font-weight: 500; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+        .m-link:last-child { border-bottom: 0; }
+        .m-link:hover, .m-link.active { color: var(--green); }
+        .m-sub { margin: 4px 0 8px 4px; padding-left: 12px; border-left: 2px solid rgba(76, 175, 80, 0.4); }
+        .m-sub a { display: block; padding: 10px 12px; color: #cfcfcf; font-size: 0.95rem; }
+        .m-sub a:hover, .m-sub a.active { color: var(--green); }
+        .m-socials { display: flex; justify-content: center; gap: 32px; padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .m-socials a { color: var(--light); font-size: 1.25rem; }
+
+        /* ---------- Hero ---------- */
+        .hero { padding: 44px 0 28px; }
+        @media (min-width: 768px) { .hero { padding: 64px 0 36px; } }
+        .hero h1 { font-size: clamp(2.3rem, 8vw, 3.5rem); font-weight: 900; line-height: 1.08; margin-bottom: 16px; letter-spacing: -0.02em; }
+        .hero p { color: var(--muted); font-size: clamp(1rem, 2.6vw, 1.1rem); line-height: 1.7; margin-bottom: 24px; max-width: 640px; }
+        .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--green); transition: all 0.25s ease; }
+        .btn-primary { background: var(--green); color: #fff; }
+        .btn-primary:hover { background: var(--green-dark); border-color: var(--green-dark); transform: translateY(-2px); }
+        .btn-ghost { color: var(--green); }
+        .btn-ghost:hover { background: var(--green); color: #fff; }
+        @media (max-width: 479px) { .hero .btn-row .btn { flex: 1 1 100%; } }
+
+        .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 36px; }
+        @media (min-width: 768px) { .stats { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+        .stat { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 16px 12px; text-align: center; }
+        .stat-value { font-size: clamp(1.5rem, 5vw, 1.8rem); font-weight: 700; color: var(--green); font-variant-numeric: tabular-nums; }
+        .stat-label { font-size: 0.85rem; color: var(--muted); }
+
+        /* ---------- Filters ---------- */
+        .filters { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 0 auto 28px; }
+        @media (max-width: 639px) {
+            .filters { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 2px 20px 8px; margin: 0 -20px 20px; scrollbar-width: none; }
+            .filters::-webkit-scrollbar { display: none; }
+        }
+        .chip { flex-shrink: 0; padding: 9px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 600; background: #fff; border: 1px solid var(--border); transition: all 0.2s; }
+        .chip:hover { border-color: var(--green); color: var(--green); }
+        .chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+        .chip .count { opacity: 0.7; font-weight: 500; margin-left: 4px; }
+
+        /* ---------- Tiles ---------- */
+        .grid { display: grid; gap: 18px; margin-bottom: 64px; }
+        @media (min-width: 560px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); gap: 22px; } }
+        @media (min-width: 1280px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+
+        .tile {
+            position: relative; display: flex; flex-direction: column; width: 100%; text-align: left;
+            background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .tile:focus-visible { outline: 3px solid rgba(76, 175, 80, 0.5); outline-offset: 2px; }
+        @media (hover: hover) {
+            .tile:hover { transform: translateY(-5px); border-color: var(--green); box-shadow: 0 14px 28px rgba(76, 175, 80, 0.14); }
+            .tile:hover .tile-img img { transform: scale(1.05); }
+            .tile:hover .tile-more { gap: 10px; }
+        }
+        .tile:active { transform: scale(0.99); }
+
+        .tile-img { position: relative; aspect-ratio: 16 / 10; background: linear-gradient(135deg, #1b2a1c, #0d0d0d); overflow: hidden; }
+        .tile-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .tile-img .fallback { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--green); font-size: 44px; }
+        .tile-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.35), transparent 45%); pointer-events: none; }
+        .badges { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; gap: 6px; z-index: 1; }
+        .badge { padding: 3px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 600; white-space: nowrap; }
+        .badge-date { background: rgba(255, 255, 255, 0.93); color: var(--text); }
+        .badge-status { background: var(--green); color: #fff; }
+
+        .tile-body { padding: 14px 16px 16px; display: flex; flex-direction: column; flex-grow: 1; }
+        .tile-cat { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--green); margin-bottom: 4px; }
+        .tile-title { font-size: 1.05rem; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+        .tile-sum { font-size: 0.88rem; color: var(--muted); line-height: 1.45; margin-bottom: 12px; }
+        .tile-more { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--green); transition: gap 0.2s; }
+
+        .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+
+        /* ---------- Project dialog ---------- */
+        .pd {
+            border: 0; padding: 0; margin: auto; color: var(--text); background: #fff;
+            width: min(720px, calc(100vw - 32px)); max-height: min(88vh, 900px);
+            border-radius: 18px; overflow: hidden; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+        }
+        .pd::backdrop { background: rgba(10, 12, 10, 0.6); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+        .pd[open] { display: flex; flex-direction: column; animation: pdIn 0.22s ease-out; }
+        @keyframes pdIn { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+        /* fallback when <dialog> isn't supported */
+        .pd.fallback-open { display: flex; flex-direction: column; position: fixed; inset: 0; z-index: 200; }
+        .pd-shade { position: fixed; inset: 0; z-index: 199; background: rgba(10, 12, 10, 0.6); }
+
+        /* Phones: bottom sheet */
+        @media (max-width: 639px) {
+            .pd { width: 100vw; max-width: 100vw; max-height: 92vh; max-height: 92dvh; margin: auto 0 0; border-radius: 18px 18px 0 0; }
+            .pd[open] { animation: sheetUp 0.25s ease-out; }
+            @keyframes sheetUp { from { transform: translateY(40px); opacity: 0.6; } to { transform: none; opacity: 1; } }
         }
 
-        /* Mobile responsive header height and layout (overrides Tailwind for specific behavior) */
-        @media (max-width: 640px) { /* Used 640px to align with sm: breakpoint */
-            body {
-                padding-top: 110px; /* Increased height for 3 rows: Logo, Nav Links, Social Icons */
-            }
-            
-            .main-header {
-                height: 110px !important; /* Override the desktop height */
-            }
-            
-            .nav-content {
-                flex-direction: column;
-                padding: 10px 15px 5px 15px;
-                height: 100%; 
-            }
+        .pd-scroll { overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; flex: 1; }
+        .pd-hero { position: relative; aspect-ratio: 16 / 7; background: linear-gradient(135deg, #1b2a1c, #0d0d0d); }
+        .pd-hero img { width: 100%; height: 100%; object-fit: cover; }
+        .pd-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 55%); }
+        .pd-close {
+            position: absolute; top: 12px; right: 12px; z-index: 2;
+            width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 1.1rem; transition: background 0.2s;
+        }
+        .pd-close:hover { background: rgba(0, 0, 0, 0.8); }
+        .pd-handle { display: none; }
+        @media (max-width: 639px) {
+            .pd-handle { display: block; position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 40px; height: 4px; border-radius: 4px; background: rgba(255, 255, 255, 0.8); z-index: 2; }
+        }
+        .pd-hero-text { position: absolute; left: 20px; right: 20px; bottom: 14px; z-index: 1; color: #fff; }
+        .pd-meta { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.9; }
+        .pd-title { font-size: clamp(1.25rem, 4.5vw, 1.6rem); font-weight: 800; line-height: 1.2; margin-top: 2px; }
 
-            /* New rule for the right-side wrapper to stack its contents on mobile */
-            .nav-right-wrapper {
-                flex-direction: column; 
-                width: 100%;
-                align-items: center;
-                margin-top: 5px;
-                flex-grow: 1; /* Allows it to take vertical space */
-                justify-content: space-around;
-            }
-            
-            .logo-container {
-                margin-bottom: 5px;
-            }
-            
-            .nav-links {
-                display: flex;
-                justify-content: center;
-                width: 100%;
-                margin-bottom: 5px; /* Space between nav and social */
-            }
-            
-            .nav-links a, .dropdown button {
-                margin: 0 8px;
-                font-size: 0.8rem;
-                padding: 3px 0;
-            }
+        .pd-body { padding: 20px 20px 8px; }
+        @media (min-width: 640px) { .pd-body { padding: 24px 28px 8px; } }
+        .pd-overview { font-size: 1rem; line-height: 1.65; margin-bottom: 18px; }
+        .pd-h { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+        .pd-list { list-style: none; margin-bottom: 18px; }
+        .pd-list li { position: relative; padding-left: 22px; margin-bottom: 6px; font-size: 0.95rem; line-height: 1.5; }
+        .pd-list li::before { content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; top: 1px; font-size: 0.8rem; color: var(--green); }
+        .pd-outcome { display: flex; gap: 10px; align-items: flex-start; background: var(--green-soft); border-radius: 12px; padding: 12px 14px; margin-bottom: 18px; font-size: 0.95rem; line-height: 1.45; }
+        .pd-outcome i { color: var(--green); margin-top: 3px; }
+        .pd-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+        .tag { padding: 5px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 500; background: var(--green-soft); border: 1px solid rgba(76, 175, 80, 0.2); }
+        .pd-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+        .pd-links .btn { padding: 10px 16px; font-size: 0.9rem; }
+        .pd-credit { font-size: 0.72rem; color: var(--muted); margin-bottom: 16px; }
+        .pd-credit a { text-decoration: underline; }
 
-            /* Portfolio dropdown button styling for mobile */
-            .dropdown button {
-                display: flex !important; /* Ensure it's visible */
-                align-items: center;
-                justify-content: center;
-                margin: 0 8px;
-            }
+        .pd-foot { display: flex; justify-content: space-between; gap: 8px; padding: 10px 16px; padding-bottom: max(10px, env(safe-area-inset-bottom)); border-top: 1px solid var(--border); background: #fff; }
+        .pd-nav { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; color: var(--muted); max-width: 48%; }
+        .pd-nav span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .pd-nav:hover { color: var(--green); background: var(--green-soft); }
 
-            /* Show dropdown menu on mobile when clicked */
-            #portfolio-dropdown-menu.active {
-                display: block !important;
-                position: static !important;
-                transform: none !important;
-                width: 100% !important;
-                margin-top: 10px;
-                animation: fadeIn 0.3s ease-in-out;
-            }
-        }
-        
-        /* Add a transition to the main content area for a smoother experience */
-        .content-area {
-            transition: margin-top 0.3s ease-out;
-        }
-        
-        /* Arrow rotation for dropdown */
-        .rotate-180 {
-            transform: rotate(180deg);
-        }
+        /* ---------- CTA + footer ---------- */
+        .cta-band { text-align: center; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 30px 20px; margin-bottom: 72px; }
+        .cta-band h2 { font-size: clamp(1.35rem, 4vw, 1.7rem); margin-bottom: 8px; }
+        .cta-band p { color: var(--muted); margin-bottom: 18px; }
+        .cta-band .btn-row { justify-content: center; }
 
-        /* Fix for dropdown menu on desktop */
-        #portfolio-dropdown-menu {
-            min-width: 240px;
-            z-index: 1000;
-        }
+        .footer { position: relative; background: #f3f4f6; box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.05); padding: 40px 0 24px; color: var(--muted); }
+        .footer::before { content: ''; position: absolute; top: -30px; left: 50%; transform: translateX(-50%); width: 200px; height: 60px; background: var(--bg); border-radius: 0 0 100px 100px; box-shadow: 0 3px 5px rgba(0, 0, 0, 0.05); z-index: 1; }
+        .to-top { position: absolute; top: -20px; left: 50%; transform: translateX(-50%); z-index: 2; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
+        .to-top:hover { transform: translateX(-50%) scale(1.1); }
+        .to-top:hover svg { stroke: var(--green); }
+        .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+        @media (min-width: 1024px) { .footer-inner { flex-direction: row-reverse; justify-content: space-between; } }
+        .footer ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 0.95rem; font-weight: 500; }
+        .footer a:hover { color: var(--green); }
+        .footer small { font-size: 0.95rem; font-weight: 500; }
 
-        /* Ensure links are properly styled */
-        .link-item {
-            position: relative;
-        }
-
-        /* Active link styling */
-        .active-link {
-            color: #4caf50 !important;
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.8) !important;
-        }
-
-        /* Custom scrollbar */
-        ::-webkit-scrollbar {
-            width: 10px;
-        }
-        
-        ::-webkit-scrollbar-track {
-            background: #f1f1f1;
-        }
-        
-        ::-webkit-scrollbar-thumb {
-            background: #4caf50;
-            border-radius: 5px;
-        }
-        
-        ::-webkit-scrollbar-thumb:hover {
-            background: #3d8b40;
-        }
-        
-        /* Project card hover effects - COMPACT VERSION */
-        .project-card {
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            border: 1px solid transparent;
-            max-height: 500px; /* Reduced from original */
-        }
-        
-        .project-card:hover {
-            transform: translateY(-8px); /* Reduced from -10px */
-            border-color: #4caf50;
-            box-shadow: 0 15px 30px rgba(76, 175, 80, 0.08); /* Reduced shadow */
-        }
-        
-        /* Tech tag styling */
-        .tech-tag {
-            background: rgba(76, 175, 80, 0.1);
-            border: 1px solid rgba(76, 175, 80, 0.2);
-            transition: all 0.3s ease;
-            color: #1f2937;
-        }
-        
-        .tech-tag:hover {
-            background: rgba(76, 175, 80, 0.2);
-            border-color: #4caf50;
-            transform: scale(1.05);
-        }
-        
-        /* Floating images container */
-        .floating-container {
-            perspective: 1000px;
-        }
-        
-        .floating-img {
-            transition: all 0.5s ease;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Reduced shadow */
-            border: 2px solid transparent;
-            animation: float 6s ease-in-out infinite;
-        }
-        
-        .floating-img:hover {
-            border-color: #4caf50;
-            transform: translateZ(15px); /* Reduced from 20px */
-            animation-play-state: paused;
-        }
-        
-        /* Different animation delays for floating effect */
-        .floating-img:nth-child(1) {
-            animation-delay: 0s;
-        }
-        
-        .floating-img:nth-child(2) {
-            animation-delay: 2s;
-        }
-        
-        .floating-img:nth-child(3) {
-            animation-delay: 4s;
-        }
-        
-        /* Section divider */
-        .section-divider {
-            height: 2px;
-            background: linear-gradient(90deg, transparent, #4caf50, transparent);
-            margin: 40px 0; /* Reduced from 60px */
-        }
-        
-        /* Footer styling */
-        .footer-bulge {
-            position: relative;
-            box-shadow: inset 0px 1px 4px 0px rgba(0, 0, 0, 0.05);
-            background-color: #f3f4f6;
-        }
-
-        .footer-bulge::before {
-            content: '';
-            position: absolute;
-            top: -30px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 200px;
-            height: 60px;
-            background-color: #f9fafb;
-            border-radius: 0 0 100px 100px;
-            box-shadow: 0 3px 5px rgba(0,0,0,0.05);
-            z-index: 10;
-        }
-
-        .top-button-container {
-            position: absolute;
-            width: 40px;
-            height: 40px;
-            left: 50%;
-            top: -20px;
-            transform: translateX(-50%);
-            cursor: pointer;
-            transition: transform 0.3s ease, color 0.3s ease;
-            z-index: 20;
-        }
-
-        .top-button-container:hover {
-            transform: scale(1.1) translateX(-50%);
-        }
-        
-        .link-glow-hover:hover,
-        .link-glow-hover:focus {
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
-            transform: translateY(-1px);
-        }
-
-        .top-button-container:hover svg {
-            stroke: #4caf50;
-            filter: drop-shadow(0 0 3px rgba(76, 175, 80, 0.5));
-        }
-
-        /* Smooth scroll behavior */
-        html {
-            scroll-behavior: smooth;
-        }
-        
-        /* Mobile responsive header stacking and sizing (aligned with sm: 640px) */
-        @media (max-width: 640px) {
-            .main-header {
-                height: 110px;
-            }
-            
-            .nav-content {
-                flex-direction: column;
-                padding: 10px 15px 5px 15px;
-                height: 100%; 
-            }
-
-            .nav-right-wrapper {
-                flex-direction: column; 
-                width: 100%;
-                align-items: center;
-                margin-top: 5px;
-                flex-grow: 1;
-                justify-content: space-around;
-            }
-            
-            .logo-container {
-                margin-bottom: 5px;
-            }
-            
-            .nav-links {
-                display: flex;
-                justify-content: center;
-                width: 100%;
-                margin-bottom: 5px;
-            }
-            
-            .nav-links a, .dropdown button {
-                margin: 0 8px;
-                font-size: 0.8rem;
-                padding: 3px 0;
-            }
-
-            #portfolio-dropdown-menu {
-                display: none !important;
-            }
-            
-            .projects-grid {
-                grid-template-columns: 1fr !important;
-            }
-            
-            .hero-title {
-                font-size: 3rem !important;
-            }
-            
-            /* Mobile project card adjustments */
-            .project-card {
-                max-height: none; /* Allow natural height on mobile */
-                margin-bottom: 30px; /* Reduced from 48px */
-            }
-            
-            .project-image-content {
-                height: 180px !important; /* Reduced from 256-320px */
-            }
-            
-            /* Mobile floating images adjustments */
-            .floating-img {
-                width: 40% !important;
-                height: 120px !important;
-            }
-            
-            .floating-img:nth-child(1) {
-                top: 10px !important;
-                right: 10px !important;
-            }
-            
-            .floating-img:nth-child(2) {
-                top: 100px !important;
-                left: 10px !important;
-            }
-            
-            .floating-img:nth-child(3) {
-                bottom: 10px !important;
-                right: 10px !important;
-            }
-        }
-        
-        /* Compact project card styles */
-        .compact-card {
-            padding: 20px !important; /* Reduced from 32px */
-        }
-        
-        .compact-image {
-            height: 200px !important; /* Reduced from 256-320px */
-        }
-        
-        .compact-title {
-            font-size: 1.5rem !important; /* Reduced from 2-3rem */
-            margin-bottom: 12px !important; /* Reduced from 16px */
-        }
-        
-        .compact-section {
-            margin-bottom: 16px !important; /* Reduced from 24px */
-        }
-        
-        .compact-section-content {
-            font-size: 0.95rem !important; /* Slightly smaller text */
-            line-height: 1.5 !important;
-        }
-        
-        @media (min-width: 641px) {
-            .compact-card {
-                padding: 24px !important;
-            }
-            
-            .compact-image {
-                height: 220px !important;
-            }
-        }
-        
-        /* Counting animation styles */
-        .counter {
-            display: inline-block;
-            font-weight: bold;
-        }
-        
-        .counter.animate {
-            animation: countUp 2s ease-out forwards;
-        }
-        
-        /* Stats numbers animation */
-        .stat-number {
-            font-variant-numeric: tabular-nums;
-            display: inline-block;
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
         }
     </style>
 </head>
-<body class="text-gray-800 min-h-screen" id="top">
+<body id="top">
+    <a href="#projects" class="skip-link">Skip to projects</a>
 
-    <!-- Updated Header -->
-    <header id="main-header" class="main-header fixed top-0 left-0 w-full h-[60px] bg-dark-bg shadow-lg shadow-black/50 z-50">
-        <div class="nav-content max-w-[1600px] mx-auto flex justify-between items-center px-4 md:px-8 h-full">
-            
-            <!-- Logo/Name Area - Now includes the image logo followed by the name -->
-            <div class="logo-container text-white select-none flex items-center">
-                
-                <!-- Image Logo -->
-                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" 
-                     alt="Logo A" 
-                     class="w-8 h-8 rounded-full mr-3 shadow-md border-2 border-custom-green"
-                     onerror="this.onerror=null; this.src='https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png'" />
-                     
-                <span class="text-lg sm:text-xl font-bold text-custom-green text-shadow-green">
-                    Areeb Rizwan
-                </span>
-            </div>
-            
-            <!-- Navigation Links and Social Icons Wrapper -->
-            <div class="nav-right-wrapper flex items-center space-x-16 md:space-x-8 lg:space-x-16">
-                
-                <nav class="nav-links flex">
-                    <!-- Nav Links -->
-                    <a href="https://areebrizwan.com" id="home-link" onclick="setState('center', 'home-link'); return false;" class="link-item text-text-light no-underline text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Home</a>
-                    
-                    <a href="https://areebrizwan.com/about" id="about-link" onclick="navigateState('left', this.href, 'about-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">About</a>
-                    
-                    <!-- Portfolio Dropdown -->
-                    <div class="dropdown relative ml-6">
-                        <button id="portfolio-dropdown-button" class="link-item flex items-center text-text-light text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green focus:outline-none" aria-expanded="false" aria-controls="portfolio-dropdown-menu">
-                            Portfolio
-                            <i class="fas fa-caret-down ml-1 transition-transform duration-200"></i>
+    <!-- Header -->
+    <header class="site-header" id="main-header">
+        <div class="nav-content">
+            <a href="https://areebrizwan.com" class="logo">
+                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" alt="Areeb Rizwan logo" width="32" height="32">
+                <span class="glow">Areeb Rizwan</span>
+            </a>
+            <div class="desktop-nav">
+                <nav class="nav-links" aria-label="Main">
+                    <a href="https://areebrizwan.com" class="nav-link">Home</a>
+                    <a href="https://areebrizwan.com/about" class="nav-link">About</a>
+                    <div class="dropdown">
+                        <button type="button" id="portfolio-btn" class="nav-link active" aria-expanded="false" aria-controls="portfolio-menu" aria-haspopup="true">
+                            Portfolio <i class="fas fa-caret-down caret" aria-hidden="true"></i>
                         </button>
-                        
-                        <!-- Dropdown Menu -->
-                        <div id="portfolio-dropdown-menu" class="hidden absolute top-full left-1/2 transform -translate-x-1/2 mt-3 w-60 rounded-md shadow-lg bg-black/80 backdrop-blur-sm ring-1 ring-custom-green ring-opacity-5 focus:outline-none z-10" role="menu" aria-orientation="vertical" aria-labelledby="portfolio-dropdown-button">
-                            <div class="py-1" role="none">
-                                <a href="https://areebrizwan.com/portfolio" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); return false;">
-                                    <span class="font-semibold">View All Portfolio</span>
-                                </a>
-                                <hr class="border-gray-700 mx-2">
-                                
-                                <a href="https://areebrizwan.com/portfolio/projects" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Projects
-                                </a>
-                                <a href="https://areebrizwan.com/portfolio/professionalexperience" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Professional Experience
-                                </a>
-                                <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Entrepreneurial Experience
-                                </a>
-                                <a href="https://areebrizwan.com/portfolio/researches" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Researches
-                                </a>
-                                <a href="https://areebrizwan.com/Certifications" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Certifications
-                                </a>
-                                <a href="https://areebrizwan.com/portfolio/achievements" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem" onclick="navigateState('right', this.href, 'portfolio-link'); toggleDropdown(event, 'portfolio-dropdown-menu'); return false;">
-                                    Achievements
-                                </a>
-                            </div>
+                        <div id="portfolio-menu" class="dropdown-menu" role="menu" hidden>
+                            <a href="https://areebrizwan.com/portfolio" role="menuitem"><strong>View All Portfolio</strong></a>
+                            <hr>
+                            <a href="https://areebrizwan.com/portfolio/projects" class="active" aria-current="page" role="menuitem">Projects</a>
+                            <a href="https://areebrizwan.com/portfolio/professionalexperience" role="menuitem">Professional Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" role="menuitem">Entrepreneurial Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/researches" role="menuitem">Researches</a>
+                            <a href="https://areebrizwan.com/Certifications" role="menuitem">Certifications</a>
+                            <a href="https://areebrizwan.com/portfolio/achievements" role="menuitem">Achievements</a>
                         </div>
                     </div>
-                    
-                    <a href="https://areebrizwan.com/blog" id="blog-link" onclick="navigateState('none', this.href, 'blog-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Blog</a>
-                    
-                    <a href="https://areebrizwan.com/contact" id="contact-link" onclick="setState('none', 'contact-link'); return false;" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Contact</a>
+                    <a href="https://areebrizwan.com/blog" class="nav-link">Blog</a>
+                    <a href="https://areebrizwan.com/contact" class="nav-link">Contact</a>
                 </nav>
-                
-                <!-- Social Media Icons -->
-                <div class="social-icons flex items-center space-x-4">
-                    <a href="https://www.linkedin.com/in/areebrizwan" aria-label="LinkedIn" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://www.instagram.com/areeb.riz" aria-label="Instagram" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://github.com/Areebrizz" aria-label="GitHub" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://x.com/areebrizz" aria-label="Twitter" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl">
-                        <i class="fab fa-twitter"></i>
-                    </a>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
                 </div>
+            </div>
+            <button type="button" id="menu-btn" class="menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
 
+        <div id="mobile-menu" class="mobile-menu" hidden>
+            <nav aria-label="Mobile">
+                <a href="https://areebrizwan.com" class="m-link">Home</a>
+                <a href="https://areebrizwan.com/about" class="m-link">About</a>
+                <button type="button" id="m-portfolio-btn" class="m-link active" aria-expanded="false" aria-controls="m-portfolio-menu">
+                    Portfolio <i class="fas fa-chevron-down caret" aria-hidden="true" style="font-size:.8rem"></i>
+                </button>
+                <div id="m-portfolio-menu" class="m-sub" hidden>
+                    <a href="https://areebrizwan.com/portfolio"><strong>View All Portfolio</strong></a>
+                    <a href="https://areebrizwan.com/portfolio/projects" class="active" aria-current="page">Projects</a>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience">Professional Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience">Entrepreneurial Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/researches">Researches</a>
+                    <a href="https://areebrizwan.com/Certifications">Certifications</a>
+                    <a href="https://areebrizwan.com/portfolio/achievements">Achievements</a>
+                </div>
+                <a href="https://areebrizwan.com/blog" class="m-link">Blog</a>
+                <a href="https://areebrizwan.com/contact" class="m-link">Contact</a>
+            </nav>
+            <div class="m-socials">
+                <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
             </div>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main id="content-area" class="content-area pt-8 px-4 md:px-8 max-w-7xl mx-auto bg-light-bg">
-        <!-- Hero Section -->
-        <section class="hero-section mb-16 mt-12">
-            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
-                <div class="lg:w-1/2 animate-fade-in">
-                    <h1 class="hero-title text-5xl md:text-6xl font-black mb-6 text-text-dark">
-                        My <span class="text-custom-green">Projects</span> Portfolio
-                    </h1>
-                    <p class="text-text-medium text-lg mb-8 leading-relaxed">
-                        A collection of my technical projects, each solving real-world problems with innovative solutions. From full-stack applications to AI-powered tools, explore my journey through code and creativity.
-                    </p>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="https://areebrizwan.com/portfolio" class="px-6 py-3 bg-custom-green text-white font-semibold rounded-lg hover:bg-opacity-90 transition-all duration-300 transform hover:-translate-y-1">
-                            <i class="fas fa-rocket mr-2"></i>View Portfolio
-                        </a>
-                        <a href="https://github.com/AreebRizz" target="_blank" class="px-6 py-3 bg-transparent border border-custom-green text-custom-green font-semibold rounded-lg hover:bg-custom-green hover:text-white transition-all duration-300">
-                            <i class="fab fa-github mr-2"></i>GitHub Profile
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Floating Images Container -->
-                <div class="lg:w-1/2 floating-container relative h-96">
-                    <div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-custom-green/10 to-transparent rounded-full blur-3xl"></div>
-                    
-                    <div class="floating-img absolute top-8 right-8 w-56 h-40 rounded-xl overflow-hidden z-10 animate-float" style="animation-delay: 0s;">
-                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-Commerce Project" class="w-full h-full object-cover">
-                    </div>
-                    
-                    <div class="floating-img absolute top-32 left-4 w-48 h-32 rounded-xl overflow-hidden z-20 animate-float" style="animation-delay: 1s;">
-                        <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Health App Project" class="w-full h-full object-cover">
-                    </div>
-                    
-                    <div class="floating-img absolute bottom-8 right-4 w-52 h-36 rounded-xl overflow-hidden z-30 animate-float" style="animation-delay: 2s;">
-                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Task Management Project" class="w-full h-full object-cover">
-                    </div>
-                </div>
+    <main class="container">
+        <section class="hero">
+            <h1>My <span class="green">Projects</span></h1>
+            <p>Things I've built on the shop floor, in the lab and on my laptop: production systems, robots, aircraft, computer vision and engineering tools. Tap any project for the short story behind it.</p>
+            <div class="btn-row">
+                <a href="https://areebrizwan.com/portfolio" class="btn btn-primary"><i class="fas fa-rocket" aria-hidden="true"></i> View Portfolio</a>
+                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-github" aria-hidden="true"></i> GitHub Profile</a>
             </div>
         </section>
 
-        <!-- Stats Section -->
-	<section class="stats-section mb-12">
-   	<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-        	<div class="bg-white p-5 rounded-xl text-center border border-border-light hover:border-custom-green transition-all duration-300 shadow-sm">
-            	<div class="text-3xl font-bold text-custom-green mb-2">
-                	<span class="stat-number" id="projects-count" data-count="25">0</span>+
-            	</div>
-            	<div class="text-text-medium text-sm">Projects Completed</div>
-        	</div>
-        	<div class="bg-white p-5 rounded-xl text-center border border-border-light hover:border-custom-green transition-all duration-300 shadow-sm">
-            	<div class="text-3xl font-bold text-custom-green mb-2">
-                	<span class="stat-number" id="tech-count" data-count="12">0</span>+
-            	</div>
-            	<div class="text-text-medium text-sm">Technologies Mastered</div>
-        	</div>
-        	<div class="bg-white p-5 rounded-xl text-center border border-border-light hover:border-custom-green transition-all duration-300 shadow-sm">
-            	<div class="text-3xl font-bold text-custom-green mb-2">
-                	<span class="stat-number" id="years-count" data-count="2">0</span>+
-            	</div>
-            	<div class="text-text-medium text-sm">Years Experience</div>
-        	</div>
-        	<div class="bg-white p-5 rounded-xl text-center border border-border-light hover:border-custom-green transition-all duration-300 shadow-sm">
-            	<div class="text-3xl font-bold text-custom-green mb-2">
-                	<span class="stat-number" id="satisfaction-count" data-count="100">0</span>%
-            	</div>
-            	<div class="text-text-medium text-sm">Employer Satisfaction</div>
-        	</div>
-    	</div>
-	</section>
+        <section class="stats" aria-label="Highlights">
+            <div class="stat"><div class="stat-value" id="projects-count">19</div><div class="stat-label">Projects</div></div>
+            <div class="stat"><div class="stat-value">12+</div><div class="stat-label">Technologies</div></div>
+            <div class="stat"><div class="stat-value">2+</div><div class="stat-label">Years in Industry</div></div>
+            <div class="stat"><div class="stat-value">3</div><div class="stat-label">Awards Won</div></div>
+        </section>
 
-        <div class="section-divider"></div>
+        <section id="projects" aria-label="Projects">
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button type="button" class="chip" data-filter="all" aria-pressed="true">All<span class="count"></span></button>
+                <button type="button" class="chip" data-filter="industry" aria-pressed="false">Industry &amp; Production<span class="count"></span></button>
+                <button type="button" class="chip" data-filter="robotics" aria-pressed="false">Robotics &amp; Mechanical<span class="count"></span></button>
+                <button type="button" class="chip" data-filter="software" aria-pressed="false">AI &amp; Software<span class="count"></span></button>
+            </div>
 
-<!-- Featured Projects -->
-<section id="featured-projects" class="mb-16">
-    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center text-text-dark">
-        Featured <span class="text-custom-green">Projects</span>
-    </h2>
-    
-    <!-- Project 1 -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.1s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-2/5 p-6">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Industrial Hybrid Energy System Designer (Solar + Grid + Battery)" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Jan 2023</span>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-3/5 p-6 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-solar-panel text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Industrial Hybrid Energy System Designer (Solar + Grid + Battery)</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Industrial energy systems face high electricity costs, reliability requirements, and pressure to reduce carbon emissions with poorly sized renewable systems.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A machine learning application that predicts composite material tensile strength using dual ML models (Neural Network & Linear Regression) based on 9+ material parameters.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">scikit-learn</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://github.com/AreebRizz/energy-system-designer" target="_blank" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Live Demo
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Project 2 (Alternating Layout) -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.15s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-3/5 p-6 order-2 lg:order-1 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-robot text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Additive Manufacturing Digital Twin</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Predicting thermal history, microstructure evolution, and defect risks in Laser Powder Bed Fusion (LPBF) is complex and requires specialized knowledge.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A physics-informed simulation platform combined with data-driven components to predict melt pool geometry, grain size evolution, and defect risks in additive manufacturing processes.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">TensorFlow</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Matplotlib</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">SciPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://github.com/AreebRizz/additive-manufacturing-twin" target="_blank" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fab fa-github mr-2"></i> View Source Code
-                    </a>
-                </div>
-            </div>
-            
-            <div class="lg:w-2/5 p-6 order-1 lg:order-2">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Additive Manufacturing Digital Twin" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Aug 2023</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Project 3 -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.2s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-2/5 p-6">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="EcoLens - Advanced LCA Intelligence Platform" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Nov 2023</span>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-3/5 p-6 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-leaf text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">EcoLens - Advanced LCA Intelligence Platform</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Traditional Life Cycle Assessment (LCA) software is complex, expensive, and inaccessible to non-experts. Sustainability data is fragmented, and meeting ISO compliance for Environmental Product Declarations (EPDs) is time-consuming.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A professional-grade LCA platform that democratizes environmental impact analysis with guided workflows for beginners and advanced tools for experts. Provides ISO 14040/44 compliance, statistical validation, and automated EPD preparation.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Matplotlib</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Django</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">PostgreSQL</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://areebrizwan.com/projects/ecolens-case-study" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Case Study
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
+            <div class="grid" id="project-grid"></div>
+            <noscript><p class="empty">Turn on JavaScript to browse projects, or see my <a class="green" href="https://github.com/Areebrizz">GitHub</a>.</p></noscript>
+            <p class="empty" id="empty-msg" hidden>No projects in this category yet.</p>
+        </section>
 
-    <!-- Project 4 - MES -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.25s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-3/5 p-6 order-2 lg:order-1 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-industry text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">MMCL Production Ultimate Database</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Manufacturing companies lack integrated systems for production tracking, quality control, and user management in a single platform.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A comprehensive production management system with real-time production line visualization, quality metrics tracking, user authentication, and audit logging.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Supabase</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">TensorFlow</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">MES</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://github.com/AreebRizz/mmcl-production-database" target="_blank" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fab fa-github mr-2"></i> View Source Code
-                    </a>
-                </div>
+        <section class="cta-band">
+            <h2>Want the details behind a project?</h2>
+            <p>I'm happy to walk through the design decisions, data and results.</p>
+            <div class="btn-row">
+                <a href="https://areebrizwan.com/contact" class="btn btn-primary"><i class="fas fa-envelope" aria-hidden="true"></i> Get in Touch</a>
+                <a href="https://areebrizwan.com/portfolio/researches" class="btn btn-ghost"><i class="fas fa-flask" aria-hidden="true"></i> See My Research</a>
             </div>
-            
-            <div class="lg:w-2/5 p-6 order-1 lg:order-2">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Production MES" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Feb 2023</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Project 5 - Virtual Materials Testing Laboratory (VMTL) -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.3s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-2/5 p-6">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Virtual Materials Testing Laboratory (VMTL)" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Jun 2023</span>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-3/5 p-6 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-flask text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Virtual Materials Testing Laboratory (VMTL)</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Physical materials testing requires expensive equipment and specialized facilities, limiting accessibility for education and research.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A comprehensive virtual laboratory for simulating material testing, microstructure design, and alloy development with ISO 6892-1 alignment. Enables virtual experiments without physical equipment.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Node.js</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">SciPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://areebrizwan.com/projects/vmtl-documentation" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Documentation
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Project 6 - Advanced Composite Material Tensile Strength Predictor -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.35s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-3/5 p-6 order-2 lg:order-1 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-cube text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Advanced Composite Material Tensile Strength Predictor</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Predicting tensile strength of composite materials requires extensive experimental testing which is time-consuming and expensive.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A machine learning application that predicts composite material tensile strength using dual ML models (Neural Network & Linear Regression) based on 9+ material parameters.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">scikit-learn</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">TensorFlow</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://github.com/AreebRizz/composite-material-predictor" target="_blank" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fab fa-github mr-2"></i> View Source Code
-                    </a>
-                </div>
-            </div>
-            
-            <div class="lg:w-2/5 p-6 order-1 lg:order-2">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1620336655055-bd87c8d4b6c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Advanced Composite Material" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Apr 2023</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Project 7 - AI-Based Solar PV Fault Detection -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.4s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-2/5 p-6">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="AI-Based Solar PV Fault Detection" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Sep 2023</span>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-3/5 p-6 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-solar-panel text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">AI-Based Solar PV Fault Detection</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Early detection of faults in solar photovoltaic systems is challenging, leading to reduced efficiency and unexpected maintenance costs.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        An AI-powered decision-support system for anomaly detection, fault diagnosis, and performance monitoring of solar PV systems with IEC 61724 compliance.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">IEC 61724</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">scikit-learn</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">TensorFlow</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://github.com/AreebRizz/solar-pv-fault-detection" target="_blank" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Live Demo
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Project 8 - Factory Energy Retrofit Simulator -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.45s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-3/5 p-6 order-2 lg:order-1 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-cogs text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Factory Energy Retrofit Simulator</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Industrial facilities struggle with escalating energy costs and inefficient motor/lighting systems, lacking tools for rapid energy audit and retrofit analysis.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        A professional industrial energy audit tool that simulates motor upgrades, VFD installation, and LED retrofits with financial projections and prioritized recommendations.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">NumPy</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Matplotlib</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://areebrizwan.com/projects/factory-energy-case-study" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Case Study
-                    </a>
-                </div>
-            </div>
-            
-            <div class="lg:w-2/5 p-6 order-1 lg:order-2">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Factory Energy Retrofit Simulator" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Mar 2024</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Project 9 - Supply Chain Management -->
-    <div class="project-card mb-10 bg-white rounded-2xl overflow-hidden border border-border-light animate-slide-up shadow-md compact-card" style="animation-delay: 0.5s;">
-        <div class="flex flex-col lg:flex-row">
-            <div class="lg:w-2/5 p-6">
-                <div class="project-image-content compact-image rounded-xl overflow-hidden mb-4 shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Supply Chain Management" 
-                         class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
-                </div>
-                <div class="flex justify-center">
-                    <div class="inline-flex items-center px-3 py-1.5 bg-custom-green/10 text-custom-green rounded-full text-sm">
-                        <i class="fas fa-calendar-alt mr-2"></i>
-                        <span>Oct 2023</span>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-3/5 p-6 flex flex-col justify-center">
-                <div class="flex items-center mb-3">
-                    <div class="w-10 h-10 rounded-full bg-custom-green/10 flex items-center justify-center mr-3">
-                        <i class="fas fa-truck text-custom-green text-lg"></i>
-                    </div>
-                    <h3 class="project-name compact-title font-bold text-text-dark">Industrial Supply Chain Optimization System</h3>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-exclamation-circle mr-2 text-sm"></i> Problem Statement
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        Manufacturing companies struggle with supply chain inefficiencies, inventory management, and coordination between suppliers, manufacturers, and distributors.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-lightbulb mr-2 text-sm"></i> Solution
-                    </div>
-                    <div class="section-content compact-section-content text-text-medium">
-                        An end-to-end supply chain optimization platform with real-time tracking, predictive analytics for demand forecasting, automated inventory management, and supplier integration.
-                    </div>
-                </div>
-                
-                <div class="description-section compact-section mb-4">
-                    <div class="section-heading text-custom-green font-semibold text-base mb-1 flex items-center">
-                        <i class="fas fa-cogs mr-2 text-sm"></i> Technologies Used
-                    </div>
-                    <div class="tech-tags flex flex-wrap gap-2">
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Python</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Pandas</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Streamlit</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">scikit-learn</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Plotly</span>
-                        <span class="tech-tag px-3 py-1.5 rounded-full text-xs font-medium">Supabase</span>
-                    </div>
-                </div>
-                
-                <div class="mt-4">
-                    <a href="https://areebrizwan.com/projects/supply-chain-case-study" class="inline-flex items-center text-custom-green hover:text-white hover:bg-custom-green border border-custom-green px-4 py-2 rounded-lg transition-all duration-300 text-sm cursor-pointer">
-                        <i class="fas fa-external-link-alt mr-2"></i> View Case Study
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
+        </section>
     </main>
 
-    <!-- Updated Footer with Bulge Design -->
-    <footer id="footer" role="contentinfo" class="footer-bulge text-text-medium text-base pt-10 pb-6 relative">
-        <!-- Arrow Container (Integrated into the bulge) -->
-        <a href="#top" class="top-button-container flex items-center justify-center" aria-label="Back to top">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition duration-300">
-                <polyline points="18 15 12 9 6 15"></polyline>
-            </svg>
-        </a>
-        
-        <!-- Main footer content -->
-        <div class="max-w-screen-xl mx-auto px-5">
-            <div class="flex flex-col lg:flex-row items-center justify-between">
-                
-                <!-- Left Section (Copyright) -->
-                <div class="order-2 lg:order-1 text-center lg:text-left mt-4 lg:mt-0">
-                    <a href="https://areebrizwan.com" class="link-glow-hover hover:text-custom-green transition duration-300 font-medium">
-                        © 2025 Muhammad Areeb Rizwan Siddiqui
-                    </a>
+    <!-- Project details dialog -->
+    <dialog class="pd" id="project-dialog" aria-labelledby="pd-title">
+        <div class="pd-scroll">
+            <div class="pd-hero">
+                <span class="pd-handle" aria-hidden="true"></span>
+                <img id="pd-img" src="" alt="" decoding="async">
+                <button type="button" class="pd-close" id="pd-close" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+                <div class="pd-hero-text">
+                    <p class="pd-meta" id="pd-meta"></p>
+                    <h2 class="pd-title" id="pd-title"></h2>
                 </div>
-                
-                <!-- Right Section (Navigation) -->
-                <nav id="nav-footer" class="order-1 lg:order-2">
-                    <ul class="flex flex-wrap justify-center space-x-3 sm:space-x-5 text-sm sm:text-base">
-                        <li><a href="https://areebrizwan.com" onclick="navigateState('center', this.href, 'home-link'); return false;" class="link-glow-hover hover:text-custom-green transition duration-300 rounded-sm font-medium">Home</a></li>
-                        <li><a href="https://areebrizwan.com/about" onclick="navigateState('left', this.href, 'about-link'); return false;" class="link-glow-hover hover:text-custom-green transition duration-300 rounded-sm font-medium">About</a></li>
-                        <li><a href="https://areebrizwan.com/portfolio" onclick="navigateState('right', this.href, 'portfolio-link'); return false;" class="link-glow-hover hover:text-custom-green transition duration-300 rounded-sm font-medium">Portfolio</a></li>
-                        <li><a href="https://areebrizwan.com/blog" onclick="navigateState('none', this.href, 'blog-link'); return false;" class="link-glow-hover hover:text-custom-green transition duration-300 rounded-sm font-medium">Blog</a></li>
-                        <li><a href="https://areebrizwan.com/contact" onclick="navigateState('none', this.href, 'contact-link'); return false;" class="link-glow-hover hover:text-custom-green transition duration-300 rounded-sm font-medium">Contact</a></li>
-                    </ul>
-                </nav>
             </div>
+            <div class="pd-body" id="pd-body"></div>
+        </div>
+        <div class="pd-foot">
+            <button type="button" class="pd-nav" id="pd-prev"><i class="fas fa-arrow-left" aria-hidden="true"></i><span></span></button>
+            <button type="button" class="pd-nav" id="pd-next"><span></span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+    </dialog>
+
+    <footer class="footer">
+        <a href="#top" class="to-top" aria-label="Back to top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+        <div class="container footer-inner">
+            <nav aria-label="Footer">
+                <ul>
+                    <li><a href="https://areebrizwan.com">Home</a></li>
+                    <li><a href="https://areebrizwan.com/about">About</a></li>
+                    <li><a href="https://areebrizwan.com/portfolio">Portfolio</a></li>
+                    <li><a href="https://areebrizwan.com/blog">Blog</a></li>
+                    <li><a href="https://areebrizwan.com/contact">Contact</a></li>
+                </ul>
+            </nav>
+            <small><a href="https://areebrizwan.com">© <span id="footer-year">2026</span> Muhammad Areeb Rizwan Siddiqui</a></small>
         </div>
     </footer>
 
     <script>
-        // Header navigation functionality
-        const navLinks = document.querySelectorAll('.link-item');
-        const portfolioButton = document.getElementById('portfolio-dropdown-button');
-        const portfolioMenu = document.getElementById('portfolio-dropdown-menu');
-        const header = document.getElementById('main-header');
-        const body = document.body;
-        const mobileBreakpoint = 640; // Matches CSS breakpoint
-        
-        /**
-         * Toggles the visibility of the dropdown menu.
-         * @param {Event} event - The click event.
-         * @param {string} menuId - The ID of the menu element.
-         */
-        function toggleDropdown(event, menuId) {
-            event.preventDefault();
-            event.stopPropagation();
-            
-            const menu = document.getElementById(menuId);
-            const button = document.getElementById(menuId.replace('-menu', '-button'));
-            const caret = button.querySelector('.fa-caret-down');
-            
-            const isMobile = window.innerWidth <= mobileBreakpoint;
-            
-            if (isMobile) {
-                // Mobile behavior
-                const isActive = menu.classList.contains('active');
-                if (isActive) {
-                    menu.classList.remove('active');
-                    menu.classList.add('hidden');
-                    button.setAttribute('aria-expanded', 'false');
-                    if (caret) caret.classList.remove('rotate-180');
-                } else {
-                    menu.classList.add('active');
-                    menu.classList.remove('hidden');
-                    button.setAttribute('aria-expanded', 'true');
-                    if (caret) caret.classList.add('rotate-180');
-                }
-            } else {
-                // Desktop behavior
-                const isHidden = menu.classList.contains('hidden');
-                
-                if (isHidden) {
-                    // Show menu
-                    menu.classList.remove('hidden');
-                    button.setAttribute('aria-expanded', 'true');
-                    if (caret) caret.classList.add('rotate-180');
-                } else {
-                    // Hide menu
-                    menu.classList.add('hidden');
-                    button.setAttribute('aria-expanded', 'false');
-                    if (caret) caret.classList.remove('rotate-180');
-                }
-            }
-        }
+    (function () {
+        'use strict';
 
-        // Attach the toggle function to the Portfolio button
-        if (portfolioButton) {
-            portfolioButton.addEventListener('click', (event) => toggleDropdown(event, 'portfolio-dropdown-menu'));
+        /* =================================================================
+           PROJECTS — edit everything here.
+           img:     thumbnail URL. Commons placeholders use commons(file).
+                    Swap in your own photo URL any time.
+           credit:  photo credit shown in the details window (keep it for
+                    Wikimedia photos — their licences require attribution).
+           links:   [label, url, icon] buttons shown in the details window.
+           ================================================================= */
+        var OWN = 'https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/';
+        function commons(file, w) {
+            return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file) + '?width=' + (w || 640);
         }
+        function commonsPage(file) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(file); }
 
-        // Close the dropdown if the user clicks outside of it
-        document.addEventListener('click', function(event) {
-            const dropdownContainer = document.querySelector('.dropdown');
-            const isMobile = window.innerWidth <= mobileBreakpoint;
-            
-            // Check if the click is outside the dropdown container AND the menu is currently visible
-            if (dropdownContainer && !dropdownContainer.contains(event.target)) {
-                if (isMobile) {
-                    // On mobile, check for active class
-                    if (portfolioMenu.classList.contains('active')) {
-                        portfolioMenu.classList.remove('active');
-                        portfolioMenu.classList.add('hidden');
-                        portfolioButton.setAttribute('aria-expanded', 'false');
-                        const caret = portfolioButton.querySelector('.fa-caret-down');
-                        if (caret) caret.classList.remove('rotate-180');
-                    }
-                } else {
-                    // On desktop, check for hidden class
-                    if (!portfolioMenu.classList.contains('hidden')) {
-                        portfolioMenu.classList.add('hidden');
-                        portfolioButton.setAttribute('aria-expanded', 'false');
-                        const caret = portfolioButton.querySelector('.fa-caret-down');
-                        if (caret) caret.classList.remove('rotate-180');
-                    }
-                }
+        var CATS = { industry: 'Industry & Production', robotics: 'Robotics & Mechanical', software: 'AI & Software' };
+
+        var projects = [
+            /* ---------------- Industry & Production ---------------- */
+            {
+                slug: 'production-mes', cat: 'industry', icon: 'fa-industry',
+                title: 'Production MES', org: 'Master Motor', date: 'Aug 2025 – Jan 2026', status: 'Deployed',
+                summary: 'Live tracking of cycle time, downtime, OEE and first-pass yield.',
+                own: 'MMCL.png',
+                overview: 'Production tracking, quality checks and user management weren\'t in one place at Master Motor, so nobody had a live picture of how the line was doing. I built a full-stack Manufacturing Execution System to bring it together.',
+                did: ['Live dashboards for cycle time, downtime, OEE and first-pass yield', 'Production-line view and quality metrics tracking', 'User logins and an audit log of every change'],
+                tags: ['MES', 'Python', 'Supabase', 'Streamlit', 'OEE'],
+                links: [['Source code', 'https://github.com/Areebrizz/mmcl-production-database', 'fab fa-github']]
+            },
+            {
+                slug: 'vr-digital-shadow', cat: 'industry', icon: 'fa-vr-cardboard',
+                title: 'VR Digital Shadow of an Assembly Line', org: 'NED University', date: 'Oct 2026 – Present', status: 'Ongoing',
+                summary: 'An automotive assembly line you can walk through on a Meta Quest 3S.',
+                file: 'Oculus_Quest_II_(50844634326).jpg', author: 'Maximilian Prandstätter',
+                overview: 'An independent research collaboration with Dr Muhammad Wasif in NED\'s Industrial & Manufacturing Engineering department. I\'m building a digital shadow of an automotive assembly line in Unity that runs on a Meta Quest 3S headset.',
+                did: ['Modelling the assembly line in Unity', 'Running it standalone on Meta Quest 3S', 'Built for layout visualisation, workflow analysis and operator training'],
+                tags: ['Unity', 'Meta Quest 3S', 'VR/AR', 'Digital Shadow']
+            },
+            {
+                slug: 'smart-air-monitoring', cat: 'industry', icon: 'fa-wind',
+                title: 'Smart Air Monitoring System', org: 'Master Motor', date: 'Jul – Aug 2025',
+                summary: 'My award-winning university IoT prototype, scaled up for the shop floor.',
+                file: 'Air_Quality_Sensor_Provides_Big_Data_for_Visualization.jpg', author: 'Wikimedia Commons',
+                overview: 'This started as my IoT air-monitoring prototype at NED. At Master Motor I took it from a lab prototype to an industrial HVAC application on the shop floor.',
+                did: ['Closed-loop workflow: sensor readings drive the HVAC response', 'Scaled from a university prototype to an industrial setting', 'Part of Master Motor\'s AI & digital manufacturing work'],
+                outcome: 'The original prototype won Best IoT Project – Air Monitoring at NED\'s Intelligent Mechanical Engineering Systems Lab (Apr 2024).',
+                tags: ['IIoT', 'Sensors', 'HVAC Control', 'Industry 4.0']
+            },
+            {
+                slug: 'spare-parts-system', cat: 'industry', icon: 'fa-boxes-stacked',
+                title: 'Automated Spare-Parts System', org: 'SM Denim Mills', date: 'Jun – Nov 2024',
+                summary: 'A structured spare-parts system that cut downtime by 15%.',
+                own: 'smdenim.png',
+                overview: 'After analysing a plant shutdown at SM Denim, I led a 25-member team to put a structured, automated spare-parts system in place.',
+                did: ['Shutdown analysis to find where time was lost', 'Led a 25-member team', 'Structured, automated spare-parts system'],
+                outcome: 'Machine downtime cut by 15%.',
+                tags: ['Maintenance', 'Inventory Control', 'Leadership']
+            },
+
+            /* ---------------- Robotics & Mechanical ---------------- */
+            {
+                slug: 'agv', cat: 'robotics', icon: 'fa-robot',
+                title: 'Automated Guided Vehicle', org: 'Robotics', date: 'Oct 2026 – Present', status: 'Ongoing',
+                summary: 'Designing and building an AGV for loads up to 30 kg.',
+                file: 'AGV_-_Automated_Guided_Vehicle.jpg', author: 'Marta Veverica',
+                overview: 'An automated guided vehicle I\'m designing, simulating and building end to end.',
+                did: ['Mechanical design', 'Simulation', 'Fabrication'],
+                outcome: 'Target payload: up to 30 kg.',
+                tags: ['SOLIDWORKS', 'Simulation', 'Fabrication']
+            },
+            {
+                slug: 'lower-limb-exoskeleton', cat: 'robotics', icon: 'fa-person-walking',
+                title: 'Lower-Limb Exoskeleton', org: 'Biomechanics', date: 'Feb – Jun 2026',
+                summary: 'Modelling how an exoskeleton should assist human walking.',
+                file: 'Pneumatically_Energized_and_Actuated_Robotic_Leg_(PEARL).jpg', author: 'Wikimedia Commons',
+                overview: 'A study of what a lower-limb exoskeleton needs to do to help someone walk. I worked through the research and built mechanical models of the problem.',
+                did: ['Literature review of existing exoskeletons', 'Gait mechanics and actuation requirements', 'Adaptive assistance strategies'],
+                tags: ['Gait Mechanics', 'Mechanical Modelling', 'Actuation']
+            },
+            {
+                slug: 'weedbot', cat: 'robotics', icon: 'fa-seedling',
+                title: 'WeedBot', org: 'NCAI, NED University', date: 'Apr 2022 – Mar 2023',
+                summary: 'A weeding robot, about 30% cheaper after a design rethink.',
+                file: 'Titan_FT35_FarmWise3.jpg', author: 'PaulineCant',
+                overview: 'Part of the Smart Agriculture Initiative at the National Center of Artificial Intelligence (NCAI), NED. I led a 3-member team designing a robot to remove weeds.',
+                did: ['Led a 3-member design team', 'Reworked the design and materials to bring cost down'],
+                outcome: 'About 30% cost reduction through design and material optimisation.',
+                tags: ['Agri-Robotics', 'Mechanical Design', 'Prototyping']
+            },
+            {
+                slug: 'h-tail-rc-aircraft', cat: 'robotics', icon: 'fa-plane',
+                title: 'H-Tail RC Aircraft', org: 'PropellAir National Competition', date: 'Jul 2022', status: 'Award',
+                summary: 'Our RC plane won the Safest Design Award.',
+                file: 'Gwsformosabrushless.jpg', author: 'SayCheese!',
+                overview: 'For the PropellAir National Competition I led a 5-member team to design and build an H-tail radio-controlled aircraft.',
+                did: ['Led a 5-member team', 'Airframe design with an H-tail layout', 'Build and test'],
+                outcome: 'Safest Design Award and a PKR 60,000 sponsorship.',
+                tags: ['Aerodynamics', 'CAD', 'Fabrication']
+            },
+            {
+                slug: 'eaf-de-dusting-plant', cat: 'robotics', icon: 'fa-smog',
+                title: 'De-Dusting Plant for an Arc Furnace', org: 'Final-Year Thesis, NED', date: '2024',
+                summary: 'Fume extraction for an electric arc furnace, sized for 150,000 CFM.',
+                file: 'Melt_Down_uddeholm.jpg', author: 'Uddeholms AB',
+                overview: 'My final-year project at NED: design automation and a feasibility study for an advanced de-dusting plant that pulls 150,000 CFM of fumes and waste gases away from an electric arc furnace.',
+                did: ['Design automation for the extraction system', 'Feasibility analysis of the plant'],
+                tags: ['Design Automation', 'Air Handling', 'Feasibility Study']
+            },
+
+            /* ---------------- AI & Software ---------------- */
+            {
+                slug: 'human-safety-detection', cat: 'software', icon: 'fa-user-shield',
+                title: 'Human Safety Detection System', org: 'Computer Vision · Edge AI', date: 'Jul – Sep 2026',
+                summary: 'Real-time person detection on a Jetson Nano.',
+                file: 'NVIDIA_Jetson_Nano_Developer_Kit_(40790261993).jpg', author: 'Thomas Amberg',
+                overview: 'A computer-vision system on a Jetson Nano that spots people in real time in an operational cargo-unloading area.',
+                did: ['Real-time human detection', 'Runs on the edge, on a Jetson Nano', 'Set up in a live cargo-unloading area'],
+                tags: ['Jetson Nano', 'Computer Vision', 'Edge AI']
+            },
+            {
+                slug: 'weld-quality-detection', cat: 'software', icon: 'fa-eye',
+                title: 'Automated Weld Quality Detection', org: 'Master Motor', date: '2026', status: 'Ongoing',
+                summary: 'AI-based weld quality checks for the production line.',
+                file: 'Modern_Mig_Welding.jpg', author: 'Prowelder87',
+                overview: 'I\'m co-leading automated welding quality detection as part of Master Motor\'s AI and digital manufacturing programme, alongside the Production MES and Smart Air Monitoring.',
+                did: ['Co-leading the initiative', 'AI-based detection of weld quality'],
+                tags: ['AI', 'Computer Vision', 'Quality Control']
+            },
+            {
+                slug: 'hybrid-energy-designer', cat: 'software', icon: 'fa-solar-panel',
+                title: 'Hybrid Energy System Designer', org: 'Energy Tool', date: 'Jan 2023',
+                summary: 'Sizes solar, grid and battery systems for industrial sites.',
+                file: 'Tesvolt_battery_energy_storage_system_Rheineck.jpg', author: 'Wikimedia Commons',
+                overview: 'Industrial sites pay a lot for electricity, need reliable power and are under pressure to cut emissions, but renewable systems are often sized badly. This tool sizes solar, grid and battery combinations against an industrial load.',
+                did: ['Compares solar, grid and battery combinations', 'Weighs cost, reliability and emissions side by side'],
+                tags: ['Streamlit', 'scikit-learn', 'Pandas', 'NumPy', 'Plotly'],
+                links: [['View project', 'https://github.com/Areebrizz/energy-system-designer', 'fab fa-github']]
+            },
+            {
+                slug: 'additive-manufacturing-twin', cat: 'software', icon: 'fa-layer-group',
+                title: 'Additive Manufacturing Digital Twin', org: 'Additive Manufacturing', date: 'Aug 2023',
+                summary: 'Predicts melt pool, grain size and defect risk in metal 3D printing.',
+                file: 'FZU_3Dprinting_1.jpg', author: 'Wikimedia Commons',
+                overview: 'Predicting thermal history, microstructure and defects in Laser Powder Bed Fusion usually needs specialist knowledge. I built a physics-informed simulation with data-driven parts to make that easier.',
+                did: ['Melt-pool geometry prediction', 'Grain-size evolution', 'Defect-risk estimates'],
+                tags: ['Python', 'NumPy', 'SciPy', 'TensorFlow', 'Streamlit'],
+                links: [['Source code', 'https://github.com/Areebrizz/additive-manufacturing-twin', 'fab fa-github']]
+            },
+            {
+                slug: 'ecolens', cat: 'software', icon: 'fa-leaf',
+                title: 'EcoLens – LCA Platform', org: 'Sustainability', date: 'Nov 2023',
+                summary: 'Life cycle assessment that non-experts can actually use.',
+                file: 'Plastic_bottles_for_recycling.jpg', author: 'Wikimedia Commons',
+                overview: 'Life Cycle Assessment software is expensive and hard to learn, and preparing ISO-compliant Environmental Product Declarations takes a long time. EcoLens offers guided workflows for beginners and deeper tools for experts.',
+                did: ['Guided LCA workflows for beginners', 'Aligned with ISO 14040/44', 'Statistical validation and automated EPD preparation'],
+                tags: ['Django', 'PostgreSQL', 'Pandas', 'NumPy', 'Plotly']
+            },
+            {
+                slug: 'virtual-materials-lab', cat: 'software', icon: 'fa-flask',
+                title: 'Virtual Materials Testing Lab', org: 'Materials Engineering', date: 'Jun 2023',
+                summary: 'Run materials tests without the lab equipment.',
+                file: 'Modern_universal_testing_machine.jpg', author: 'Wikimedia Commons',
+                overview: 'Real materials testing needs expensive machines and facilities, which keeps it out of reach for a lot of students and researchers. VMTL simulates the tests instead.',
+                did: ['Virtual material tests aligned with ISO 6892-1', 'Microstructure design', 'Alloy development experiments'],
+                tags: ['Python', 'Streamlit', 'SciPy', 'Pandas', 'Plotly']
+            },
+            {
+                slug: 'composite-strength-predictor', cat: 'software', icon: 'fa-cube',
+                title: 'Composite Strength Predictor', org: 'Machine Learning', date: 'Apr 2023',
+                summary: 'Predicts composite tensile strength from 9+ material parameters.',
+                file: 'Carbon_fibre_weave.jpg', author: 'Christine Twigg',
+                overview: 'Finding a composite\'s tensile strength normally means a lot of physical testing. This app predicts it from the material parameters instead.',
+                did: ['Two models side by side: neural network and linear regression', 'Takes 9+ material parameters as input'],
+                tags: ['scikit-learn', 'TensorFlow', 'Streamlit', 'Pandas', 'Plotly'],
+                links: [['Source code', 'https://github.com/Areebrizz/composite-material-predictor', 'fab fa-github']]
+            },
+            {
+                slug: 'solar-pv-fault-detection', cat: 'software', icon: 'fa-solar-panel',
+                title: 'Solar PV Fault Detection', org: 'AI · Renewable Energy', date: 'Sep 2023',
+                summary: 'AI fault detection and monitoring for solar PV plants.',
+                file: 'Photovoltaik.jpg', author: 'Lutz Weidner',
+                overview: 'Faults in solar PV systems are easy to miss until output drops or something breaks. This is a decision-support tool that flags them early.',
+                did: ['Anomaly detection and fault diagnosis', 'Performance monitoring following IEC 61724'],
+                tags: ['Python', 'scikit-learn', 'TensorFlow', 'Streamlit', 'IEC 61724'],
+                links: [['View project', 'https://github.com/Areebrizz/solar-pv-fault-detection', 'fab fa-github']]
+            },
+            {
+                slug: 'factory-energy-retrofit', cat: 'software', icon: 'fa-bolt',
+                title: 'Factory Energy Retrofit Simulator', org: 'Energy Audit Tool', date: 'Mar 2024',
+                summary: 'Models motor, VFD and LED upgrades with financial projections.',
+                file: 'Detailed_view_of_a_cutaway_electric_motor_showing_internal_parts_and_design.jpg', author: 'Wikimedia Commons',
+                overview: 'Factories lose a lot of money to old motors and lighting, but a proper energy audit takes time. This tool lets you test retrofit options quickly.',
+                did: ['Simulates motor upgrades, VFDs and LED retrofits', 'Financial projections for each option', 'Ranks recommendations by priority'],
+                tags: ['Python', 'Streamlit', 'Pandas', 'Plotly']
+            },
+            {
+                slug: 'supply-chain-optimizer', cat: 'software', icon: 'fa-truck',
+                title: 'Supply Chain Optimization System', org: 'Operations', date: 'Oct 2023',
+                summary: 'Tracking, forecasting and inventory in one platform.',
+                file: 'Cranes_at_Seaforth_Container_Terminal_1.jpg', author: 'Rodhullandemu',
+                overview: 'Manufacturers often struggle to coordinate suppliers, plants and distributors and to keep inventory under control. This platform puts that in one place.',
+                did: ['Real-time tracking', 'Demand forecasting', 'Automated inventory management and supplier integration'],
+                tags: ['Python', 'Pandas', 'scikit-learn', 'Streamlit', 'Supabase']
             }
+        ];
+
+        /* ---------- Helpers ---------- */
+        function esc(s) {
+            return String(s).replace(/[&<>"']/g, function (c) {
+                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+            });
+        }
+        function imgFor(p, w) { return p.own ? OWN + p.own : commons(p.file, w); }
+
+        /* ---------- Render tiles ---------- */
+        var grid = document.getElementById('project-grid');
+        var html = '';
+        projects.forEach(function (p, i) {
+            html +=
+                '<button type="button" class="tile" data-i="' + i + '" data-cat="' + p.cat + '" aria-haspopup="dialog" aria-label="' + esc(p.title) + ': view details">' +
+                    '<div class="tile-img">' +
+                        '<span class="fallback" aria-hidden="true"><i class="fas ' + p.icon + '"></i></span>' +
+                        '<img src="' + imgFor(p, 480) + '" alt="" loading="lazy" decoding="async" width="480" height="300" onerror="this.remove()">' +
+                        '<div class="badges"><span class="badge badge-date">' + esc(p.date) + '</span>' +
+                            (p.status ? '<span class="badge badge-status">' + esc(p.status) + '</span>' : '') + '</div>' +
+                    '</div>' +
+                    '<div class="tile-body">' +
+                        '<span class="tile-cat">' + esc(p.org) + '</span>' +
+                        '<span class="tile-title">' + esc(p.title) + '</span>' +
+                        '<span class="tile-sum">' + esc(p.summary) + '</span>' +
+                        '<span class="tile-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>' +
+                    '</div>' +
+                '</button>';
+        });
+        grid.innerHTML = html;
+        var tiles = Array.prototype.slice.call(grid.querySelectorAll('.tile'));
+        document.getElementById('projects-count').textContent = projects.length;
+
+        /* ---------- Filters ---------- */
+        var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+        var emptyMsg = document.getElementById('empty-msg');
+        var activeFilter = 'all';
+        function visibleIndexes() {
+            return projects.map(function (p, i) { return i; }).filter(function (i) {
+                return activeFilter === 'all' || projects[i].cat === activeFilter;
+            });
+        }
+        chips.forEach(function (chip) {
+            var f = chip.dataset.filter;
+            chip.querySelector('.count').textContent = '(' + (f === 'all' ? projects.length : projects.filter(function (p) { return p.cat === f; }).length) + ')';
+            chip.addEventListener('click', function () {
+                activeFilter = f;
+                chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
+                tiles.forEach(function (t) { t.hidden = !(f === 'all' || t.dataset.cat === f); });
+                emptyMsg.hidden = visibleIndexes().length > 0;
+            });
         });
 
-        /**
-         * Refactored state setting for CLICKS/LINKS
-         * @param {string} targetState - The target state ('center', 'left', 'right', 'none')
-         * @param {string} linkId - The ID of the currently active link (e.g., 'home-link')
-         */
-        function setState(targetState, linkId) {
-            // Reset all link active states
-            navLinks.forEach(link => {
-                link.classList.remove('active-link', 'text-custom-green', 'text-shadow-green');
-                link.classList.add('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
-            });
-            
-            // Handle the Portfolio button separately
-            if (portfolioButton) {
-                portfolioButton.classList.remove('active-link', 'text-custom-green', 'text-shadow-green');
-                portfolioButton.classList.add('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
+        /* ---------- Details dialog ---------- */
+        var dlg = document.getElementById('project-dialog');
+        var dImg = document.getElementById('pd-img');
+        var dMeta = document.getElementById('pd-meta');
+        var dTitle = document.getElementById('pd-title');
+        var dBody = document.getElementById('pd-body');
+        var dPrev = document.getElementById('pd-prev');
+        var dNext = document.getElementById('pd-next');
+        var scroller = dlg.querySelector('.pd-scroll');
+        var supportsDialog = typeof dlg.showModal === 'function';
+        var shade = null;
+        var current = -1;
+        var lastTile = null;
+        var pushedHash = false;
+
+        function fill(i) {
+            var p = projects[i];
+            current = i;
+            dImg.src = imgFor(p, 960);
+            dImg.alt = p.title;
+            dMeta.textContent = p.org + ' · ' + p.date + (p.status ? ' · ' + p.status : '');
+            dTitle.textContent = p.title;
+
+            var b = '<p class="pd-overview">' + esc(p.overview) + '</p>';
+            if (p.did && p.did.length) {
+                b += '<h3 class="pd-h">What I did</h3><ul class="pd-list">' + p.did.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>';
             }
+            if (p.outcome) b += '<div class="pd-outcome"><i class="fas fa-trophy" aria-hidden="true"></i><span>' + esc(p.outcome) + '</span></div>';
+            b += '<h3 class="pd-h">Tools</h3><div class="pd-tags">' + p.tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div>';
+            if (p.links && p.links.length) {
+                b += '<div class="pd-links">' + p.links.map(function (l) {
+                    return '<a class="btn btn-ghost" href="' + esc(l[1]) + '" target="_blank" rel="noopener"><i class="' + l[2] + '" aria-hidden="true"></i> ' + esc(l[0]) + '</a>';
+                }).join('') + '</div>';
+            }
+            if (p.file) {
+                b += '<p class="pd-credit">Placeholder photo: ' + esc(p.author) + ', via <a href="' + commonsPage(p.file) + '" target="_blank" rel="noopener">Wikimedia Commons</a> (see page for licence).</p>';
+            }
+            dBody.innerHTML = b;
+            scroller.scrollTop = 0;
 
-            // Set the new active state/link
-            const activeLink = document.getElementById(linkId);
-            // Since the dropdown items don't have IDs, we activate the *Portfolio button* itself if a link *within* the dropdown is clicked.
-            const isDropdownLink = activeLink === null && linkId === 'portfolio-link';
+            // prev / next within the current filter
+            var vis = visibleIndexes();
+            var pos = vis.indexOf(i);
+            var prev = vis[(pos - 1 + vis.length) % vis.length];
+            var next = vis[(pos + 1) % vis.length];
+            dPrev.dataset.i = prev; dPrev.querySelector('span').textContent = projects[prev].title;
+            dNext.dataset.i = next; dNext.querySelector('span').textContent = projects[next].title;
+            dPrev.hidden = dNext.hidden = vis.length < 2;
+        }
 
-            if (isDropdownLink) {
-                // Activate the Portfolio button visually
-                if (portfolioButton) {
-                    portfolioButton.classList.add('active-link', 'text-custom-green', 'text-shadow-green');
-                    portfolioButton.classList.remove('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
+        function isOpen() { return supportsDialog ? dlg.open : dlg.classList.contains('fallback-open'); }
+
+        function openProject(i, fromHash) {
+            fill(i);
+            if (!isOpen()) {
+                if (supportsDialog) { dlg.showModal(); }
+                else {
+                    shade = document.createElement('div'); shade.className = 'pd-shade';
+                    shade.addEventListener('click', function () { closeProject(); });
+                    document.body.appendChild(shade);
+                    dlg.classList.add('fallback-open'); dlg.setAttribute('open', '');
                 }
-            } else if (activeLink) {
-                activeLink.classList.add('active-link', 'text-custom-green', 'text-shadow-green');
-                activeLink.classList.remove('text-text-light', 'hover:text-custom-green', 'hover:text-shadow-green');
+                document.documentElement.classList.add('lock');
             }
-            
-            // Console log to show state change (e.g., for panel animation)
-            console.log(`Application state changed to: ${targetState}, Active link: ${linkId}`);
-        }
-
-        /**
-         * Triggers the visual transition via setState, then navigates to the external URL after a delay.
-         * @param {string} targetState - 'left', 'center', 'right', or 'none'.
-         * @param {string} url - The external URL to navigate to (optional).
-         * @param {string} linkId - The ID of the link that was clicked.
-         */
-        function navigateState(targetState, url, linkId) {
-            // 1. Update active link state
-            setState(targetState, linkId);
-
-            // 2. Wait for the transition to start/complete (300ms) and then navigate
-            if (url) {
-                setTimeout(() => {
-                    window.location.href = url;
-                }, 100);
+            var hash = '#' + projects[i].slug;
+            if (!fromHash && location.hash !== hash) {
+                // shareable link + phone back button closes the window
+                if (pushedHash) history.replaceState({ pd: true }, '', hash);
+                else { history.pushState({ pd: true }, '', hash); pushedHash = true; }
             }
-            
-            return false;
+            document.getElementById('pd-close').focus();
         }
 
-        // Initialize body padding based on header height
-        function initializeBodyPadding() {
-            const headerHeight = header.offsetHeight;
-            body.style.paddingTop = `${headerHeight}px`;
-        }
-
-        /**
-         * Animate counting numbers
-         * @param {HTMLElement} element - The element containing the number
-         * @param {number} target - The target number to count to
-         * @param {number} duration - Duration in milliseconds
-         */
-        function animateCounter(element, target, duration = 2000) {
-            let start = 0;
-            const increment = target / (duration / 16); // 60fps
-            const timer = setInterval(() => {
-                start += increment;
-                if (start >= target) {
-                    element.textContent = target;
-                    clearInterval(timer);
-                } else {
-                    element.textContent = Math.floor(start);
-                }
-            }, 16);
-        }
-
-        /**
-         * Initialize counter animations when stats section is in view
-         */
-        function initializeCounters() {
-            const statsSection = document.querySelector('.stats-section');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        // Get all stat number elements
-                        const projectsCount = document.getElementById('projects-count');
-                        const techCount = document.getElementById('tech-count');
-                        const yearsCount = document.getElementById('years-count');
-                        const satisfactionCount = document.getElementById('satisfaction-count');
-                        
-                        // Get target values from data attributes
-                        const projectsTarget = parseInt(projectsCount.getAttribute('data-count'));
-                        const techTarget = parseInt(techCount.getAttribute('data-count'));
-                        const yearsTarget = parseInt(yearsCount.getAttribute('data-count'));
-                        const satisfactionTarget = parseInt(satisfactionCount.getAttribute('data-count'));
-                        
-                        // Start animations with different durations for visual effect
-                        setTimeout(() => animateCounter(projectsCount, projectsTarget), 100);
-                        setTimeout(() => animateCounter(techCount, techTarget), 300);
-                        setTimeout(() => animateCounter(yearsCount, yearsTarget), 500);
-                        setTimeout(() => animateCounter(satisfactionCount, satisfactionTarget), 700);
-                        
-                        // Stop observing after animation starts
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.5 });
-            
-            if (statsSection) {
-                observer.observe(statsSection);
+        function hideDialog() {
+            if (supportsDialog) { if (dlg.open) dlg.close(); }
+            else {
+                dlg.classList.remove('fallback-open'); dlg.removeAttribute('open');
+                if (shade) { shade.remove(); shade = null; }
             }
+            document.documentElement.classList.remove('lock');
+            current = -1;
+            if (lastTile) lastTile.focus({ preventScroll: true });
         }
 
-        // Initialize and handle resize events
-        window.addEventListener('resize', initializeBodyPadding);
-        
-        // Initialize on page load
-        document.addEventListener('DOMContentLoaded', function() {
-            initializeBodyPadding();
-            
-            // Set initial active state based on current page
-            const currentPath = window.location.pathname;
-            let activeLinkId = 'home-link';
-            
-            if (currentPath.includes('/about')) activeLinkId = 'about-link';
-            else if (currentPath.includes('/portfolio')) activeLinkId = 'portfolio-link';
-            else if (currentPath.includes('/blog')) activeLinkId = 'blog-link';
-            else if (currentPath.includes('/contact')) activeLinkId = 'contact-link';
-            
-            setState('center', activeLinkId);
-            
-            // Initialize counters
-            initializeCounters();
-            
-            // Animate project cards on scroll
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -100px 0px'
-            };
-            
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                    }
-                });
-            }, observerOptions);
-            
-            // Observe all project cards
-            document.querySelectorAll('.project-card').forEach(card => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-                observer.observe(card);
-            });
-            
-            // Add click handlers to project action buttons
-            document.querySelectorAll('.project-card button').forEach(button => {
-                button.addEventListener('click', function() {
-                    alert('This project demo link would be implemented in a live version. For now, please visit my GitHub profile for source code.');
-                });
-            });
+        function closeProject() {
+            if (pushedHash) { pushedHash = false; history.back(); return; } // popstate will hide it
+            if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+            hideDialog();
+        }
+
+        tiles.forEach(function (t) {
+            t.addEventListener('click', function () { lastTile = t; openProject(+t.dataset.i); });
         });
+        document.getElementById('pd-close').addEventListener('click', closeProject);
+        dPrev.addEventListener('click', function () { openProject(+dPrev.dataset.i); lastTile = tiles[current]; });
+        dNext.addEventListener('click', function () { openProject(+dNext.dataset.i); lastTile = tiles[current]; });
+
+        // Tap on the dark backdrop closes
+        dlg.addEventListener('click', function (e) { if (e.target === dlg) closeProject(); });
+        // Esc (native dialog fires "cancel")
+        dlg.addEventListener('cancel', function (e) { e.preventDefault(); closeProject(); });
+        document.addEventListener('keydown', function (e) {
+            if (!isOpen()) return;
+            if (e.key === 'Escape' && !supportsDialog) closeProject();
+            if (e.key === 'ArrowRight') dNext.click();
+            if (e.key === 'ArrowLeft') dPrev.click();
+        });
+
+        // Swipe down on the photo to close (phones)
+        var y0 = null;
+        dlg.querySelector('.pd-hero').addEventListener('touchstart', function (e) { y0 = e.touches[0].clientY; }, { passive: true });
+        dlg.querySelector('.pd-hero').addEventListener('touchend', function (e) {
+            if (y0 !== null && e.changedTouches[0].clientY - y0 > 70) closeProject();
+            y0 = null;
+        });
+
+        function syncFromHash() {
+            var slug = location.hash.slice(1);
+            var i = -1;
+            projects.forEach(function (p, k) { if (p.slug === slug) i = k; });
+            if (i >= 0) openProject(i, true);
+            else if (isOpen()) hideDialog();
+        }
+        window.addEventListener('popstate', function () { pushedHash = false; syncFromHash(); });
+        syncFromHash(); // open directly from links like /portfolio/projects#weld-quality-detection
+
+        /* ---------- Desktop dropdown ---------- */
+        var pBtn = document.getElementById('portfolio-btn');
+        var pMenu = document.getElementById('portfolio-menu');
+        function setDropdown(open) {
+            pMenu.hidden = !open;
+            pBtn.setAttribute('aria-expanded', String(open));
+            pBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        pBtn.addEventListener('click', function (e) { e.stopPropagation(); setDropdown(pMenu.hidden); });
+        document.addEventListener('click', function (e) { if (!e.target.closest('.dropdown')) setDropdown(false); });
+
+        /* ---------- Mobile menu ---------- */
+        var mBtn = document.getElementById('menu-btn');
+        var mMenu = document.getElementById('mobile-menu');
+        var mpBtn = document.getElementById('m-portfolio-btn');
+        var mpMenu = document.getElementById('m-portfolio-menu');
+        function setSub(open) {
+            mpMenu.hidden = !open;
+            mpBtn.setAttribute('aria-expanded', String(open));
+            mpBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        function setMenu(open) {
+            mMenu.hidden = !open;
+            mBtn.setAttribute('aria-expanded', String(open));
+            mBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            mBtn.querySelector('i').className = open ? 'fas fa-xmark' : 'fas fa-bars';
+            document.documentElement.classList.toggle('lock', open);
+            if (!open) setSub(false);
+        }
+        mBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(mMenu.hidden); });
+        mpBtn.addEventListener('click', function () { setSub(mpMenu.hidden); });
+        mMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+        document.addEventListener('click', function (e) { if (!mMenu.hidden && !e.target.closest('#main-header')) setMenu(false); });
+        window.addEventListener('resize', function () { if (window.innerWidth >= 1024 && !mMenu.hidden) setMenu(false); });
+        document.addEventListener('keydown', function (e) {
+            if (e.key !== 'Escape') return;
+            setDropdown(false);
+            if (!mMenu.hidden) { setMenu(false); mBtn.focus(); }
+        });
+
+        var y = document.getElementById('footer-year');
+        if (y) y.textContent = new Date().getFullYear();
+    })();
     </script>
 </body>
 </html>
