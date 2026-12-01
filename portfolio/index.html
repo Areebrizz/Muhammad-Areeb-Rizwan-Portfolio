@@ -4,15 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Portfolio | Engr. Muhammad Areeb Rizwan</title>
-    <meta name="description" content="Portfolio of Engr. Muhammad Areeb Rizwan Siddiqui — mechanical engineering, production and automation projects, professional experience at Master Motor, and ventures AquaMarca and The AeroTechLAB.">
+    <meta name="description" content="Portfolio of Engr. Muhammad Areeb Rizwan Siddiqui: mechanical engineering, production and automation projects, professional experience at Master Motor, and ventures ZaikaView, AquaMarca (sold) and The AeroTechLAB.">
     <link rel="canonical" href="https://areebrizwan.com/portfolio">
     <meta name="theme-color" content="#111111">
 
-    <!-- Favicon -->
     <link rel="icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" type="image/png">
     <link rel="apple-touch-icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
 
-    <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://areebrizwan.com/portfolio">
     <meta property="og:title" content="Portfolio | Engr. Muhammad Areeb Rizwan">
@@ -21,173 +19,232 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:image" content="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preload" as="image" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/mechie1.webp" fetchpriority="high">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'primary-blue': '#1D4ED8',
-                        'secondary-gray': '#E5E7EB',
-                        'dark-text': '#1F2937',
-                        'subtle-text': '#6B7280',
-                        'accent-green': '#10B981',
-                        'accent-purple': '#8B5CF6',
-                        'custom-green': '#4caf50',
-                        'dark-bg': '#111',
-                        'text-light': '#e0e0e0',
-                        'brand-primary': '#4caf50',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <style>
-        html { scroll-behavior: smooth; }
-        html.menu-open { overflow: hidden; }
+        :root {
+            --green: #4caf50;
+            --green-dark: #3d8b40;
+            --green-soft: rgba(76, 175, 80, 0.1);
+            --dark: #111;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --light: #e0e0e0;
+            --border: #e5e7eb;
+            --bg: #f9fafb;
+            --radius: 16px;
+            --header-h: 60px;
+        }
 
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        html.lock { overflow: hidden; }
         body {
-            font-family: 'Inter', sans-serif;
-            padding-top: 60px; /* fixed header height on all screens */
-            overflow-x: hidden;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text); background: var(--bg); line-height: 1.5;
+            padding-top: var(--header-h); overflow-x: hidden; min-height: 100vh;
         }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; }
+        button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+        [hidden] { display: none !important; }
 
-        .text-shadow-green { text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+        @media (min-width: 768px) { .container { padding: 0 32px; } }
+        .green { color: var(--green); }
+        .glow { text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
 
-        /* ===================== */
-        /* HEADER                */
-        /* ===================== */
-        .rotate-180 { transform: rotate(180deg); }
+        .skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; background: var(--green); color: #fff; padding: 8px 14px; border-radius: 8px; }
+        .skip-link:focus { top: 8px; }
 
-        #portfolio-dropdown-menu { min-width: 240px; z-index: 1000; }
+        /* ---------- Header ---------- */
+        .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: var(--header-h); background: var(--dark); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5); }
+        .nav-content { max-width: 1600px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; }
+        @media (min-width: 768px) { .nav-content { padding: 0 32px; } }
+        .logo { display: flex; align-items: center; min-width: 0; user-select: none; }
+        .logo img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--green); margin-right: 12px; flex-shrink: 0; }
+        .logo span { color: var(--green); font-weight: 700; font-size: 1.125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        @media (min-width: 640px) { .logo span { font-size: 1.25rem; } }
 
-        .link-item { position: relative; }
+        .desktop-nav { display: none; align-items: center; gap: 40px; }
+        @media (min-width: 1024px) { .desktop-nav { display: flex; } }
+        @media (min-width: 1280px) { .desktop-nav { gap: 64px; } }
+        .nav-links { display: flex; align-items: center; gap: 24px; }
+        .nav-link { color: var(--light); font-size: 1rem; font-weight: 500; display: inline-flex; align-items: center; gap: 4px; transition: color 0.3s, text-shadow 0.3s; }
+        .nav-link:hover, .nav-link:focus-visible, .nav-link.active { color: var(--green); text-shadow: 0 0 5px rgba(76, 175, 80, 0.8); }
 
-        .active-link {
-            color: #4caf50 !important;
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.8) !important;
+        .dropdown { position: relative; }
+        .dropdown-menu {
+            position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%);
+            min-width: 240px; padding: 4px 0; border-radius: 6px; z-index: 1000;
+            background: rgba(0, 0, 0, 0.85); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(76, 175, 80, 0.15);
         }
+        .dropdown-menu a { display: block; padding: 8px 16px; font-size: 0.875rem; color: var(--light); transition: background 0.2s, color 0.2s; }
+        .dropdown-menu a:hover, .dropdown-menu a.active { background: rgba(255, 255, 255, 0.1); color: var(--green); }
+        .dropdown-menu hr { border: 0; border-top: 1px solid #374151; margin: 4px 8px; }
+        .caret { transition: transform 0.2s; }
+        .rotated { transform: rotate(180deg); }
+
+        .socials { display: flex; align-items: center; gap: 16px; }
+        .socials a { color: var(--light); font-size: 1.25rem; transition: color 0.3s; }
+        .socials a:hover { color: var(--green); }
+
+        .menu-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -8px; color: var(--light); font-size: 1.5rem; }
+        .menu-btn:hover { color: var(--green); }
+        @media (min-width: 1024px) { .menu-btn { display: none; } }
 
         .mobile-menu {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            background: rgba(17, 17, 17, 0.97);
-            -webkit-backdrop-filter: blur(6px);
-            backdrop-filter: blur(6px);
-            border-top: 1px solid rgba(76, 175, 80, 0.3);
-            max-height: calc(100vh - 60px);
-            max-height: calc(100dvh - 60px);
-            overflow-y: auto;
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
-            animation: menuIn 0.2s ease-out;
+            position: absolute; top: 100%; left: 0; right: 0;
+            background: rgba(17, 17, 17, 0.97); border-top: 1px solid rgba(76, 175, 80, 0.3);
+            max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h));
+            overflow-y: auto; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); animation: fadeDown 0.2s ease-out;
         }
+        @media (min-width: 1024px) { .mobile-menu { display: none !important; } }
+        @keyframes fadeDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+        .mobile-menu nav { padding: 8px 20px 12px; }
+        .m-link { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 14px 0; color: var(--light); font-size: 1.05rem; font-weight: 500; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+        .m-link:last-child { border-bottom: 0; }
+        .m-link:hover, .m-link.active { color: var(--green); }
+        .m-sub { margin: 4px 0 8px 4px; padding-left: 12px; border-left: 2px solid rgba(76, 175, 80, 0.4); }
+        .m-sub a { display: block; padding: 10px 12px; color: #cfcfcf; font-size: 0.95rem; }
+        .m-sub a:hover, .m-sub a.active { color: var(--green); }
+        .m-socials { display: flex; justify-content: center; gap: 32px; padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .m-socials a { color: var(--light); font-size: 1.25rem; }
 
-        @keyframes menuIn {
-            from { opacity: 0; transform: translateY(-6px); }
-            to   { opacity: 1; transform: translateY(0); }
-        }
+        :root { --brand: #4caf50; --brand-hover: #059669; }
+        .text-brand { color: var(--brand); }
 
-        .mobile-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            width: 100%;
-            padding: 0.85rem 0;
-            color: #e0e0e0;
-            font-size: 1.05rem;
-            font-weight: 500;
-            text-align: left;
-            background: none;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-            transition: color 0.2s ease;
-        }
+        /* ---------- Intro ---------- */
+        .intro { background: #f3f4f6; border-bottom: 1px solid var(--border); border-radius: 0 0 12px 12px; box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05); padding: 48px 20px; }
+        @media (min-width: 640px) { .intro { padding: 64px; } }
+        @media (min-width: 1024px) { .intro { padding: 96px; } }
+        .intro-grid { max-width: 1040px; margin: 0 auto; display: grid; gap: 40px; align-items: center; }
+        @media (min-width: 1024px) { .intro-grid { grid-template-columns: 5fr 7fr; gap: 32px; } }
+        .intro-grid > * { min-width: 0; }
+        .motto { font-size: clamp(1.1rem, 3vw, 1.25rem); font-weight: 500; color: var(--brand); margin-bottom: 12px; }
+        .intro h1 { font-size: clamp(3rem, 11vw, 4.5rem); font-weight: 800; line-height: 1.1; color: #111827; margin-bottom: 16px; }
+        .intro .role { font-size: clamp(1.25rem, 3.5vw, 1.5rem); color: var(--muted); margin-bottom: 24px; }
+        .intro .about { font-size: clamp(1rem, 2.6vw, 1.125rem); line-height: 1.7; color: #374151; }
+        .intro-btns { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+        @media (min-width: 640px) { .intro-btns { flex-direction: row; } }
+        .ibtn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 20px; border-radius: 8px; font-weight: 600; white-space: nowrap; transition: all 0.3s; }
+        .ibtn-solid { background: var(--brand); color: #fff; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15); }
+        .ibtn-solid:hover { background: var(--brand-hover); transform: translateY(-2px); }
+        .ibtn-line { border: 2px solid var(--brand); color: var(--brand); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .ibtn-line:hover { background: var(--brand); color: #fff; transform: translateY(-2px); }
+        .intro-img { border-radius: 12px; border: 4px solid #fff; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); margin: 0 auto; width: 100%; height: auto; transition: transform 0.5s; }
+        @media (hover: hover) { .intro-img:hover { transform: scale(1.01); } }
 
-        .mobile-link:hover, .mobile-sublink:hover { color: #4caf50; }
+        /* ---------- Sections ---------- */
+        .sec { padding: 64px 16px; }
+        @media (min-width: 640px) { .sec { padding: 80px 32px; } }
+        @media (min-width: 1024px) { .sec { padding: 96px 64px; } }
+        .sec-white { background: #fff; }
+        .sec-gray { background: var(--bg); }
+        .wrap { max-width: 1200px; margin: 0 auto; }
+        .h2 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 800; color: #111827; text-align: center; margin-bottom: 48px; line-height: 1.15; }
+        .h2.sm { font-size: clamp(1.75rem, 5vw, 2.25rem); font-weight: 700; margin-bottom: 32px; }
+        .sec-lead { font-size: clamp(1rem, 2.8vw, 1.25rem); color: var(--muted); max-width: 768px; margin: -32px auto 48px; text-align: center; }
+        .center { text-align: center; }
+        .dark-btn { display: inline-flex; align-items: center; justify-content: center; padding: 16px 32px; background: #111827; color: #fff; font-weight: 700; border-radius: 8px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2); transition: all 0.3s; margin-top: 48px; }
+        .dark-btn:hover { background: var(--brand); transform: scale(1.02); }
 
-        .mobile-sublink {
-            display: block;
-            padding: 0.6rem 0.75rem;
-            color: #cfcfcf;
-            font-size: 0.95rem;
-            transition: color 0.2s ease;
-        }
+        .card-lift { transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+        @media (hover: hover) { .card-lift:hover { box-shadow: 0 10px 25px -5px rgba(76, 175, 80, 0.4), 0 0 0 2px rgba(76, 175, 80, 0.2); transform: translateY(-6px); } }
 
-        /* ===================== */
-        /* CARDS                 */
-        /* ===================== */
-        .card-lift {
-            transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
-        }
+        /* ---------- Professional journey ---------- */
+        .jobs { display: grid; gap: 24px; }
+        .jobs > *, .ventures > * { min-width: 0; }
+        @media (min-width: 640px) { .jobs { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1280px) { .jobs { grid-template-columns: repeat(4, 1fr); gap: 32px; } }
+        .job { display: flex; flex-direction: column; text-align: center; background: #fff; border: 1px solid #f3f4f6; border-radius: 16px; padding: 20px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05); }
+        @media (min-width: 640px) { .job { padding: 24px; } }
+        .job img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; margin-bottom: 20px; border: 2px solid var(--border); background: #f3f4f6; transition: border-color 0.3s; }
+        .job:hover img { border-color: rgba(76, 175, 80, 0.8); }
+        .pill { align-self: center; display: inline-block; margin-bottom: 12px; padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; background: #f3f4f6; color: #4b5563; }
+        .pill.now { background: rgba(76, 175, 80, 0.1); color: var(--brand); }
+        .job h3 { font-size: clamp(1.1rem, 2.5vw, 1.25rem); font-weight: 700; color: #111827; margin-bottom: 4px; transition: color 0.3s; }
+        .job:hover h3 { color: var(--brand); }
+        .job .co { font-size: 0.875rem; color: var(--muted); font-weight: 500; margin-bottom: 12px; }
+        .job .desc { font-size: 0.875rem; color: #4b5563; margin-bottom: 20px; flex-grow: 1; }
+        .more { align-self: center; font-size: 0.875rem; font-weight: 600; color: var(--brand); border-bottom: 1px solid rgba(76, 175, 80, 0.5); padding-bottom: 2px; }
 
-        .card-lift:hover {
-            box-shadow: 0 10px 25px -5px rgba(76, 175, 80, 0.4), 0 0 0 2px rgba(76, 175, 80, 0.2);
-            transform: translateY(-6px);
-        }
+        /* ---------- Entrepreneurial journey ---------- */
+        .ventures { max-width: 1152px; margin: 0 auto; display: grid; gap: 40px; }
+        .venture { display: flex; flex-direction: column; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.18); }
+        @media (min-width: 1024px) { .venture { flex-direction: row; } .venture.rev { flex-direction: row-reverse; } .venture > * { width: 50%; } }
+        .v-text { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
+        @media (min-width: 640px) { .v-text { padding: 40px; } }
+        @media (min-width: 1024px) { .v-text { padding: 56px; } }
+        .v-tag { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+        .badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 0.7rem; letter-spacing: 0.05em; }
+        .badge.live { background: rgba(16, 185, 129, 0.12); color: #047857; }
+        .badge.live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #10b981; }
+        .badge.sold { background: #fef3c7; color: #92400e; }
+        .v-text h3 { font-size: clamp(1.9rem, 5vw, 2.25rem); font-weight: 800; color: #111827; margin-bottom: 16px; }
+        .v-text p { font-size: clamp(1rem, 2.5vw, 1.125rem); color: #374151; margin-bottom: 20px; line-height: 1.65; }
+        .v-text p.sub { font-size: clamp(0.875rem, 2.2vw, 1rem); color: var(--muted); margin-bottom: 24px; }
+        .v-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+        .v-link { display: inline-flex; align-items: center; gap: 8px; color: var(--brand); font-weight: 600; }
+        .v-link:hover { text-decoration: underline; }
+        .v-visual { position: relative; min-height: 220px; display: flex; align-items: center; justify-content: center; padding: 32px; color: #fff; text-align: center; overflow: hidden; }
+        @media (min-width: 640px) { .v-visual { min-height: 280px; } }
+        .v-visual.zaika { background: #0b1220; }
+        .v-visual.zaika img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .v-visual.zaika::after { content: ''; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(6, 78, 59, 0.55), rgba(0, 0, 0, 0.7)); }
+        .v-visual.aqua { background: linear-gradient(to bottom right, #0ea5e9, #0891b2, #1e40af); }
+        .v-visual .inner { position: relative; z-index: 1; }
+        .v-visual i { font-size: clamp(3.5rem, 10vw, 4.5rem); margin-bottom: 16px; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); }
+        .v-visual .name { font-size: clamp(1.5rem, 4.5vw, 1.9rem); font-weight: 800; letter-spacing: 0.02em; }
+        .v-visual .tagline { font-size: clamp(0.875rem, 2.2vw, 1rem); color: rgba(255, 255, 255, 0.85); margin-top: 4px; }
+        .v-visual .stamp { position: absolute; z-index: 2; top: 16px; right: 16px; padding: 4px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.94); color: #92400e; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em; }
+        .v-visual.slides { background: var(--bg); padding: 12px; }
+        @media (min-width: 640px) { .v-visual.slides { padding: 16px; } }
+        .deck { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 2px solid rgba(76, 175, 80, 0.2); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15); background: linear-gradient(135deg, #1b2a1c, #0d0d0d); }
+        .deck iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .deck-play { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #fff; width: 100%; }
+        .deck-play .pbtn { width: 68px; height: 68px; border-radius: 50%; background: var(--brand); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; box-shadow: 0 0 0 8px rgba(76, 175, 80, 0.25); transition: transform 0.2s; }
+        .deck-play:hover .pbtn { transform: scale(1.08); }
+        .deck-play .pbtn i { font-size: 1.5rem; margin: 0 0 0 4px; filter: none; }
+        .deck-play span { font-weight: 600; font-size: 0.95rem; }
 
-        /* ===================== */
-        /* FOOTER                */
-        /* ===================== */
-        .footer-bulge {
-            position: relative;
-            box-shadow: inset 0px 1px 4px 0px rgba(0, 0, 0, 0.1);
-            background-color: #f9fafb;
-        }
+        /* ---------- Certifications ---------- */
+        .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 48px; }
+        @media (min-width: 768px) { .certs { grid-template-columns: repeat(4, 1fr); gap: 24px; } }
+        .cert { padding: 16px; background: #fff; border-radius: 16px; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); border-bottom: 4px solid var(--brand); text-align: center; }
+        @media (min-width: 640px) { .cert { padding: 24px; } }
+        .cert i { font-size: clamp(1.9rem, 5vw, 2.25rem); color: var(--brand); margin-bottom: 12px; }
+        .cert strong { display: block; font-size: 0.875rem; font-weight: 600; color: #1f2937; line-height: 1.35; }
+        .cert span { display: block; font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+        .cert-btns { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+        @media (min-width: 640px) { .cert-btns { flex-direction: row; } }
+        .rbtn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 320px; padding: 14px 32px; border-radius: 999px; font-weight: 600; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.12); transition: all 0.3s; }
+        @media (min-width: 640px) { .rbtn { width: auto; max-width: none; } }
+        .rbtn:hover { transform: scale(1.05); }
+        .rbtn-solid { background: var(--brand); color: #fff; box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.5), 0 10px 15px -3px rgba(0, 0, 0, 0.12); }
+        .rbtn-solid:hover { background: var(--brand-hover); }
+        .rbtn-line { background: #fff; color: var(--brand); border: 2px solid var(--brand); }
+        .rbtn-line:hover { background: #ecfdf5; }
 
-        .footer-bulge::before {
-            content: '';
-            position: absolute;
-            top: -30px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 200px;
-            height: 60px;
-            background-color: #ffffff; /* matches last section bg */
-            border-radius: 0 0 100px 100px;
-            z-index: 10;
-        }
+        /* ---------- Section edge arrows (desktop mouse only) ---------- */
+        .section-nav-overlay { position: fixed; top: 60px; width: 100px; height: calc(100% - 60px); z-index: 40; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none; }
+        .section-nav-overlay.left { left: 0; background: linear-gradient(to right, rgba(76, 175, 80, 0.1), transparent); }
+        .section-nav-overlay.right { right: 0; background: linear-gradient(to left, rgba(76, 175, 80, 0.1), transparent); }
+        .section-nav-overlay.active { opacity: 1; pointer-events: auto; }
+        .nav-arrow { width: 60px; height: 60px; background: rgba(76, 175, 80, 0.8); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); transition: all 0.3s ease; }
+        .nav-arrow:hover { background: var(--brand); transform: scale(1.1); }
+        @media (max-width: 1023px), (hover: none) { .section-nav-overlay { display: none; } }
 
-        .top-button-container {
-            position: absolute;
-            width: 40px;
-            height: 40px;
-            left: 50%;
-            top: -20px;
-            transform: translateX(-50%);
-            cursor: pointer;
-            transition: transform 0.3s ease, color 0.3s ease;
-            z-index: 20;
-        }
 
-        .top-button-container:hover { transform: translateX(-50%) scale(1.1); }
-
-        .top-button-container:hover svg {
-            stroke: #4caf50;
-            filter: drop-shadow(0 0 3px rgba(76, 175, 80, 0.7));
-        }
-
-        .link-glow-hover:hover,
-        .link-glow-hover:focus {
-            text-shadow: 0 0 5px rgba(76, 175, 80, 0.8);
-        }
-
-        /* ===================== */
-        /* 3D PROJECT CAROUSEL   */
-        /* ===================== */
+        /* ---------- 3D project carousel ---------- */
         :root {
             --carbon-dark: #111;
             --carbon-medium: #1a1a1a;
@@ -201,7 +258,9 @@
             --card-h: 540px;
         }
 
-        #projects { overflow: hidden; } /* side cards no longer cause sideways scroll */
+        #projects { overflow: hidden; }
+        .carousel-item .card-image img { opacity: 0; }
+        .carousel-item .card-image img.loaded { opacity: 1; }
 
         .carousel-indicators {
             display: flex;
@@ -325,6 +384,7 @@
         }
 
         .card-image img {
+            display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -471,412 +531,292 @@
             .indicator { width: 10px; height: 10px; }
         }
 
-        /* ===================== */
-        /* SECTION EDGE ARROWS   */
-        /* (desktop mouse only)  */
-        /* ===================== */
-        .section-nav-overlay {
-            position: fixed;
-            top: 60px;
-            width: 100px;
-            height: calc(100% - 60px);
-            z-index: 40;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            pointer-events: none;
-        }
+        .btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--green); transition: all 0.25s ease; }
+        .btn-primary { background: var(--green); color: #fff; }
+        .btn-primary:hover { background: var(--green-dark); border-color: var(--green-dark); transform: translateY(-2px); }
+        .btn-ghost { color: var(--green); background: #fff; }
+        .btn-ghost:hover { background: var(--green); color: #fff; }
 
-        .section-nav-overlay.left  { left: 0;  background: linear-gradient(to right, rgba(76, 175, 80, 0.1), transparent); }
-        .section-nav-overlay.right { right: 0; background: linear-gradient(to left, rgba(76, 175, 80, 0.1), transparent); }
+        .footer { position: relative; background: #f3f4f6; box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.05); padding: 40px 0 24px; color: var(--muted); }
+        .footer::before { content: ''; position: absolute; top: -30px; left: 50%; transform: translateX(-50%); width: 200px; height: 60px; background: var(--bg); border-radius: 0 0 100px 100px; box-shadow: 0 3px 5px rgba(0, 0, 0, 0.05); z-index: 1; }
+        .to-top { position: absolute; top: -20px; left: 50%; transform: translateX(-50%); z-index: 2; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
+        .to-top:hover { transform: translateX(-50%) scale(1.1); }
+        .to-top:hover svg { stroke: var(--green); }
+        .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+        @media (min-width: 1024px) { .footer-inner { flex-direction: row-reverse; justify-content: space-between; } }
+        .footer ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 0.95rem; font-weight: 500; }
+        .footer a:hover { color: var(--green); }
+        .footer small { font-size: 0.95rem; font-weight: 500; }
 
-        .section-nav-overlay.active { opacity: 1; pointer-events: auto; }
-
-        .nav-arrow {
-            width: 60px;
-            height: 60px;
-            background: rgba(76, 175, 80, 0.8);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 24px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-
-        .nav-arrow:hover { background: rgba(76, 175, 80, 1); transform: scale(1.1); }
-
-        /* These used to sit permanently over the page edges on phones and block taps */
-        @media (max-width: 1023px), (hover: none) {
-            .section-nav-overlay { display: none; }
-        }
-
-        /* No sticky hover lift on touch screens */
-        @media (hover: none) {
-            .card-lift:hover { transform: none; }
-        }
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-            *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+            *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
         }
+        .footer::before { background: #fff; } /* bulge matches the white section above */
     </style>
 </head>
-<body class="bg-gray-50 font-sans text-dark-text min-h-screen" id="top">
+<body id="top">
+    <a href="#projects" class="skip-link">Skip to projects</a>
 
     <!-- Header -->
-    <header id="main-header" class="main-header fixed top-0 left-0 w-full h-[60px] bg-dark-bg shadow-lg shadow-black/50 z-50">
-        <div class="nav-content max-w-[1600px] mx-auto flex justify-between items-center px-4 md:px-8 h-full">
-
-            <a href="https://areebrizwan.com" class="logo-container text-white select-none flex items-center min-w-0">
-                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png"
-                     alt="Areeb Rizwan logo" width="32" height="32"
-                     class="w-8 h-8 rounded-full mr-3 shadow-md border-2 border-custom-green flex-shrink-0" />
-                <span class="text-lg sm:text-xl font-bold text-custom-green text-shadow-green truncate">Areeb Rizwan</span>
+    <header class="site-header" id="main-header">
+        <div class="nav-content">
+            <a href="https://areebrizwan.com" class="logo">
+                <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" alt="Areeb Rizwan logo" width="32" height="32">
+                <span class="glow">Areeb Rizwan</span>
             </a>
-
-            <!-- Desktop nav (1024px and up) -->
-            <div class="nav-right-wrapper hidden lg:flex items-center lg:space-x-10 xl:space-x-16">
-                <nav class="nav-links flex items-center" aria-label="Main">
-                    <a href="https://areebrizwan.com" class="link-item text-text-light no-underline text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Home</a>
-
-                    <a href="https://areebrizwan.com/about" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">About</a>
-
-                    <div class="dropdown relative ml-6">
-                        <button id="portfolio-dropdown-button" type="button" class="link-item active-link flex items-center text-base font-medium transition-colors duration-300 focus:outline-none" aria-expanded="false" aria-controls="portfolio-dropdown-menu" aria-haspopup="true">
-                            Portfolio
-                            <i class="fas fa-caret-down ml-1 transition-transform duration-200"></i>
+            <div class="desktop-nav">
+                <nav class="nav-links" aria-label="Main">
+                    <a href="https://areebrizwan.com" class="nav-link">Home</a>
+                    <a href="https://areebrizwan.com/about" class="nav-link">About</a>
+                    <div class="dropdown">
+                        <button type="button" id="portfolio-btn" class="nav-link active" aria-expanded="false" aria-controls="portfolio-menu" aria-haspopup="true">
+                            Portfolio <i class="fas fa-caret-down caret" aria-hidden="true"></i>
                         </button>
-
-                        <div id="portfolio-dropdown-menu" class="hidden absolute top-full left-1/2 transform -translate-x-1/2 mt-3 w-60 rounded-md shadow-lg bg-black/80 backdrop-blur-sm ring-1 ring-custom-green ring-opacity-5 focus:outline-none" role="menu" aria-labelledby="portfolio-dropdown-button">
-                            <div class="py-1" role="none">
-                                <a href="https://areebrizwan.com/portfolio" aria-current="page" class="block px-4 py-2 text-sm text-custom-green hover:bg-white/10 transition-colors" role="menuitem">
-                                    <span class="font-semibold">View All Portfolio</span>
-                                </a>
-                                <hr class="border-gray-700 mx-2">
-                                <a href="https://areebrizwan.com/portfolio/projects" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Projects</a>
-                                <a href="https://areebrizwan.com/portfolio/professionalexperience" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Professional Experience</a>
-                                <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Entrepreneurial Experience</a>
-                                <a href="https://areebrizwan.com/portfolio/researches" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Researches</a>
-                                <a href="https://areebrizwan.com/Certifications" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Certifications</a>
-                                <a href="https://areebrizwan.com/portfolio/achievements" class="block px-4 py-2 text-sm text-text-light hover:bg-white/10 hover:text-custom-green transition-colors" role="menuitem">Achievements</a>
-                            </div>
+                        <div id="portfolio-menu" class="dropdown-menu" role="menu" hidden>
+                            <a href="https://areebrizwan.com/portfolio" class="active" aria-current="page" role="menuitem"><strong>View All Portfolio</strong></a>
+                            <hr>
+                            <a href="https://areebrizwan.com/portfolio/projects" role="menuitem">Projects</a>
+                            <a href="https://areebrizwan.com/portfolio/professionalexperience" role="menuitem">Professional Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" role="menuitem">Entrepreneurial Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/researches" role="menuitem">Researches</a>
+                            <a href="https://areebrizwan.com/Certifications" role="menuitem">Certifications</a>
+                            <a href="https://areebrizwan.com/portfolio/achievements" role="menuitem">Achievements</a>
                         </div>
                     </div>
-
-                    <a href="https://areebrizwan.com/blog" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Blog</a>
-
-                    <a href="https://areebrizwan.com/contact" class="link-item text-text-light no-underline ml-6 text-base font-medium transition-colors duration-300 hover:text-custom-green hover:text-shadow-green">Contact</a>
+                    <a href="https://areebrizwan.com/blog" class="nav-link">Blog</a>
+                    <a href="https://areebrizwan.com/contact" class="nav-link">Contact</a>
                 </nav>
-
-                <div class="social-icons flex items-center space-x-4">
-                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl"><i class="fab fa-instagram"></i></a>
-                    <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl"><i class="fab fa-github"></i></a>
-                    <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)" class="text-text-light transition-colors duration-300 hover:text-custom-green hover:text-shadow-green text-xl"><i class="fab fa-x-twitter"></i></a>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
                 </div>
             </div>
-
-            <!-- Hamburger (below 1024px) -->
-            <button id="mobile-menu-button" type="button" class="lg:hidden flex items-center justify-center w-11 h-11 -mr-2 text-text-light text-2xl hover:text-custom-green focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
-                <i class="fas fa-bars"></i>
+            <button type="button" id="menu-btn" class="menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
         </div>
 
-        <!-- Mobile menu panel -->
-        <div id="mobile-menu" class="mobile-menu lg:hidden" hidden>
-            <nav class="px-5 pt-2 pb-3" aria-label="Mobile">
-                <a href="https://areebrizwan.com" class="mobile-link">Home</a>
-                <a href="https://areebrizwan.com/about" class="mobile-link">About</a>
-
-                <button id="mobile-portfolio-button" type="button" class="mobile-link active-link" aria-expanded="false" aria-controls="mobile-portfolio-menu">
-                    Portfolio
-                    <i class="fas fa-chevron-down text-sm transition-transform duration-200"></i>
+        <div id="mobile-menu" class="mobile-menu" hidden>
+            <nav aria-label="Mobile">
+                <a href="https://areebrizwan.com" class="m-link">Home</a>
+                <a href="https://areebrizwan.com/about" class="m-link">About</a>
+                <button type="button" id="m-portfolio-btn" class="m-link active" aria-expanded="false" aria-controls="m-portfolio-menu">
+                    Portfolio <i class="fas fa-chevron-down caret" aria-hidden="true" style="font-size:.8rem"></i>
                 </button>
-                <div id="mobile-portfolio-menu" class="ml-1 pl-3 py-1 border-l-2 border-custom-green/40" hidden>
-                    <a href="https://areebrizwan.com/portfolio" aria-current="page" class="mobile-sublink font-semibold text-custom-green">View All Portfolio</a>
-                    <a href="https://areebrizwan.com/portfolio/projects" class="mobile-sublink">Projects</a>
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="mobile-sublink">Professional Experience</a>
-                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="mobile-sublink">Entrepreneurial Experience</a>
-                    <a href="https://areebrizwan.com/portfolio/researches" class="mobile-sublink">Researches</a>
-                    <a href="https://areebrizwan.com/Certifications" class="mobile-sublink">Certifications</a>
-                    <a href="https://areebrizwan.com/portfolio/achievements" class="mobile-sublink">Achievements</a>
+                <div id="m-portfolio-menu" class="m-sub" hidden>
+                    <a href="https://areebrizwan.com/portfolio" class="active" aria-current="page"><strong>View All Portfolio</strong></a>
+                    <a href="https://areebrizwan.com/portfolio/projects">Projects</a>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience">Professional Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience">Entrepreneurial Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/researches">Researches</a>
+                    <a href="https://areebrizwan.com/Certifications">Certifications</a>
+                    <a href="https://areebrizwan.com/portfolio/achievements">Achievements</a>
                 </div>
-
-                <a href="https://areebrizwan.com/blog" class="mobile-link">Blog</a>
-                <a href="https://areebrizwan.com/contact" class="mobile-link" style="border-bottom:0">Contact</a>
+                <a href="https://areebrizwan.com/blog" class="m-link">Blog</a>
+                <a href="https://areebrizwan.com/contact" class="m-link">Contact</a>
             </nav>
-
-            <div class="flex justify-center items-center space-x-8 py-4 border-t border-white/10">
-                <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-text-light hover:text-custom-green text-xl"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram" class="text-text-light hover:text-custom-green text-xl"><i class="fab fa-instagram"></i></a>
-                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub" class="text-text-light hover:text-custom-green text-xl"><i class="fab fa-github"></i></a>
-                <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)" class="text-text-light hover:text-custom-green text-xl"><i class="fab fa-x-twitter"></i></a>
+            <div class="m-socials">
+                <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/areeb.riz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/Areebrizz" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/areebrizz" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
             </div>
         </div>
     </header>
 
     <!-- Section edge arrows (desktop mouse only) -->
-    <div class="section-nav-overlay left" id="left-nav">
-        <button type="button" class="nav-arrow" id="prevSectionBtn" aria-label="Previous section"><i class="fas fa-chevron-left"></i></button>
-    </div>
-    <div class="section-nav-overlay right" id="right-nav">
-        <button type="button" class="nav-arrow" id="nextSectionBtn" aria-label="Next section"><i class="fas fa-chevron-right"></i></button>
-    </div>
+    <div class="section-nav-overlay left" id="left-nav"><button type="button" class="nav-arrow" id="prevSectionBtn" aria-label="Previous section"><i class="fas fa-chevron-left" aria-hidden="true"></i></button></div>
+    <div class="section-nav-overlay right" id="right-nav"><button type="button" class="nav-arrow" id="nextSectionBtn" aria-label="Next section"><i class="fas fa-chevron-right" aria-hidden="true"></i></button></div>
 
-    <main class="portfolio-main min-h-screen bg-gray-50" id="main-content">
+    <main id="main-content">
 
         <!-- SECTION 1: Intro -->
-        <section class="bg-gray-100 px-5 py-12 sm:p-16 lg:p-24 border-b border-gray-200 rounded-b-xl shadow-inner" id="intro">
-            <div class="max-w-[1040px] mx-auto flex flex-wrap items-center">
-                <div id="text-main" class="w-full lg:w-5/12 lg:pr-8 mb-10 lg:mb-0">
-                    <p class="text-lg sm:text-xl font-medium text-brand-primary mb-3">Discipline. Integrity. Excellence.</p>
-                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight text-gray-900">Portfolio.</h1>
-                    <p class="text-xl lg:text-2xl text-subtle-text mb-6">Mechanical Engineer and Automation Specialist</p>
-                    <p class="text-base sm:text-lg leading-relaxed text-gray-700">
-                        I combine mechanical engineering and automation to solve industrial challenges, from leading production and process-improvement work at Master Motor to building ventures of my own: <b>AquaMarca</b> today, and <b>The AeroTechLAB</b> before it.
-                    </p>
-
-                    <div class="mt-8 flex flex-col sm:flex-row gap-4">
-                        <a href="#projects" class="inline-flex items-center justify-center px-5 py-3 bg-brand-primary text-white font-semibold rounded-lg shadow-lg hover:bg-emerald-600 hover:-translate-y-0.5 transition-all duration-300 whitespace-nowrap">
-                            Explore My Work <i class="fas fa-arrow-down ml-3"></i>
-                        </a>
-                        <a href="https://areebrizwan.com/contact" class="inline-flex items-center justify-center px-5 py-3 border-2 border-brand-primary text-brand-primary font-semibold rounded-lg shadow-md hover:bg-brand-primary hover:text-white hover:-translate-y-0.5 transition-all duration-300 whitespace-nowrap">
-                            Get in Touch <i class="fas fa-envelope ml-3"></i>
-                        </a>
+        <section class="intro" id="intro">
+            <div class="intro-grid">
+                <div>
+                    <p class="motto">Discipline. Integrity. Excellence.</p>
+                    <h1>Portfolio.</h1>
+                    <p class="role">Mechanical Engineer and Automation Specialist</p>
+                    <p class="about">I combine mechanical engineering and automation to solve industrial challenges, from leading production and process-improvement work at Master Motor to building ventures of my own: <b>ZaikaView</b> today, and before it <b>AquaMarca</b> (sold) and <b>The AeroTechLAB</b>.</p>
+                    <div class="intro-btns">
+                        <a href="#projects" class="ibtn ibtn-solid">Explore My Work <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                        <a href="https://areebrizwan.com/contact" class="ibtn ibtn-line">Get in Touch <i class="fas fa-envelope" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <div id="img-main" class="w-full lg:w-7/12 text-center">
-                    <img class="max-w-full h-auto rounded-xl shadow-2xl border-4 border-white mx-auto transform hover:scale-[1.01] transition-transform duration-500" src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/mechie1.webp" alt="Mechanical engineering portfolio collage">
+                <div>
+                    <img class="intro-img" src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/mechie1.webp" alt="Mechanical engineering portfolio collage" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </section>
 
         <!-- SECTION 2: Projects (3D Carousel) -->
-        <section id="projects" class="py-16 sm:py-20 px-4 sm:px-8 lg:px-16 bg-gray-50">
-            <div class="max-w-[1200px] mx-auto">
-                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 text-center">Featured Top Projects</h2>
-
+        <section id="projects" class="sec sec-gray">
+            <div class="wrap">
+                <h2 class="h2 sm">Featured Top Projects</h2>
                 <div class="carousel-indicators" id="indicators" aria-label="Choose project"></div>
-
                 <div class="carousel-container" id="carouselContainer" tabindex="0" aria-roledescription="carousel" aria-label="Featured projects. Use left and right arrow keys to browse.">
                     <div class="carousel" id="carousel"></div>
                 </div>
-
                 <div class="carousel-controls">
-                    <button type="button" class="carousel-btn" id="prevBtn" aria-label="Previous project"><i class="fas fa-chevron-left"></i></button>
-                    <button type="button" class="carousel-btn" id="nextBtn" aria-label="Next project"><i class="fas fa-chevron-right"></i></button>
+                    <button type="button" class="carousel-btn" id="prevBtn" aria-label="Previous project"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                    <button type="button" class="carousel-btn" id="nextBtn" aria-label="Next project"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
                 </div>
-
-                <div class="text-center mt-12">
-                    <a href="https://areebrizwan.com/portfolio/projects" class="inline-flex items-center justify-center px-8 py-4 bg-gray-900 text-white font-bold rounded-lg shadow-xl hover:bg-brand-primary transition-all duration-300 transform hover:scale-[1.02] active:scale-[0.98]">
-                        See All 20+ Projects
-                    </a>
-                </div>
+                <div class="center"><a href="https://areebrizwan.com/portfolio/projects" class="dark-btn">See All 20+ Projects</a></div>
             </div>
         </section>
 
         <!-- SECTION 3: Professional Journey -->
-        <section id="professional" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-16 bg-white">
-            <div class="max-w-7xl mx-auto">
-                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-12 sm:mb-14 text-center">
-                    Professional <span class="text-brand-primary">Journey</span>
-                </h2>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-8">
-
-                    <!-- 1: Assistant Manager - Production (current) -->
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="flex flex-col bg-white rounded-2xl shadow-xl p-5 sm:p-6 text-center card-lift group hover:shadow-2xl border border-gray-100 hover:border-brand-primary/50">
-                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/MMCL.png" alt="Master Motor Corporation" loading="lazy" class="w-full aspect-[4/3] object-cover rounded-xl mb-5 border-2 border-gray-200 group-hover:border-brand-primary/80 transition-all duration-300">
-                        <span class="self-center inline-block mb-3 px-3 py-1 rounded-full bg-brand-primary/10 text-brand-primary text-xs font-semibold">Mar 2026 – Present</span>
-                        <h3 class="text-lg sm:text-xl font-bold mb-1 text-gray-900 group-hover:text-brand-primary transition-colors">Assistant Manager – Production</h3>
-                        <p class="text-sm text-subtle-text font-medium mb-3">Master Motor Corporation (Pvt.) Limited</p>
-                        <p class="text-sm text-gray-600 mb-5 flex-grow">Scaled monthly bus output from 32 to 60 units and led the 9 m bus model introduction, cutting defects from 18 to 2.</p>
-                        <span class="self-center inline-block text-sm font-semibold text-brand-primary/90 group-hover:text-brand-primary transition-all duration-300 border-b border-brand-primary/50 group-hover:border-brand-primary pb-0.5">
-                            View Details <i class="fas fa-arrow-right ml-1"></i>
-                        </span>
+        <section id="professional" class="sec sec-white">
+            <div class="wrap">
+                <h2 class="h2">Professional <span class="text-brand">Journey</span></h2>
+                <div class="jobs">
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
+                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/MMCL.png" alt="Master Motor Corporation" loading="lazy" decoding="async" width="400" height="300">
+                        <span class="pill now">Mar 2026 – Present</span>
+                        <h3>Assistant Manager – Production</h3>
+                        <p class="co">Master Motor Corporation (Pvt.) Limited</p>
+                        <p class="desc">Scaled monthly bus output from 32 to 60 units and led the 9 m bus model introduction, cutting defects from 18 to 2.</p>
+                        <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
-
-                    <!-- 2: Trainee Engineer - Production -->
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="flex flex-col bg-white rounded-2xl shadow-xl p-5 sm:p-6 text-center card-lift group hover:shadow-2xl border border-gray-100 hover:border-brand-primary/50">
-                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/MMCL.png" alt="Master Motor Corporation" loading="lazy" class="w-full aspect-[4/3] object-cover rounded-xl mb-5 border-2 border-gray-200 group-hover:border-brand-primary/80 transition-all duration-300">
-                        <span class="self-center inline-block mb-3 px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-xs font-semibold">Mar 2025 – Mar 2026</span>
-                        <h3 class="text-lg sm:text-xl font-bold mb-1 text-gray-900 group-hover:text-brand-primary transition-colors">Graduate Trainee Engineer – Production</h3>
-                        <p class="text-sm text-subtle-text font-medium mb-3">Master Motor Corporation (Pvt.) Limited</p>
-                        <p class="text-sm text-gray-600 mb-5 flex-grow">Reduced defects per unit by 70% in two weeks through Kaizen, 5S and root-cause analysis; ran 30+ production audits.</p>
-                        <span class="self-center inline-block text-sm font-semibold text-brand-primary/90 group-hover:text-brand-primary transition-all duration-300 border-b border-brand-primary/50 group-hover:border-brand-primary pb-0.5">
-                            View Details <i class="fas fa-arrow-right ml-1"></i>
-                        </span>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
+                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/MMCL.png" alt="Master Motor Corporation" loading="lazy" decoding="async" width="400" height="300">
+                        <span class="pill">Mar 2025 – Mar 2026</span>
+                        <h3>Graduate Trainee Engineer – Production</h3>
+                        <p class="co">Master Motor Corporation (Pvt.) Limited</p>
+                        <p class="desc">Reduced defects per unit by 70% in two weeks through Kaizen, 5S and root-cause analysis; ran 30+ production audits.</p>
+                        <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
-
-                    <!-- 3: Tristar -->
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="flex flex-col bg-white rounded-2xl shadow-xl p-5 sm:p-6 text-center card-lift group hover:shadow-2xl border border-gray-100 hover:border-brand-primary/50">
-                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/Tristar1.png" alt="Tristar Transport" loading="lazy" class="w-full aspect-[4/3] object-cover rounded-xl mb-5 border-2 border-gray-200 group-hover:border-brand-primary/80 transition-all duration-300">
-                        <span class="self-center inline-block mb-3 px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-xs font-semibold">Dec 2024 – Mar 2025</span>
-                        <h3 class="text-lg sm:text-xl font-bold mb-1 text-gray-900 group-hover:text-brand-primary transition-colors">Management Trainee Officer – Heavy Vehicle Maintenance</h3>
-                        <p class="text-sm text-subtle-text font-medium mb-3">Tristar Transport (Pvt.) Limited</p>
-                        <p class="text-sm text-gray-600 mb-5 flex-grow">Ran preventive maintenance for an 80+ vehicle fleet and cut repair turnaround by about 2 days through vendor development.</p>
-                        <span class="self-center inline-block text-sm font-semibold text-brand-primary/90 group-hover:text-brand-primary transition-all duration-300 border-b border-brand-primary/50 group-hover:border-brand-primary pb-0.5">
-                            View Details <i class="fas fa-arrow-right ml-1"></i>
-                        </span>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
+                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/Tristar1.png" alt="Tristar Transport" loading="lazy" decoding="async" width="400" height="300">
+                        <span class="pill">Dec 2024 – Mar 2025</span>
+                        <h3>Management Trainee Officer – Heavy Vehicle Maintenance</h3>
+                        <p class="co">Tristar Transport (Pvt.) Limited</p>
+                        <p class="desc">Ran preventive maintenance for an 80+ vehicle fleet and cut repair turnaround by about 2 days through vendor development.</p>
+                        <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
-
-                    <!-- 4: SM Denim -->
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="flex flex-col bg-white rounded-2xl shadow-xl p-5 sm:p-6 text-center card-lift group hover:shadow-2xl border border-gray-100 hover:border-brand-primary/50">
-                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/smdenim.png" alt="SM Denim Mills" loading="lazy" class="w-full aspect-[4/3] object-cover rounded-xl mb-5 border-2 border-gray-200 group-hover:border-brand-primary/80 transition-all duration-300">
-                        <span class="self-center inline-block mb-3 px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-xs font-semibold">Jun 2024 – Nov 2024</span>
-                        <h3 class="text-lg sm:text-xl font-bold mb-1 text-gray-900 group-hover:text-brand-primary transition-colors">Management Trainee Officer – Maintenance</h3>
-                        <p class="text-sm text-subtle-text font-medium mb-3">SM Denim Textile Mills</p>
-                        <p class="text-sm text-gray-600 mb-5 flex-grow">Led a 25-member team to build a structured, automated spare-parts system after a shutdown analysis, cutting downtime by 15%.</p>
-                        <span class="self-center inline-block text-sm font-semibold text-brand-primary/90 group-hover:text-brand-primary transition-all duration-300 border-b border-brand-primary/50 group-hover:border-brand-primary pb-0.5">
-                            View Details <i class="fas fa-arrow-right ml-1"></i>
-                        </span>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
+                        <img src="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/smdenim.png" alt="SM Denim Mills" loading="lazy" decoding="async" width="400" height="300">
+                        <span class="pill">Jun 2024 – Nov 2024</span>
+                        <h3>Management Trainee Officer – Maintenance</h3>
+                        <p class="co">SM Denim Textile Mills</p>
+                        <p class="desc">Led a 25-member team to build a structured, automated spare-parts system after a shutdown analysis, cutting downtime by 15%.</p>
+                        <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
                 </div>
             </div>
         </section>
 
         <!-- SECTION 4: Entrepreneurial Journey -->
-        <section id="entrepreneurial" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-16 bg-gray-50">
-            <div class="w-full max-w-6xl mx-auto">
-                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 text-center mb-12">
-                    <span class="text-brand-primary">Entrepreneurial</span> Journey
-                </h2>
+        <section id="entrepreneurial" class="sec sec-gray">
+            <h2 class="h2"><span class="text-brand">Entrepreneurial</span> Journey</h2>
+            <div class="ventures">
 
-                <div class="space-y-10">
+                <!-- ZaikaView (current) -->
+                <article class="venture card-lift">
+                    <div class="v-text">
+                        <span class="v-tag">Founder · Present <span class="badge live">Active</span></span>
+                        <h3>ZaikaView</h3>
+                        <p>True-size 3D and AR menus for cafés and restaurants. Guests scan a QR code on their table, open the menu in their phone browser with no app, and place a dish on the table to see it before they order.</p>
+                        <p class="sub">I founded and run ZaikaView alongside my full-time engineering role: we scan a café's signature dishes, rebuild them in 3D at real-plate size, and put QR cards on every table.</p>
+                        <div class="v-links">
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#zaikaview" class="v-link">Read the ZaikaView Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                            <a href="https://zaikaview.vercel.app" target="_blank" rel="noopener" class="v-link">Visit Website <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                    <div class="v-visual zaika">
+                        <img src="https://images.unsplash.com/photo-1723060611549-7780738f2cb4?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" decoding="async">
+                        <div class="inner">
+                            <i class="fas fa-cube" aria-hidden="true"></i>
+                            <p class="name">ZaikaView</p>
+                            <p class="tagline">See the dish on your table before you order</p>
+                        </div>
+                    </div>
+                </article>
 
-                    <!-- AquaMarca (current) -->
-                    <article class="flex flex-col lg:flex-row bg-white rounded-xl shadow-2xl overflow-hidden card-lift">
-                        <div class="lg:w-1/2 p-6 sm:p-10 lg:p-14 flex flex-col justify-center">
-                            <span class="text-xs sm:text-sm uppercase tracking-widest text-subtle-text font-bold mb-2">Founder · Jul 2026 – Present</span>
-                            <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">AquaMarca</h3>
-                            <p class="text-base sm:text-lg text-gray-700 mb-5">
-                                A bootstrapped B2B venture in Karachi supplying customised, branded water bottles to restaurants, cafés, hotels and corporate offices, turning an everyday product into a brand touchpoint for every table and meeting room.
-                            </p>
-                            <p class="text-sm sm:text-base text-subtle-text mb-6">
-                                I founded and run AquaMarca alongside my full-time engineering role, and built the brand and its website from scratch.
-                            </p>
-                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="inline-flex items-center text-brand-primary font-semibold hover:underline transition-colors duration-200">
-                                Read the AquaMarca Story <i class="fas fa-arrow-right ml-2"></i>
-                            </a>
+                <!-- AquaMarca (sold) -->
+                <article class="venture rev card-lift">
+                    <div class="v-text">
+                        <span class="v-tag">Founder · Jul 2026 <span class="badge sold">Sold</span></span>
+                        <h3>AquaMarca</h3>
+                        <p>A bootstrapped B2B venture in Karachi that supplied customised, branded water bottles to restaurants, cafés, hotels and corporate offices, turning an everyday product into a brand touchpoint for every table and meeting room.</p>
+                        <p class="sub">I built the brand and its website from scratch, ran it alongside my engineering role, and later sold the business.</p>
+                        <div class="v-links">
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#aquamarca" class="v-link">Read the AquaMarca Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
-                        <div class="lg:w-1/2 min-h-[220px] sm:min-h-[280px] flex items-center justify-center bg-gradient-to-br from-sky-500 via-cyan-600 to-blue-800 p-8">
-                            <div class="text-center text-white">
-                                <i class="fas fa-bottle-water text-6xl sm:text-7xl mb-4 drop-shadow-lg" aria-hidden="true"></i>
-                                <p class="text-2xl sm:text-3xl font-extrabold tracking-wide">AquaMarca</p>
-                                <p class="text-sm sm:text-base text-white/80 mt-1">Branded water bottles for business</p>
-                            </div>
+                    </div>
+                    <div class="v-visual aqua">
+                        <span class="stamp">SOLD</span>
+                        <div class="inner">
+                            <i class="fas fa-bottle-water" aria-hidden="true"></i>
+                            <p class="name">AquaMarca</p>
+                            <p class="tagline">Branded water bottles for business</p>
                         </div>
-                    </article>
+                    </div>
+                </article>
 
-                    <!-- The AeroTechLAB (past) -->
-                    <article class="flex flex-col lg:flex-row-reverse bg-white rounded-xl shadow-2xl overflow-hidden card-lift">
-                        <div class="lg:w-1/2 p-6 sm:p-10 lg:p-14 flex flex-col justify-center">
-                            <span class="text-xs sm:text-sm uppercase tracking-widest text-subtle-text font-bold mb-2">My First Startup · Aug 2022 – Feb 2024</span>
-                            <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">The AeroTechLAB</h3>
-                            <p class="text-base sm:text-lg text-gray-700 mb-5">
-                                An engineering-education startup that taught aerospace and mechanical engineering by having students build things. Using our own STEM RC-plane kits and workshops, I designed and delivered hands-on curricula in aerodynamics, control systems, mechanical design and prototyping for 500+ students.
-                            </p>
-                            <p class="text-sm sm:text-base text-subtle-text mb-6">
-                                Running it end to end, from kit design and production to operations and teaching, taught me to lead multidisciplinary teams, turn engineering ideas into products people use, and make decisions with limited resources.
-                            </p>
-                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="inline-flex items-center text-brand-primary font-semibold hover:underline transition-colors duration-200">
-                                Read the Full Startup Story <i class="fas fa-arrow-right ml-2"></i>
-                            </a>
+                <!-- The AeroTechLAB (past) -->
+                <article class="venture card-lift">
+                    <div class="v-text">
+                        <span class="v-tag">My First Startup · Aug 2022 – Feb 2024</span>
+                        <h3>The AeroTechLAB</h3>
+                        <p>An engineering-education startup that taught aerospace and mechanical engineering by having students build things. Using our own STEM RC-plane kits and workshops, I designed and delivered hands-on curricula in aerodynamics, control systems, mechanical design and prototyping for 500+ students.</p>
+                        <p class="sub">Running it end to end, from kit design and production to operations and teaching, taught me to lead multidisciplinary teams, turn engineering ideas into products people use, and make decisions with limited resources.</p>
+                        <div class="v-links">
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#aerotechlab" class="v-link">Read the Full Startup Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
-                        <div class="lg:w-1/2 p-3 sm:p-4 flex items-center justify-center bg-gray-50">
-                            <div class="w-full aspect-video rounded-lg shadow-xl overflow-hidden border-2 border-brand-primary/20">
-                                <iframe
-                                    src="https://docs.google.com/presentation/d/e/2PACX-1vSxB-P4Yjl7B8_PzSiJiI8cNpKN6Ai2j4U_ciszZPQxj3mXzsxTpHPS979zgNhuxYhmEu5w3m73GbFn/pubembed?start=true&loop=true&delayms=3000"
-                                    class="w-full h-full border-0"
-                                    loading="lazy"
-                                    allowfullscreen
-                                    title="The AeroTechLAB startup presentation"
-                                ></iframe>
-                            </div>
+                    </div>
+                    <div class="v-visual slides">
+                        <!-- The slideshow only loads when tapped, so it doesn't slow the page down -->
+                        <div class="deck" id="deck">
+                            <button type="button" class="deck-play" id="deck-play" data-src="https://docs.google.com/presentation/d/e/2PACX-1vSxB-P4Yjl7B8_PzSiJiI8cNpKN6Ai2j4U_ciszZPQxj3mXzsxTpHPS979zgNhuxYhmEu5w3m73GbFn/pubembed?start=true&amp;loop=true&amp;delayms=3000">
+                                <span class="pbtn"><i class="fas fa-play" aria-hidden="true"></i></span>
+                                <span>Play The AeroTechLAB presentation</span>
+                            </button>
                         </div>
-                    </article>
-                </div>
+                    </div>
+                </article>
             </div>
         </section>
 
         <!-- SECTION 5: Certifications & Achievements -->
-        <section id="certificates" class="py-16 sm:py-20 px-4 sm:px-8 lg:px-16 bg-white">
-            <div class="max-w-6xl mx-auto text-center">
-                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
-                    Certifications & <span class="text-brand-primary">Achievements</span>
-                </h2>
-                <p class="text-base sm:text-xl text-subtle-text mb-12 max-w-3xl mx-auto">
-                    A selection of my formal education, professional certifications, and competitive recognition, demonstrating continuous growth.
-                </p>
-
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-12">
-                    <div class="p-4 sm:p-6 bg-white rounded-2xl shadow-lg border-b-4 border-brand-primary">
-                        <i class="fa-solid fa-graduation-cap text-3xl sm:text-4xl text-brand-primary mb-3"></i>
-                        <p class="text-sm font-semibold text-gray-800 leading-snug">BE Mechanical Engineering</p>
-                        <p class="text-xs text-gray-500 mt-1">NED University, Karachi</p>
-                    </div>
-                    <div class="p-4 sm:p-6 bg-white rounded-2xl shadow-lg border-b-4 border-brand-primary">
-                        <i class="fa-solid fa-crosshairs text-3xl sm:text-4xl text-brand-primary mb-3"></i>
-                        <p class="text-sm font-semibold text-gray-800 leading-snug">Lean Six Sigma Green Belt</p>
-                        <p class="text-xs text-gray-500 mt-1">Process excellence</p>
-                    </div>
-                    <div class="p-4 sm:p-6 bg-white rounded-2xl shadow-lg border-b-4 border-brand-primary">
-                        <i class="fa-solid fa-robot text-3xl sm:text-4xl text-brand-primary mb-3"></i>
-                        <p class="text-sm font-semibold text-gray-800 leading-snug">Digital Technologies &amp; the Future of Manufacturing</p>
-                        <p class="text-xs text-gray-500 mt-1">University of Michigan</p>
-                    </div>
-                    <div class="p-4 sm:p-6 bg-white rounded-2xl shadow-lg border-b-4 border-brand-primary">
-                        <i class="fa-solid fa-trophy text-3xl sm:text-4xl text-brand-primary mb-3"></i>
-                        <p class="text-sm font-semibold text-gray-800 leading-snug">Star Performer Award 2026</p>
-                        <p class="text-xs text-gray-500 mt-1">Master Motor Corporation</p>
-                    </div>
+        <section id="certificates" class="sec sec-white">
+            <div class="wrap center" style="max-width:1152px">
+                <h2 class="h2">Certifications &amp; <span class="text-brand">Achievements</span></h2>
+                <p class="sec-lead">A selection of my formal education, professional certifications, and competitive recognition, demonstrating continuous growth.</p>
+                <div class="certs">
+                    <div class="cert"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><strong>BE Mechanical Engineering</strong><span>NED University, Karachi</span></div>
+                    <div class="cert"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i><strong>Lean Six Sigma Green Belt</strong><span>Process excellence</span></div>
+                    <div class="cert"><i class="fa-solid fa-robot" aria-hidden="true"></i><strong>Digital Technologies &amp; the Future of Manufacturing</strong><span>University of Michigan</span></div>
+                    <div class="cert"><i class="fa-solid fa-trophy" aria-hidden="true"></i><strong>Star Performer Award 2026</strong><span>Master Motor Corporation</span></div>
                 </div>
-
-                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <a href="https://areebrizwan.com/Certifications" class="inline-flex items-center justify-center w-full max-w-xs sm:w-auto sm:max-w-none px-8 py-3.5 bg-brand-primary text-white font-semibold rounded-full shadow-lg hover:bg-emerald-600 transition-all duration-300 transform hover:scale-[1.05] active:scale-[0.98] ring-4 ring-emerald-300 ring-opacity-50">
-                        <i class="fa-solid fa-certificate mr-2"></i>
-                        View All 50+ Certifications
-                    </a>
-                    <a href="https://areebrizwan.com/portfolio/achievements" class="inline-flex items-center justify-center w-full max-w-xs sm:w-auto sm:max-w-none px-8 py-3.5 bg-white text-brand-primary border-2 border-brand-primary font-semibold rounded-full shadow-lg hover:bg-emerald-50 transition-all duration-300 transform hover:scale-[1.05] active:scale-[0.98]">
-                        <i class="fa-solid fa-trophy mr-2"></i>
-                        View All 20+ Achievements
-                    </a>
+                <div class="cert-btns">
+                    <a href="https://areebrizwan.com/Certifications" class="rbtn rbtn-solid"><i class="fa-solid fa-certificate" aria-hidden="true"></i> View All 50+ Certifications</a>
+                    <a href="https://areebrizwan.com/portfolio/achievements" class="rbtn rbtn-line"><i class="fa-solid fa-trophy" aria-hidden="true"></i> View All 20+ Achievements</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer id="footer" class="footer-bulge text-gray-600 text-base pt-10 pb-6 relative">
-        <div class="max-w-screen-xl mx-auto px-5">
-            <a href="#top" class="top-button-container flex items-center justify-center" aria-label="Back to top">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition duration-300" aria-hidden="true">
-                    <polyline points="18 15 12 9 6 15"></polyline>
-                </svg>
-            </a>
-
-            <div class="flex flex-col lg:flex-row items-center justify-between">
-                <div class="order-2 lg:order-1 text-center lg:text-left mt-4 lg:mt-0 text-sm sm:text-base">
-                    <a href="https://areebrizwan.com" class="link-glow-hover hover:text-brand-primary transition duration-300">
-                        © <span id="footer-year">2026</span> Muhammad Areeb Rizwan Siddiqui
-                    </a>
-                </div>
-                <nav id="nav-footer" class="order-1 lg:order-2" aria-label="Footer">
-                    <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm sm:text-base">
-                        <li><a href="https://areebrizwan.com" class="link-glow-hover hover:text-brand-primary transition duration-300">Home</a></li>
-                        <li><a href="https://areebrizwan.com/about" class="link-glow-hover hover:text-brand-primary transition duration-300">About</a></li>
-                        <li><a href="https://areebrizwan.com/portfolio" class="link-glow-hover hover:text-brand-primary transition duration-300">Portfolio</a></li>
-                        <li><a href="https://areebrizwan.com/blog" class="link-glow-hover hover:text-brand-primary transition duration-300">Blog</a></li>
-                        <li><a href="https://areebrizwan.com/contact" class="link-glow-hover hover:text-brand-primary transition duration-300">Contact</a></li>
-                    </ul>
-                </nav>
-            </div>
+    <footer class="footer">
+        <a href="#top" class="to-top" aria-label="Back to top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#757575" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+        <div class="container footer-inner">
+            <nav aria-label="Footer">
+                <ul>
+                    <li><a href="https://areebrizwan.com">Home</a></li>
+                    <li><a href="https://areebrizwan.com/about">About</a></li>
+                    <li><a href="https://areebrizwan.com/portfolio">Portfolio</a></li>
+                    <li><a href="https://areebrizwan.com/blog">Blog</a></li>
+                    <li><a href="https://areebrizwan.com/contact">Contact</a></li>
+                </ul>
+            </nav>
+            <small><a href="https://areebrizwan.com">© <span id="footer-year">2026</span> Muhammad Areeb Rizwan Siddiqui</a></small>
         </div>
     </footer>
 
@@ -884,181 +824,27 @@
     (function () {
         'use strict';
 
-        const DESKTOP_MIN = 1024; // Tailwind lg:
-
         /* =========================================================
-           PROJECT DATA — edit here.
-           image: leave '' to show the icon visual, or paste a URL.
-           link:  optional; defaults to the Projects page.
+           PROJECT DATA: edit here.
+           u:    Unsplash photo ID (swap for your own photo with  img: 'https://...')
+           slug: opens that project's popup on the Projects page
            ========================================================= */
         const PROJECTS_PAGE = 'https://areebrizwan.com/portfolio/projects';
-        const IMG = 'https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/portfolio/images/';
+        const unsplash = function (id) { return 'https://images.unsplash.com/photo-' + id + '?auto=format&fit=crop&w=640&q=65'; };
 
         const portfolioData = [
-            {
-                title: 'Manufacturing Execution System',
-                date: 'Aug 2025 – Jan 2026 · Master Motor',
-                description: 'Full-stack production tracking system with live dashboards for cycle time, downtime, OEE and first-pass yield.',
-                image: '',
-                icon: 'fa-industry',
-                tech: ['MES', 'Full-Stack', 'OEE Dashboards']
-            },
-            {
-                title: 'VR/AR Digital Shadow',
-                date: 'Oct 2026 – Present · NED University',
-                description: 'Unity-based digital shadow of an automotive assembly line on Meta Quest 3S, built for layout visualisation, workflow analysis and operator training, with Dr Muhammad Wasif.',
-                image: '',
-                icon: 'fa-vr-cardboard',
-                tech: ['Unity', 'Meta Quest 3S', 'Digital Shadow']
-            },
-            {
-                title: 'Automated Guided Vehicle',
-                date: 'Oct 2026 – Present',
-                description: 'Mechanical design, simulation and fabrication of an automated guided vehicle with a payload capacity of up to 30 kg.',
-                image: '',
-                icon: 'fa-robot',
-                tech: ['SOLIDWORKS', 'Simulation', 'Fabrication']
-            },
-            {
-                title: 'Human Safety Detection System',
-                date: 'Jul – Sep 2026',
-                description: 'Computer-vision system on a Jetson Nano that detects people in real time in an operational cargo-unloading area to prevent accidents.',
-                image: '',
-                icon: 'fa-user-shield',
-                tech: ['Jetson Nano', 'Computer Vision', 'Edge AI']
-            },
-            {
-                title: 'AI Weld Quality Detection',
-                date: 'Master Motor · AI & Digital Manufacturing',
-                description: 'Co-leading automated welding quality detection as part of Master Motor\'s AI and digital manufacturing programme.',
-                image: '',
-                icon: 'fa-eye',
-                tech: ['Computer Vision', 'AI', 'Quality Control']
-            },
-            {
-                title: 'Smart Air Monitoring System',
-                date: 'Jul – Aug 2025 · Master Motor',
-                description: 'Scaled my award-winning NED IoT air-monitoring prototype (Best IoT Project, 2024) into an industrial HVAC application on the shop floor.',
-                image: '',
-                icon: 'fa-wind',
-                tech: ['IIoT', 'Sensors', 'HVAC Control']
-            },
-            {
-                title: 'Lower-Limb Exoskeleton',
-                date: 'Feb – Jun 2026',
-                description: 'Literature review and mechanical modelling of a lower-limb exoskeleton, covering gait mechanics, actuation requirements and adaptive assistance.',
-                image: '',
-                icon: 'fa-person-walking',
-                tech: ['Biomechanics', 'Mechanical Modelling', 'Actuation']
-            },
-            {
-                title: 'Automated Spare-Parts System',
-                date: 'Jun – Nov 2024 · SM Denim Mills',
-                description: 'Led a 25-member team to build a structured, automated spare-parts system after a shutdown analysis, cutting downtime by 15%.',
-                image: IMG + 'smdenim.png',
-                icon: 'fa-boxes-stacked',
-                tech: ['Maintenance', 'Inventory', 'Process Design']
-            },
-            {
-                title: 'WeedBot',
-                date: 'Apr 2022 – Mar 2023 · NCAI, NED',
-                description: 'Smart-agriculture weeding robot. Led a 3-member team and cut cost by about 30% through design and material optimisation.',
-                image: '',
-                icon: 'fa-seedling',
-                tech: ['Agri-Robotics', 'Mechanical Design', 'Prototyping']
-            },
-            {
-                title: 'H-Tail RC Aircraft',
-                date: 'Jul 2022 · PropellAir National Competition',
-                description: 'Led a 5-member team to design and build an H-tail RC aircraft that won the Safest Design Award and a PKR 60,000 sponsorship.',
-                image: '',
-                icon: 'fa-plane',
-                tech: ['Aerodynamics', 'CAD', 'Fabrication']
-            },
-            {
-                title: 'EAF De-Dusting Plant (Thesis)',
-                date: 'Final Year Project · NED University',
-                description: 'Design automation and feasibility analysis of an advanced de-dusting plant to extract 150,000 CFM of fumes and waste gases from an electric arc furnace.',
-                image: '',
-                icon: 'fa-smog',
-                tech: ['Design Automation', 'Ducting & Fans', 'Feasibility']
-            }
+            { slug: 'production-mes', u: '1639246473723-5d6946d45878', title: 'Manufacturing Execution System', date: 'Aug 2025 – Jan 2026 · Master Motor', description: 'Full-stack production tracking system with live dashboards for cycle time, downtime, OEE and first-pass yield.', icon: 'fa-industry', tech: ['MES', 'Full-Stack', 'OEE Dashboards'] },
+            { slug: 'vr-digital-shadow', u: '1767958465025-75c050ab10c4', title: 'VR/AR Digital Shadow', date: 'Oct 2026 – Present · NED University', description: 'Unity-based digital shadow of an automotive assembly line on Meta Quest 3S, built for layout visualisation, workflow analysis and operator training, with Dr Muhammad Wasif.', icon: 'fa-vr-cardboard', tech: ['Unity', 'Meta Quest 3S', 'Digital Shadow'] },
+            { slug: 'agv', u: '1665238456957-48788e0a3e16', title: 'Automated Guided Vehicle', date: 'Oct 2026 – Present', description: 'Mechanical design, simulation and fabrication of an automated guided vehicle with a payload capacity of up to 30 kg.', icon: 'fa-robot', tech: ['SOLIDWORKS', 'Simulation', 'Fabrication'] },
+            { slug: 'human-safety-detection', u: '1643123182527-3bd30840e7ed', title: 'Human Safety Detection System', date: 'Jul – Sep 2026', description: 'Computer-vision system on a Jetson Nano that detects people in real time in an operational cargo-unloading area to prevent accidents.', icon: 'fa-user-shield', tech: ['Jetson Nano', 'Computer Vision', 'Edge AI'] },
+            { slug: 'weld-quality-detection', u: '1504328345606-18bbc8c9d7d1', title: 'AI Weld Quality Detection', date: 'Master Motor · AI & Digital Manufacturing', description: 'Co-leading automated welding quality detection as part of Master Motor\'s AI and digital manufacturing programme.', icon: 'fa-eye', tech: ['Computer Vision', 'AI', 'Quality Control'] },
+            { slug: 'smart-air-monitoring', u: '1786840671711-bdabee8634cf', title: 'Smart Air Monitoring System', date: 'Jul – Aug 2025 · Master Motor', description: 'Scaled my award-winning NED IoT air-monitoring prototype (Best IoT Project, 2024) into an industrial HVAC application on the shop floor.', icon: 'fa-wind', tech: ['IIoT', 'Sensors', 'HVAC Control'] },
+            { slug: 'lower-limb-exoskeleton', u: '1773558057882-5a9015d6db28', title: 'Lower-Limb Exoskeleton', date: 'Feb – Jun 2026', description: 'Literature review and mechanical modelling of a lower-limb exoskeleton, covering gait mechanics, actuation requirements and adaptive assistance.', icon: 'fa-person-walking', tech: ['Biomechanics', 'Mechanical Modelling', 'Actuation'] },
+            { slug: 'spare-parts-system', u: '1770910278198-eed8b040554b', title: 'Automated Spare-Parts System', date: 'Jun – Nov 2024 · SM Denim Mills', description: 'Led a 25-member team to build a structured, automated spare-parts system after a shutdown analysis, cutting downtime by 15%.', icon: 'fa-boxes-stacked', tech: ['Maintenance', 'Inventory', 'Process Design'] },
+            { slug: 'weedbot', u: '1560493676-04071c5f467b', title: 'WeedBot', date: 'Apr 2022 – Mar 2023 · NCAI, NED', description: 'Smart-agriculture weeding robot. Led a 3-member team and cut cost by about 30% through design and material optimisation.', icon: 'fa-seedling', tech: ['Agri-Robotics', 'Mechanical Design', 'Prototyping'] },
+            { slug: 'h-tail-rc-aircraft', u: '1717645730191-b0e2d1962a2b', title: 'H-Tail RC Aircraft', date: 'Jul 2022 · PropellAir National Competition', description: 'Led a 5-member team to design and build an H-tail RC aircraft that won the Safest Design Award and a PKR 60,000 sponsorship.', icon: 'fa-plane', tech: ['Aerodynamics', 'CAD', 'Fabrication'] },
+            { slug: 'eaf-de-dusting-plant', u: '1613970351372-9804e380bd09', title: 'EAF De-Dusting Plant (Thesis)', date: 'Final Year Project · NED University', description: 'Design automation and feasibility analysis of an advanced de-dusting plant to extract 150,000 CFM of fumes and waste gases from an electric arc furnace.', icon: 'fa-smog', tech: ['Design Automation', 'Ducting & Fans', 'Feasibility'] }
         ];
-
-        /* ---------- Desktop dropdown ---------- */
-        const portfolioButton = document.getElementById('portfolio-dropdown-button');
-        const portfolioMenu = document.getElementById('portfolio-dropdown-menu');
-
-        function setDropdown(open) {
-            if (!portfolioButton || !portfolioMenu) return;
-            portfolioMenu.classList.toggle('hidden', !open);
-            portfolioButton.setAttribute('aria-expanded', String(open));
-            const caret = portfolioButton.querySelector('.fa-caret-down');
-            if (caret) caret.classList.toggle('rotate-180', open);
-        }
-
-        if (portfolioButton && portfolioMenu) {
-            portfolioButton.addEventListener('click', function (e) {
-                e.stopPropagation();
-                setDropdown(portfolioMenu.classList.contains('hidden'));
-            });
-            document.addEventListener('click', function (e) {
-                if (!e.target.closest('.dropdown')) setDropdown(false);
-            });
-        }
-
-        /* ---------- Mobile menu ---------- */
-        const menuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mPortfolioBtn = document.getElementById('mobile-portfolio-button');
-        const mPortfolioMenu = document.getElementById('mobile-portfolio-menu');
-
-        function setMobilePortfolio(open) {
-            if (!mPortfolioBtn || !mPortfolioMenu) return;
-            mPortfolioMenu.hidden = !open;
-            mPortfolioBtn.setAttribute('aria-expanded', String(open));
-            const icon = mPortfolioBtn.querySelector('i');
-            if (icon) icon.classList.toggle('rotate-180', open);
-        }
-
-        function setMenu(open) {
-            if (!menuButton || !mobileMenu) return;
-            mobileMenu.hidden = !open;
-            menuButton.setAttribute('aria-expanded', String(open));
-            menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-            const icon = menuButton.querySelector('i');
-            if (icon) icon.className = open ? 'fas fa-xmark' : 'fas fa-bars';
-            document.documentElement.classList.toggle('menu-open', open);
-            if (!open) setMobilePortfolio(false);
-        }
-
-        if (menuButton && mobileMenu) {
-            menuButton.addEventListener('click', function (e) {
-                e.stopPropagation();
-                setMenu(mobileMenu.hidden);
-            });
-            if (mPortfolioBtn) {
-                mPortfolioBtn.addEventListener('click', function () {
-                    setMobilePortfolio(mPortfolioMenu.hidden);
-                });
-            }
-            mobileMenu.querySelectorAll('a').forEach(function (a) {
-                a.addEventListener('click', function () { setMenu(false); });
-            });
-            document.addEventListener('click', function (e) {
-                if (!mobileMenu.hidden && !e.target.closest('#main-header')) setMenu(false);
-            });
-            window.addEventListener('resize', function () {
-                if (window.innerWidth >= DESKTOP_MIN && !mobileMenu.hidden) setMenu(false);
-            });
-        }
-
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape') {
-                setDropdown(false);
-                if (mobileMenu && !mobileMenu.hidden) { setMenu(false); menuButton.focus(); }
-            }
-        });
 
         /* ---------- 3D project carousel ---------- */
         function initCarousel() {
@@ -1081,8 +867,9 @@
                 item.setAttribute('aria-roledescription', 'slide');
                 item.setAttribute('aria-label', (i + 1) + ' of ' + total + ': ' + p.title);
 
-                const visual = p.image
-                    ? '<div class="card-image"><img src="' + p.image + '" alt="' + p.title + '" loading="lazy"></div>'
+                const imgUrl = p.img || (p.u ? unsplash(p.u) : '');
+                const visual = imgUrl
+                    ? '<div class="card-image"><img data-src="' + imgUrl + '" alt="' + p.title + '" decoding="async" width="640" height="300"></div>'
                     : '<div class="card-image card-image--icon"><i class="fas ' + p.icon + '" aria-hidden="true"></i></div>';
 
                 const badges = p.tech.map(function (t) { return '<span class="tech-badge">' + t + '</span>'; }).join('');
@@ -1095,12 +882,13 @@
                         '<h3 class="card-title">' + p.title + '</h3>' +
                         '<p class="card-description">' + p.description + '</p>' +
                         '<div class="card-tech">' + badges + '</div>' +
-                        '<a href="' + (p.link || PROJECTS_PAGE) + '" class="card-cta">Explore</a>' +
+                        '<a href="' + (p.slug ? PROJECTS_PAGE + '#' + p.slug : PROJECTS_PAGE) + '" class="card-cta">Explore</a>' +
                     '</article>';
 
                 // Broken image → fall back to the icon visual
                 const img = item.querySelector('img');
                 if (img) {
+                    img.addEventListener('load', function () { img.classList.add('loaded'); });
                     img.addEventListener('error', function () {
                         const box = img.parentNode;
                         box.classList.add('card-image--icon');
@@ -1141,6 +929,10 @@
                     const s = off < 0 ? -1 : 1;
                     const cta = item.querySelector('.card-cta');
 
+                    if (a <= 2) {
+                        const im = item.querySelector('img[data-src]');
+                        if (im) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+                    }
                     item.classList.toggle('is-active', a === 0);
                     item.setAttribute('aria-hidden', a === 0 ? 'false' : 'true');
                     if (cta) cta.tabIndex = a === 0 ? 0 : -1;
@@ -1281,10 +1073,59 @@
             updateIndex();
         }
 
-        /* ---------- Footer year ---------- */
-        const yearEl = document.getElementById('footer-year');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
+        /* ---------- AeroTechLAB slideshow: load on tap ---------- */
+        var play = document.getElementById('deck-play');
+        if (play) play.addEventListener('click', function () {
+            var f = document.createElement('iframe');
+            f.src = play.getAttribute('data-src');
+            f.title = 'The AeroTechLAB startup presentation';
+            f.allowFullscreen = true;
+            play.parentNode.replaceChild(f, play);
+        });
 
+        /* ---------- Desktop dropdown ---------- */
+        var pBtn = document.getElementById('portfolio-btn');
+        var pMenu = document.getElementById('portfolio-menu');
+        function setDropdown(open) {
+            pMenu.hidden = !open;
+            pBtn.setAttribute('aria-expanded', String(open));
+            pBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        pBtn.addEventListener('click', function (e) { e.stopPropagation(); setDropdown(pMenu.hidden); });
+        document.addEventListener('click', function (e) { if (!e.target.closest('.dropdown')) setDropdown(false); });
+
+        /* ---------- Mobile menu ---------- */
+        var mBtn = document.getElementById('menu-btn');
+        var mMenu = document.getElementById('mobile-menu');
+        var mpBtn = document.getElementById('m-portfolio-btn');
+        var mpMenu = document.getElementById('m-portfolio-menu');
+        function setSub(open) {
+            mpMenu.hidden = !open;
+            mpBtn.setAttribute('aria-expanded', String(open));
+            mpBtn.querySelector('.caret').classList.toggle('rotated', open);
+        }
+        function setMenu(open) {
+            mMenu.hidden = !open;
+            mBtn.setAttribute('aria-expanded', String(open));
+            mBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            mBtn.querySelector('i').className = open ? 'fas fa-xmark' : 'fas fa-bars';
+            document.documentElement.classList.toggle('lock', open);
+            if (!open) setSub(false);
+        }
+        mBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(mMenu.hidden); });
+        mpBtn.addEventListener('click', function () { setSub(mpMenu.hidden); });
+        mMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+        document.addEventListener('click', function (e) { if (!mMenu.hidden && !e.target.closest('#main-header')) setMenu(false); });
+        window.addEventListener('resize', function () { if (window.innerWidth >= 1024 && !mMenu.hidden) setMenu(false); });
+        document.addEventListener('keydown', function (e) {
+            if (e.key !== 'Escape') return;
+            setDropdown(false);
+            if (!mMenu.hidden) { setMenu(false); mBtn.focus(); }
+        });
+
+        var y = document.getElementById('footer-year');
+        if (y) y.textContent = new Date().getFullYear();
+    
         function initAll() { initCarousel(); initSectionNav(); }
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
         else initAll();
