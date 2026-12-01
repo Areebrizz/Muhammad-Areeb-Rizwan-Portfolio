@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Entrepreneurial Experience | Engr. Muhammad Areeb Rizwan</title>
-    <meta name="description" content="Entrepreneurial experience of Muhammad Areeb Rizwan: founder of ZaikaView (true-size 3D and AR menus for cafés and restaurants), founder of The AeroTechLAB (500+ students trained), and O-Levels tutor since 2016.">
-    <link rel="canonical" href="https://areebrizwan.com/portfolio/entrepreneurialexperience">
-    <meta name="theme-color" content="#0d1f17">
+    <title>Professional Experience | Engr. Muhammad Areeb Rizwan</title>
+    <meta name="description" content="Professional experience of Muhammad Areeb Rizwan: Assistant Manager – Production at Master Motor (bus output 32→60/month), NED research collaborator, Tristar Transport and S.M. Denim Mills.">
+    <link rel="canonical" href="https://areebrizwan.com/portfolio/professionalexperience">
+    <meta name="theme-color" content="#111111">
 
     <link rel="icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png" type="image/png">
     <link rel="apple-touch-icon" href="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
 
     <meta property="og:type" content="profile">
-    <meta property="og:url" content="https://areebrizwan.com/portfolio/entrepreneurialexperience">
-    <meta property="og:title" content="Entrepreneurial Experience | Engr. Muhammad Areeb Rizwan">
-    <meta property="og:description" content="ZaikaView, The AeroTechLAB and ten years of tutoring: the ventures I've built alongside engineering.">
+    <meta property="og:url" content="https://areebrizwan.com/portfolio/professionalexperience">
+    <meta property="og:title" content="Professional Experience | Engr. Muhammad Areeb Rizwan">
+    <meta property="og:description" content="Production engineering at Master Motor, Tristar Transport and S.M. Denim Mills, plus smart-manufacturing research at NED University.">
     <meta property="og:image" content="https://areebrizz.github.io/Muhammad-Areeb-Rizwan-Portfolio/assets/images/faviconarab.png">
     <meta name="twitter:card" content="summary">
 
@@ -118,157 +118,161 @@
         .m-socials { display: flex; justify-content: center; gap: 32px; padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
         .m-socials a { color: var(--light); font-size: 1.25rem; }
 
-        :root { --em: #059669; --em2: #10b981; --grad: linear-gradient(135deg, #059669 0%, #10b981 100%); --aqua: #0ea5e9; --amber: #f59e0b; }
+        :root { --em: #059669; --em2: #10b981; --grad: linear-gradient(135deg, #059669 0%, #10b981 100%); }
         .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+        /* reveal on scroll (only when JS is running) */
         .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
         .js .reveal.in { opacity: 1; transform: none; }
-        @keyframes float { 0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-10px) rotate(var(--r, 0deg)); } }
-        @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); } 50% { box-shadow: 0 0 0 9px rgba(16, 185, 129, 0); } }
 
-        /* ---------- Dark hero band ---------- */
-        .hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(900px 420px at 85% 0%, rgba(16, 185, 129, 0.28), transparent 60%), radial-gradient(600px 380px at 0% 100%, rgba(14, 165, 233, 0.16), transparent 60%), linear-gradient(160deg, #0d1f17 0%, #0a0f0c 100%); padding: 48px 0 40px; }
-        @media (min-width: 768px) { .hero { padding: 72px 0 56px; } }
-        .hero::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent); mask-image: linear-gradient(to bottom, #000 30%, transparent); pointer-events: none; }
-        .hero .container { position: relative; }
-        .hero-grid { display: grid; gap: 30px; align-items: center; }
-        @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.2fr 1fr; gap: 48px; } }
-        .hero-grid > *, .ventures > *, .aq-grid > * { min-width: 0; }
-        .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #a7f3d0; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.3); padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
-        .eyebrow i { color: var(--amber); }
-        .hero h1 { font-size: clamp(2.2rem, 8vw, 3.7rem); font-weight: 900; line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 16px; }
-        .hero h1 .grad-text { background: linear-gradient(135deg, #34d399, #6ee7b7 50%, #7dd3fc); -webkit-background-clip: text; background-clip: text; }
-        .hero p.lead { color: #c9d4cd; font-size: clamp(1rem, 2.6vw, 1.13rem); line-height: 1.7; max-width: 580px; margin-bottom: 24px; }
+        /* ---------- Hero ---------- */
+        .hero { position: relative; padding: 44px 0 30px; }
+        @media (min-width: 768px) { .hero { padding: 64px 0 40px; } }
+        .hero::before { content: ''; position: absolute; z-index: -1; top: -60px; right: 0; width: min(520px, 100%); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(16, 185, 129, 0.13), transparent 65%); pointer-events: none; }
+        .hero-grid { display: grid; gap: 28px; align-items: center; }
+        @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.15fr 1fr; gap: 48px; } }
+        .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--em); background: rgba(16, 185, 129, 0.1); padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
+        .eyebrow .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--em2); animation: pulse 2s infinite; }
+        .hero h1 { font-size: clamp(2.3rem, 8vw, 3.6rem); font-weight: 900; line-height: 1.06; margin-bottom: 16px; letter-spacing: -0.02em; }
+        .hero p { color: var(--muted); font-size: clamp(1rem, 2.6vw, 1.12rem); line-height: 1.7; margin-bottom: 22px; max-width: 590px; }
         .hero .btn-row { justify-content: flex-start; }
         @media (max-width: 479px) { .hero .btn-row .btn { flex: 1 1 100%; } }
-        .btn-em { background: var(--grad); border-color: transparent; color: #fff; box-shadow: 0 8px 22px rgba(16, 185, 129, 0.3); }
-        .btn-em:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(16, 185, 129, 0.4); }
-        .btn-glass { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.25); color: #fff; }
-        .btn-glass:hover { background: rgba(255, 255, 255, 0.16); }
+        .btn-em { background: var(--grad); border-color: transparent; color: #fff; box-shadow: 0 6px 18px rgba(5, 150, 105, 0.25); }
+        .btn-em:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(5, 150, 105, 0.32); }
 
-        /* photo stack */
-        .stack { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-        .stack figure { position: relative; height: 130px; border-radius: 16px; overflow: hidden; border: 3px solid rgba(255, 255, 255, 0.9); background: #1f2a24; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35); }
-        @media (min-width: 640px) { .stack figure { height: 180px; } }
-        .stack img { width: 100%; height: 100%; object-fit: cover; }
-        .stack figcaption { position: absolute; left: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 2px 8px; border-radius: 999px; background: rgba(0, 0, 0, 0.7); font-size: 0.66rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        /* phones/tablets: a simple 3-photo strip; desktop: floating collage */
+        .collage { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 10px; }
+        .collage figure { position: relative; height: 120px; }
+        @media (min-width: 640px) { .collage figure { height: 170px; } }
         @media (min-width: 900px) {
-            .stack { display: block; height: 380px; }
-            .stack figure { position: absolute; height: auto; animation: float 7s ease-in-out infinite; }
-            .stack .s1 { --r: -4deg; width: 58%; height: 64%; top: 2%; left: 0; }
-            .stack .s2 { --r: 5deg; width: 50%; height: 52%; top: 0; right: 0; animation-delay: -2.4s; }
-            .stack .s3 { --r: -2deg; width: 54%; height: 48%; bottom: 0; left: 26%; animation-delay: -4.8s; z-index: 2; }
-            .stack figcaption { left: 10px; bottom: 10px; padding: 3px 10px; font-size: 0.72rem; }
+            .collage { display: block; position: relative; height: 360px; }
+            .collage figure { position: absolute; height: auto; }
+            .hero .collage .chip { display: flex; }
         }
+        .collage figure { border-radius: 18px; overflow: hidden; border: 4px solid #fff; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14); background: #e5e7eb; }
+        @media (min-width: 900px) { .collage figure { animation: float 7s ease-in-out infinite; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16); } }
+        .collage img { width: 100%; height: 100%; object-fit: cover; }
+        .collage figcaption { position: absolute; left: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 2px 8px; border-radius: 999px; background: rgba(17, 17, 17, 0.75); color: #fff; font-size: 0.66rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        @media (min-width: 640px) { .collage figcaption { left: 8px; bottom: 8px; padding: 3px 10px; font-size: 0.7rem; } }
+        @media (min-width: 900px) {
+            .c1 { width: 62%; height: 62% !important; top: 0; right: 0; }
+            .c2 { width: 46%; height: 46% !important; bottom: 0; left: 0; animation-delay: -2.5s; }
+            .c3 { width: 40%; height: 40% !important; bottom: 4%; right: 8%; animation-delay: -5s; }
+        }
+        .collage .chip { position: absolute; top: 30%; left: 2%; z-index: 2; display: none; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.85); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12); font-size: 0.8rem; font-weight: 600; animation: float 6s ease-in-out infinite; animation-delay: -1s; }
+        .collage .chip i { color: #f59e0b; font-size: 1.1rem; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.6); } 50% { box-shadow: 0 0 0 9px rgba(5, 150, 105, 0); } }
 
-        /* hero stats */
-        .hstats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 34px; }
-        @media (min-width: 900px) { .hstats { grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 46px; } }
-        .hstat { padding: 16px; border-radius: 16px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
-        .hstat .num { font-size: clamp(1.7rem, 6vw, 2.4rem); font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; color: #6ee7b7; }
-        .hstat .lbl { font-size: 0.8rem; color: #c9d4cd; margin-top: 6px; line-height: 1.4; }
+        /* ---------- Stats (glass + count-up) ---------- */
+        .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 60px; }
+        @media (min-width: 900px) { .stats { grid-template-columns: repeat(4, 1fr); gap: 18px; } }
+        .stat { position: relative; overflow: hidden; padding: 18px 16px; border-radius: 18px; background: rgba(255, 255, 255, 0.75); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(5, 150, 105, 0.12); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06); transition: transform 0.3s, box-shadow 0.3s; }
+        @media (min-width: 640px) { .stat { padding: 24px 22px; } }
+        @media (hover: hover) { .stat:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(5, 150, 105, 0.14); } }
+        .stat::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
+        .stat .ic { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(16, 185, 129, 0.12); color: var(--em); margin-bottom: 10px; }
+        .stat .num { font-size: clamp(1.9rem, 7vw, 2.8rem); font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .stat .lbl { font-size: 0.9rem; font-weight: 700; margin-top: 8px; }
+        .stat .sub { font-size: 0.78rem; color: var(--muted); margin-top: 2px; line-height: 1.4; }
 
-        /* ---------- Sections ---------- */
-        .section { margin: 64px 0; scroll-margin-top: 80px; }
+        /* ---------- Section heads ---------- */
+        .section { margin-bottom: 64px; scroll-margin-top: 80px; }
         .section-head { margin-bottom: 22px; }
-        .kicker { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--em); margin-bottom: 6px; }
-        .section-title { font-size: clamp(1.6rem, 4.5vw, 2.1rem); font-weight: 800; line-height: 1.2; }
-        .section-note { color: var(--muted); font-size: 0.95rem; max-width: 580px; margin-top: 6px; }
+        .section-title { font-size: clamp(1.6rem, 4.5vw, 2.1rem); font-weight: 800; }
+        .divider { width: 72px; height: 4px; border-radius: 4px; background: var(--grad); margin: 10px 0 10px; }
+        .section-note { color: var(--muted); font-size: 0.95rem; max-width: 560px; }
 
-        /* ---------- Featured venture ---------- */
-        .aq { position: relative; border-radius: 22px; overflow: hidden; background: #fff; border: 1px solid #e0f2fe; box-shadow: 0 18px 50px rgba(14, 165, 233, 0.1); }
-        .aq-grid { display: grid; }
-        @media (min-width: 900px) { .aq-grid { grid-template-columns: 1fr 1.15fr; } }
-        .aq-img { position: relative; min-height: 240px; background: linear-gradient(135deg, #0c4a6e, #082f49); overflow: hidden; }
-        @media (min-width: 900px) { .aq-img { min-height: 100%; } }
-        .aq-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-        .aq-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 47, 73, 0.1), rgba(8, 47, 73, 0.75)); }
-        .aq-img .brand { position: absolute; z-index: 1; left: 20px; bottom: 18px; right: 20px; color: #fff; }
-        .aq-img .brand strong { display: block; font-size: clamp(1.8rem, 6vw, 2.4rem); font-weight: 900; letter-spacing: -0.02em; }
-        .aq-img .brand span { font-size: 0.85rem; color: #e0f2fe; }
-        .aq-img .live { position: absolute; z-index: 1; top: 16px; left: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.94); color: #065f46; font-size: 0.74rem; font-weight: 800; }
-        .aq-img .live::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--em2); animation: pulse 2s infinite; }
-        .aq-body { padding: 22px 20px 24px; }
-        @media (min-width: 640px) { .aq-body { padding: 30px 32px 32px; } }
-        .role-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-bottom: 12px; }
-        .role-line h3 { font-size: 1.2rem; font-weight: 800; }
-        .when { font-size: 0.8rem; font-weight: 700; color: var(--em); background: rgba(16, 185, 129, 0.1); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
-        .when .dur { font-weight: 500; color: var(--muted); }
-        .aq-body p { font-size: 0.97rem; line-height: 1.7; margin-bottom: 18px; }
-        .mini-title { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-        .clients { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 20px; }
-        @media (min-width: 640px) { .clients { grid-template-columns: repeat(4, 1fr); } }
-        .client { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 8px; border-radius: 12px; background: #f0f9ff; border: 1px solid #e0f2fe; font-size: 0.8rem; font-weight: 700; color: #075985; text-align: center; }
-        .client i { font-size: 1.2rem; color: var(--aqua); }
-        .steps { list-style: none; display: grid; gap: 10px; margin-bottom: 22px; counter-reset: s; }
-        @media (min-width: 640px) { .steps { grid-template-columns: repeat(3, 1fr); } }
-        .steps li { position: relative; padding: 12px 12px 12px 46px; border-radius: 12px; background: #f9fafb; border: 1px solid var(--border); font-size: 0.85rem; line-height: 1.45; counter-increment: s; }
-        .steps li::before { content: counter(s); position: absolute; left: 12px; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--aqua); color: #fff; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; }
-        .steps li b { display: block; font-size: 0.88rem; }
-        .aq .btn-row { justify-content: flex-start; }
-        @media (max-width: 479px) { .aq .btn-row .btn { flex: 1 1 100%; } }
-        .btn-aqua { background: linear-gradient(135deg, #0284c7, #0ea5e9); border-color: transparent; color: #fff; box-shadow: 0 8px 20px rgba(14, 165, 233, 0.28); }
-        .btn-aqua:hover { transform: translateY(-2px); }
-        .btn-aqua-ghost { color: #0369a1; border-color: #7dd3fc; background: #fff; }
-        .btn-aqua-ghost:hover { background: #f0f9ff; }
+        /* ---------- Timeline (rail on mobile, zig-zag on desktop) ---------- */
+        .timeline { position: relative; display: grid; gap: 34px; padding-left: 30px; }
+        .timeline::before { content: ''; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--em), rgba(16, 185, 129, 0.25) 70%, transparent); }
+        .tl-item { position: relative; display: grid; gap: 12px; }
+        .tl-dot { position: absolute; left: -30px; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 4px solid var(--em2); z-index: 1; }
+        .tl-item.current .tl-dot { background: var(--em); border-color: #fff; box-shadow: 0 0 0 2px var(--em); animation: pulse 2s infinite; }
+        .tl-meta .when { display: inline-block; font-size: 0.8rem; font-weight: 700; color: var(--em); background: rgba(16, 185, 129, 0.1); padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+        .tl-meta .when .dur { font-weight: 500; color: var(--muted); }
+        .tl-meta h3 { font-size: clamp(1.25rem, 4vw, 1.6rem); font-weight: 800; line-height: 1.2; margin-bottom: 4px; }
+        .tl-meta .co { font-size: 1rem; color: var(--muted); font-weight: 600; }
+        .tl-meta .where { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+        .tl-meta .where i { color: var(--em); margin-right: 4px; }
 
-        /* ---------- Venture cards ---------- */
-        .ventures { display: grid; gap: 20px; }
-        @media (min-width: 900px) { .ventures { grid-template-columns: 1fr 1fr; gap: 24px; } }
-        .venture { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05); transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; }
-        @media (hover: hover) { .venture:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(0, 0, 0, 0.1); border-color: rgba(16, 185, 129, 0.4); } }
-        .v-img { position: relative; aspect-ratio: 16 / 8; background: linear-gradient(135deg, #1b2a1c, #0d0d0d); overflow: hidden; }
-        .v-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
-        @media (hover: hover) { .venture:hover .v-img img { transform: scale(1.05); } }
-        .v-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.6)); }
-        .v-img .v-name { position: absolute; z-index: 1; left: 18px; bottom: 14px; right: 18px; display: flex; align-items: center; gap: 12px; color: #fff; }
-        .v-img .v-name i { width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); font-size: 1.1rem; flex-shrink: 0; }
-        .v-img .v-name strong { font-size: 1.3rem; font-weight: 800; line-height: 1.15; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4); }
-        .v-img .tag-top { position: absolute; z-index: 1; top: 12px; left: 12px; padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; background: rgba(255, 255, 255, 0.94); }
-        .v-img .tag-top.live { background: var(--em); color: #fff; }
-        .v-body { padding: 20px 20px 22px; display: flex; flex-direction: column; flex-grow: 1; }
-        @media (min-width: 640px) { .v-body { padding: 24px 26px 26px; } }
-        .v-body .role-line h3 { font-size: 1.05rem; }
-        .v-body p { font-size: 0.94rem; line-height: 1.65; margin-bottom: 14px; }
-        .big-metric { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px; background: #f0fdf4; border: 1px solid #dcfce7; margin-bottom: 16px; }
-        .big-metric .n { font-size: 2rem; font-weight: 900; line-height: 1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; font-variant-numeric: tabular-nums; }
-        .big-metric span { font-size: 0.85rem; font-weight: 600; color: #065f46; line-height: 1.4; }
-        .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
-        .chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: #f3f4f6; }
-        .chip i { color: var(--em); }
-
-        /* ---------- Journey ---------- */
-        .journey { position: relative; list-style: none; display: grid; gap: 14px; padding-left: 28px; }
-        .journey::before { content: ''; position: absolute; left: 8px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--em2), var(--aqua)); }
-        .journey li { position: relative; background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
-        .journey li::before { content: ''; position: absolute; left: -26px; top: 18px; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--em2); }
-        .journey li.now::before { background: var(--em2); border-color: #fff; box-shadow: 0 0 0 2px var(--em2); animation: pulse 2s infinite; }
-        .journey .yr { font-size: 1.3rem; font-weight: 900; color: var(--em); line-height: 1; }
-        .journey strong { display: block; font-size: 0.95rem; margin: 6px 0 2px; }
-        .journey span { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
-        @media (min-width: 900px) {
-            .journey { grid-template-columns: repeat(4, 1fr); padding-left: 0; padding-top: 30px; gap: 16px; }
-            .journey::before { left: 0; right: 0; top: 7px; bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, var(--em2), var(--aqua)); }
-            .journey li::before { left: 18px; top: -30px; }
+        @media (min-width: 1024px) {
+            .timeline { padding-left: 0; gap: 56px; }
+            .timeline::before { left: 50%; transform: translateX(-50%); }
+            .tl-item { grid-template-columns: 1fr 64px 1fr; gap: 0; align-items: start; }
+            .tl-dot { left: 50%; top: 22px; transform: translateX(-50%); width: 24px; height: 24px; }
+            .tl-meta { grid-column: 1; grid-row: 1; text-align: right; padding-top: 14px; }
+            .tl-card { grid-column: 3; grid-row: 1; }
+            .tl-item:nth-child(even) .tl-meta { grid-column: 3; text-align: left; }
+            .tl-item:nth-child(even) .tl-card { grid-column: 1; }
         }
+
+        .tl-card { background: linear-gradient(145deg, #fff 0%, #f8fafc 100%); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05); transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; }
+        @media (hover: hover) { .tl-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.1); border-color: rgba(16, 185, 129, 0.4); } }
+        .tl-img { position: relative; aspect-ratio: 16 / 7; background: linear-gradient(135deg, #1b2a1c, #0d0d0d); overflow: hidden; }
+        .tl-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+        @media (hover: hover) { .tl-card:hover .tl-img img { transform: scale(1.05); } }
+        .tl-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(0, 0, 0, 0.55)); }
+        .tl-img .badge { position: absolute; z-index: 1; top: 12px; left: 12px; padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; background: rgba(255, 255, 255, 0.94); }
+        .tl-img .badge.live { background: var(--em); color: #fff; }
+        .tl-img .org { position: absolute; z-index: 1; left: 14px; bottom: 12px; right: 14px; display: flex; align-items: center; gap: 10px; color: #fff; }
+        .tl-img .org i { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+        .tl-img .org strong { font-size: 0.95rem; line-height: 1.25; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); }
+        .tl-body { padding: 18px 18px 20px; }
+        @media (min-width: 640px) { .tl-body { padding: 22px 24px 24px; } }
+
+        .role + .role { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--border); }
+        .promo + .role { margin-top: 10px; }
+        .role-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; margin-bottom: 8px; }
+        .role h4 { font-size: 1rem; font-weight: 800; }
+        .role .rdate { font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+        .promo { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; padding: 4px 11px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: #fef3c7; color: #92400e; }
+        .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+        .metric { padding: 6px 11px; border-radius: 10px; font-size: 0.78rem; font-weight: 600; background: #f0fdf4; border: 1px solid #dcfce7; }
+        .metric b { color: var(--em); font-weight: 800; }
+        .bullets { list-style: none; display: grid; gap: 8px; font-size: 0.92rem; line-height: 1.55; }
+        .bullets li { display: flex; gap: 10px; }
+        .bullets li i { color: var(--em2); margin-top: 0.28em; flex-shrink: 0; }
+        .tl-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+        .tl-foot .lbl { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
+        .link-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; color: var(--em); background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); transition: all 0.2s; }
+        .link-chip:hover { background: var(--em); color: #fff; }
+
+        /* ---------- Skills (tabs) ---------- */
+        .skills-wrap { display: grid; gap: 18px; }
+        .skills-wrap > *, .tl-item > *, .hero-grid > * { min-width: 0; }
+        @media (min-width: 900px) { .skills-wrap { grid-template-columns: 1.6fr 1fr; gap: 22px; } }
+        .panel { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 18px; }
+        @media (min-width: 640px) { .panel { padding: 24px 26px; } }
+        .tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -4px 18px; padding: 2px 4px 4px; }
+        .tabs::-webkit-scrollbar { display: none; }
+        .tab { flex-shrink: 0; padding: 9px 16px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; background: #f3f4f6; color: var(--text); transition: all 0.25s; }
+        .tab:hover { background: #e5e7eb; }
+        .tab[aria-selected="true"] { background: var(--grad); color: #fff; box-shadow: 0 4px 15px rgba(5, 150, 105, 0.25); }
+        .skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; animation: fadeIn 0.3s ease-out; }
+        @media (min-width: 640px) { .skill-grid { grid-template-columns: repeat(3, 1fr); } }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+        .skill { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 12px; background: #f0fdf4; border: 1px solid #dcfce7; font-size: 0.86rem; font-weight: 600; color: #065f46; line-height: 1.3; }
+        .skill i { color: var(--em2); width: 18px; text-align: center; flex-shrink: 0; }
+
+        .panel.dark { background: linear-gradient(160deg, #0f2a1d, #0b0f0d); color: #fff; border: 0; }
+        .panel.dark h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 14px; }
+        .award { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .award:first-of-type { border-top: 0; padding-top: 0; }
+        .award > i { color: #fbbf24; font-size: 1.2rem; width: 22px; margin-top: 2px; text-align: center; flex-shrink: 0; }
+        .award strong { display: block; font-size: 0.95rem; }
+        .award span { display: block; font-size: 0.83rem; color: #cfd8cf; line-height: 1.5; }
+        .panel.dark .link-chip { color: #a7f3d0; background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.35); margin-top: 8px; }
+        .panel.dark .link-chip:hover { color: #fff; background: var(--em); }
 
         /* ---------- CTA ---------- */
-        .cta-grid { display: grid; gap: 18px; margin-bottom: 72px; }
-        @media (min-width: 900px) { .cta-grid { grid-template-columns: 1fr 1fr; gap: 22px; } }
-        .cta { border-radius: 20px; padding: 26px 22px; }
-        @media (min-width: 640px) { .cta { padding: 30px 30px; } }
-        .cta i.big { font-size: 1.6rem; margin-bottom: 10px; display: block; }
-        .cta h2 { font-size: clamp(1.25rem, 4vw, 1.5rem); font-weight: 800; margin-bottom: 6px; }
-        .cta p { font-size: 0.94rem; margin-bottom: 18px; line-height: 1.6; }
-        .cta .btn-row { justify-content: flex-start; }
-        @media (max-width: 479px) { .cta .btn-row .btn { flex: 1 1 100%; } }
-        .cta-aqua { background: linear-gradient(135deg, #0c4a6e, #0369a1); color: #fff; }
-        .cta-aqua i.big { color: #7dd3fc; }
-        .cta-aqua p { color: #e0f2fe; }
-        .cta-aqua .btn { background: #fff; color: #0369a1; border-color: #fff; }
-        .cta-aqua .btn:hover { background: #e0f2fe; }
-        .cta-green { background: #fff; border: 1px solid var(--border); }
-        .cta-green i.big { color: var(--em); }
-        .cta-green p { color: var(--muted); }
+        .cta-band { position: relative; text-align: center; border-radius: 20px; padding: 34px 20px; margin-bottom: 72px; background: linear-gradient(135deg, #fff, #f0fdf4); }
+        .cta-band::before { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 2px; background: var(--grad); -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+        .cta-band h2 { font-size: clamp(1.4rem, 4.5vw, 2rem); font-weight: 800; margin-bottom: 8px; }
+        .cta-band p { color: var(--muted); margin: 0 auto 20px; max-width: 540px; }
+        @media (max-width: 479px) { .cta-band .btn { flex: 1 1 100%; } }
+        .btn-dark { background: var(--dark); border-color: var(--dark); color: #fff; }
+        .btn-dark:hover { background: #374151; border-color: #374151; }
         
         .btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
         .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--green); transition: all 0.25s ease; }
@@ -298,29 +302,25 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://areebrizwan.com/#person",
-          "name": "Muhammad Areeb Rizwan Siddiqui",
-          "alternateName": "Muhammad Areeb Rizwan",
-          "url": "https://areebrizwan.com",
-          "founder": { "@id": "https://areebrizwan.com/#zaikaview" }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://areebrizwan.com/#zaikaview",
-          "name": "ZaikaView",
-          "url": "https://zaikaview.vercel.app",
-          "description": "True-size 3D and AR menus for cafés and restaurants. Guests scan a QR code on the table and see dishes in their phone browser, no app needed.",
-          "founder": { "@id": "https://areebrizwan.com/#person" }
-        }
+      "@type": "Person",
+      "@id": "https://areebrizwan.com/#person",
+      "name": "Muhammad Areeb Rizwan Siddiqui",
+      "alternateName": "Muhammad Areeb Rizwan",
+      "url": "https://areebrizwan.com",
+      "jobTitle": "Assistant Manager – Production",
+      "worksFor": { "@type": "Organization", "name": "Master Motor Corporation (Pvt.) Ltd." },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "NED University of Engineering and Technology" },
+      "award": "Star Performer Award, Master Motor (2026)",
+      "sameAs": [
+        "https://www.linkedin.com/in/areebrizwan",
+        "https://github.com/Areebrizz",
+        "https://orcid.org/0009-0008-2635-6116"
       ]
     }
     </script>
 </head>
 <body id="top">
-    <a href="#zaikaview" class="skip-link">Skip to content</a>
+    <a href="#timeline" class="skip-link">Skip to timeline</a>
 
     <!-- Header -->
     <header class="site-header" id="main-header">
@@ -341,8 +341,8 @@
                             <a href="https://areebrizwan.com/portfolio" role="menuitem"><strong>View All Portfolio</strong></a>
                             <hr>
                             <a href="https://areebrizwan.com/portfolio/projects" role="menuitem">Projects</a>
-                            <a href="https://areebrizwan.com/portfolio/professionalexperience" role="menuitem">Professional Experience</a>
-                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="active" aria-current="page" role="menuitem">Entrepreneurial Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/professionalexperience" class="active" aria-current="page" role="menuitem">Professional Experience</a>
+                            <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" role="menuitem">Entrepreneurial Experience</a>
                             <a href="https://areebrizwan.com/portfolio/researches" role="menuitem">Researches</a>
                             <a href="https://areebrizwan.com/Certifications" role="menuitem">Certifications</a>
                             <a href="https://areebrizwan.com/portfolio/achievements" role="menuitem">Achievements</a>
@@ -373,8 +373,8 @@
                 <div id="m-portfolio-menu" class="m-sub" hidden>
                     <a href="https://areebrizwan.com/portfolio"><strong>View All Portfolio</strong></a>
                     <a href="https://areebrizwan.com/portfolio/projects">Projects</a>
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience">Professional Experience</a>
-                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience" class="active" aria-current="page">Entrepreneurial Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="active" aria-current="page">Professional Experience</a>
+                    <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience">Entrepreneurial Experience</a>
                     <a href="https://areebrizwan.com/portfolio/researches">Researches</a>
                     <a href="https://areebrizwan.com/Certifications">Certifications</a>
                     <a href="https://areebrizwan.com/portfolio/achievements">Achievements</a>
@@ -391,120 +391,171 @@
         </div>
     </header>
 
-    <!-- Dark hero band -->
-    <section class="hero">
-        <div class="container">
+    <main class="container">
+
+        <!-- Hero -->
+        <section class="hero">
             <div class="hero-grid">
                 <div class="reveal">
-                    <span class="eyebrow"><i class="fas fa-lightbulb" aria-hidden="true"></i>Founder · Educator · Engineer</span>
-                    <h1>Entrepreneurial <span class="grad-text">Experience</span></h1>
-                    <p class="lead">Alongside my engineering work, I've started a business, run a hands-on engineering education startup, and tutored students for close to a decade.</p>
+                    <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Assistant Manager – Production</span>
+                    <h1>Professional <span class="grad-text">Experience</span></h1>
+                    <p>Two-plus years on factory floors: bus assembly, fleet maintenance and textile production. I run production at Master Motor, and most of what I build (MES dashboards, vision systems, IoT) started as a problem on the line.</p>
                     <div class="btn-row">
-                        <a href="#zaikaview" class="btn btn-em"><i class="fas fa-cube" aria-hidden="true"></i> See ZaikaView</a>
-                        <a href="#ventures" class="btn btn-glass"><i class="fas fa-layer-group" aria-hidden="true"></i> All Ventures</a>
+                        <a href="#timeline" class="btn btn-em"><i class="fas fa-timeline" aria-hidden="true"></i> View Timeline</a>
+                        <a href="https://areebrizwan.com/portfolio/resume" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download Resume</a>
                     </div>
                 </div>
                 <!-- Swap these for your own photos any time -->
-                <div class="stack reveal" aria-hidden="true">
-                    <figure class="s1"><img src="https://images.unsplash.com/photo-1723060611549-7780738f2cb4?auto=format&fit=crop&w=640&q=70" alt="" fetchpriority="high" decoding="async"><figcaption>ZaikaView</figcaption></figure>
-                    <figure class="s2"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=560&q=70" alt="" decoding="async"><figcaption>The AeroTechLAB</figcaption></figure>
-                    <figure class="s3"><img src="https://images.unsplash.com/photo-1758685733907-42e9651721f5?auto=format&fit=crop&w=560&q=70" alt="" decoding="async"><figcaption>Tutoring</figcaption></figure>
+                <div class="collage reveal" aria-hidden="true">
+                    <figure class="c1"><img src="https://images.unsplash.com/photo-1639246473723-5d6946d45878?auto=format&fit=crop&w=700&q=70" alt="" fetchpriority="high" decoding="async"><figcaption>Production</figcaption></figure>
+                    <figure class="c2"><img src="https://images.unsplash.com/photo-1756888218421-04abcc40ffe6?auto=format&fit=crop&w=480&q=70" alt="" decoding="async"><figcaption>Fleet</figcaption></figure>
+                    <figure class="c3"><img src="https://images.unsplash.com/photo-1770910278198-eed8b040554b?auto=format&fit=crop&w=420&q=70" alt="" decoding="async"><figcaption>Maintenance</figcaption></figure>
+                    <div class="chip"><i class="fas fa-trophy"></i>Star Performer 2026</div>
                 </div>
             </div>
-
-            <div class="hstats reveal" aria-label="At a glance">
-                <div class="hstat"><div class="num" data-count="3">3</div><div class="lbl">Ventures started</div></div>
-                <div class="hstat"><div class="num" data-count="500" data-suffix="+">500+</div><div class="lbl">Students trained at The AeroTechLAB</div></div>
-                <div class="hstat"><div class="num" data-count="10" data-suffix="+" data-years-since="2016-09-05">10+</div><div class="lbl">Years tutoring O-Levels</div></div>
-                <div class="hstat"><div class="num" data-count="1">1</div><div class="lbl">Business running today</div></div>
-            </div>
-        </div>
-    </section>
-
-    <main class="container">
-
-        <!-- ZaikaView feature -->
-        <section class="section" id="zaikaview" aria-labelledby="aq-title">
-            <div class="section-head reveal">
-                <p class="kicker">Current venture</p>
-                <h2 class="section-title" id="aq-title">Building <span class="grad-text">ZaikaView</span></h2>
-            </div>
-            <article class="aq reveal">
-                <div class="aq-grid">
-                    <div class="aq-img">
-                        <img src="https://images.unsplash.com/photo-1723060611549-7780738f2cb4?auto=format&fit=crop&w=900&q=70" alt="A guest holding up a phone over a dish at a café table" loading="lazy" decoding="async">
-                        <span class="live">Live</span>
-                        <div class="brand"><strong>ZaikaView</strong><span>3D &amp; AR menus for cafés and restaurants</span></div>
-                    </div>
-                    <div class="aq-body">
-                        <div class="role-line">
-                            <h3>Founder</h3>
-                            <!-- Add your start date for an automatic duration, e.g. data-start="2026-10-01", and change the text to "Oct 2026 – Present" -->
-                            <span class="when">Present<span class="dur"></span></span>
-                        </div>
-                        <p>ZaikaView turns a café's real dishes into true-size 3D models. Guests scan a QR code on their table, open the menu in their phone browser with no app to install, and place a dish on the table to see exactly what they'll get before they order.</p>
-                        <p class="mini-title">Why guests use it</p>
-                        <div class="clients">
-                            <div class="client"><i class="fas fa-qrcode" aria-hidden="true"></i>No app needed</div>
-                            <div class="client"><i class="fas fa-mobile-screen" aria-hidden="true"></i>iPhone &amp; Android</div>
-                            <div class="client"><i class="fas fa-signal" aria-hidden="true"></i>Loads on mobile data</div>
-                            <div class="client"><i class="fas fa-share-nodes" aria-hidden="true"></i>Shareable dish links</div>
-                        </div>
-                        <p class="mini-title">How it works</p>
-                        <ol class="steps">
-                            <li><b>We scan your dishes</b>3 to 10 signature items, shot at the café.</li>
-                            <li><b>We build them in 3D</b>True-size, scaled to the real plate.</li>
-                            <li><b>Guests scan and see</b>QR cards on every table.</li>
-                        </ol>
-                        <div class="btn-row">
-                            <a href="https://zaikaview.vercel.app/#demo" target="_blank" rel="noopener" class="btn btn-aqua"><i class="fas fa-cube" aria-hidden="true"></i> Try the 3D Demo</a>
-                            <a href="https://zaikaview.vercel.app" target="_blank" rel="noopener" class="btn btn-aqua-ghost"><i class="fas fa-globe" aria-hidden="true"></i> Visit Website</a>
-                        </div>
-                    </div>
-                </div>
-            </article>
         </section>
 
-        <!-- Other ventures -->
-        <section class="section" id="ventures" aria-labelledby="v-title">
-            <div class="section-head reveal">
-                <p class="kicker">Before ZaikaView</p>
-                <h2 class="section-title" id="v-title">Teaching &amp; <span class="grad-text">Education</span></h2>
-                <p class="section-note">Both started from the same idea: engineering and science stick better when students build and solve things themselves.</p>
-            </div>
-            <div class="ventures">
+        <!-- Stats: real final values are in the HTML; JS counts up to them -->
+        <section class="stats" aria-label="Headline results">
+            <div class="stat reveal"><div class="ic"><i class="fas fa-bus" aria-hidden="true"></i></div><div class="num" data-count="60">60</div><div class="lbl">Buses a month</div><div class="sub">Up from 32, with 35% more people</div></div>
+            <div class="stat reveal"><div class="ic"><i class="fas fa-bug-slash" aria-hidden="true"></i></div><div class="num" data-count="70" data-suffix="%">70%</div><div class="lbl">Fewer defects per unit</div><div class="sub">In two weeks, with Kaizen, 5S and RCA</div></div>
+            <div class="stat reveal"><div class="ic"><i class="fas fa-arrows-rotate" aria-hidden="true"></i></div><div class="num" data-count="20" data-suffix="+">20+</div><div class="lbl">Improvement initiatives</div><div class="sub">Plus 30+ production audits</div></div>
+            <div class="stat reveal"><div class="ic"><i class="fas fa-gears" aria-hidden="true"></i></div><div class="num" data-count="15" data-suffix="%">15%</div><div class="lbl">Less downtime</div><div class="sub">SM Denim spare-parts overhaul</div></div>
+        </section>
 
-                <article class="venture reveal" id="aerotechlab">
-                    <div class="v-img"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=70" alt="Student working with machinery in an engineering workshop" loading="lazy" decoding="async"><span class="tag-top">2022 – 2024</span><div class="v-name"><i class="fas fa-plane-up" aria-hidden="true"></i><strong>The AeroTechLAB</strong></div></div>
-                    <div class="v-body">
-                        <div class="role-line">
-                            <h3>Founder</h3>
-                            <span class="when" data-start="2022-08-30" data-end="2024-02-17">Aug 2022 – Feb 2024<span class="dur"></span></span>
-                        </div>
-                        <p>An engineering education startup I ran during university. I designed and delivered hands-on courses where students learned by building and testing things, not just reading about them.</p>
-                        <div class="big-metric"><div class="n" data-count="500" data-suffix="+">500+</div><span>students trained in hands-on engineering</span></div>
-                        <div class="chips">
-                            <span class="chip"><i class="fas fa-wind" aria-hidden="true"></i>Aerodynamics</span>
-                            <span class="chip"><i class="fas fa-sliders" aria-hidden="true"></i>Control systems</span>
-                            <span class="chip"><i class="fas fa-gear" aria-hidden="true"></i>Mechanical design</span>
-                            <span class="chip"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>Prototyping</span>
+        <!-- Timeline -->
+        <section class="section" id="timeline" aria-labelledby="tl-title">
+            <div class="section-head reveal">
+                <h2 class="section-title" id="tl-title">Career <span class="grad-text">Timeline</span></h2>
+                <div class="divider"></div>
+                <p class="section-note">From maintenance trainee to running a bus production line, most recent first.</p>
+            </div>
+
+            <div class="timeline">
+
+                <!-- Master Motor -->
+                <article class="tl-item current reveal" id="master-motor">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <div class="tl-meta">
+                        <span class="when" data-start="2025-03-10">Mar 2025 – Present<span class="dur"></span></span>
+                        <h3>Trainee → Assistant Manager</h3>
+                        <div class="co">Master Motor Corporation (Pvt.) Ltd.</div>
+                        <div class="where"><i class="fas fa-location-dot" aria-hidden="true"></i>Karachi, Pakistan</div>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-img"><img src="https://images.unsplash.com/photo-1639246473723-5d6946d45878?auto=format&fit=crop&w=800&q=70" alt="Vehicle production line" loading="lazy" decoding="async"><span class="badge live">Current role</span><div class="org"><i class="fas fa-bus" aria-hidden="true"></i><strong>Automotive manufacturing · Bus production</strong></div></div>
+                        <div class="tl-body">
+                            <div class="role">
+                                <div class="role-head"><h4>Assistant Manager – Production</h4><span class="rdate">Mar 2026 – Present</span></div>
+                                <div class="metrics">
+                                    <span class="metric">Output <b>32 → 60</b>/month</span>
+                                    <span class="metric">Cycle time <b>145% → 105%</b> of takt</span>
+                                    <span class="metric">Defects <b>18 → 2</b></span>
+                                </div>
+                                <ul class="bullets">
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Nearly doubled monthly bus output while growing manpower by only 35%.</span></li>
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Led the 9 m bus model introduction: cycle time from 145% to 105% of takt, defects from 18 to 2, ramp-up done in 11 weeks against a 12-week target.</span></li>
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Co-leading the plant's AI and digital manufacturing work: production MES, smart air monitoring and automated weld quality detection.</span></li>
+                                </ul>
+                            </div>
+                            <span class="promo"><i class="fas fa-arrow-up" aria-hidden="true"></i> Promoted after one year</span>
+                            <div class="role">
+                                <div class="role-head"><h4>Trainee Engineer – Production</h4><span class="rdate">Mar 2025 – Mar 2026 · Bus Assembly Shop</span></div>
+                                <ul class="bullets">
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Cut defects per unit by 70% in two weeks using Kaizen, 5S and root-cause analysis.</span></li>
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Ran 30+ production audits and supported 20+ improvement initiatives, including time-and-motion studies and CAD design work.</span></li>
+                                    <!-- From the old page, not on the master CV: keep or delete -->
+                                    <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Turned 20% of production scrap into 30+ canteen tables, cutting waste-disposal costs by 15%.</span></li>
+                                </ul>
+                            </div>
+                            <div class="tl-foot">
+                                <span class="lbl">Projects</span>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/projects#production-mes">Production MES <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/projects#smart-air-monitoring">Smart Air Monitoring <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/projects#weld-quality-detection">Weld Quality Detection <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                            </div>
                         </div>
                     </div>
                 </article>
 
-                <article class="venture reveal" id="tutoring">
-                    <div class="v-img"><img src="https://images.unsplash.com/photo-1758685733907-42e9651721f5?auto=format&fit=crop&w=800&q=70" alt="Teacher helping a student with maths homework" loading="lazy" decoding="async"><span class="tag-top live">Ongoing</span><div class="v-name"><i class="fas fa-chalkboard-user" aria-hidden="true"></i><strong>O-Levels Tutoring &amp; Mentoring</strong></div></div>
-                    <div class="v-body">
-                        <div class="role-line">
-                            <h3>Tutor &amp; Academic Mentor</h3>
-                            <span class="when" data-start="2016-09-05">Sep 2016 – Present<span class="dur"></span></span>
+                <!-- NED research -->
+                <article class="tl-item current reveal" id="ned-research">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <div class="tl-meta">
+                        <span class="when" data-start="2026-10-25">Oct 2026 – Present<span class="dur"></span></span>
+                        <h3>Independent Research Collaborator</h3>
+                        <div class="co">NED University of Engineering &amp; Technology</div>
+                        <div class="where"><i class="fas fa-location-dot" aria-hidden="true"></i>Karachi, Pakistan · Part-time</div>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-img"><img src="https://images.unsplash.com/photo-1767958465025-75c050ab10c4?auto=format&fit=crop&w=800&q=70" alt="Virtual reality headset" loading="lazy" decoding="async"><span class="badge live">Ongoing</span><div class="org"><i class="fas fa-flask" aria-hidden="true"></i><strong>Industrial &amp; Manufacturing Engineering Dept</strong></div></div>
+                        <div class="tl-body">
+                            <ul class="bullets">
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Smart manufacturing research with Dr Muhammad Wasif, done alongside my job at Master Motor.</span></li>
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Building a Unity-based VR/AR digital shadow of an automotive assembly line on Meta Quest 3S.</span></li>
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Using it for layout visualisation, workflow analysis and operator training.</span></li>
+                            </ul>
+                            <div class="tl-foot">
+                                <span class="lbl">More</span>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/projects#vr-digital-shadow">VR Digital Shadow <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/researches">Research &amp; Publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                            </div>
                         </div>
-                        <p>I've tutored O-Level students in Maths, Chemistry and Physics since 2016. On weekends, I teach students from financially disadvantaged families for free, because good tuition shouldn't depend on what a family can pay.</p>
-                        <div class="big-metric"><div class="n">Free</div><span>weekend classes for students who can't afford tuition</span></div>
-                        <div class="chips">
-                            <span class="chip"><i class="fas fa-square-root-variable" aria-hidden="true"></i>Mathematics</span>
-                            <span class="chip"><i class="fas fa-flask" aria-hidden="true"></i>Chemistry</span>
-                            <span class="chip"><i class="fas fa-atom" aria-hidden="true"></i>Physics</span>
+                    </div>
+                </article>
+
+                <!-- Tristar -->
+                <article class="tl-item reveal" id="tristar">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <div class="tl-meta">
+                        <span class="when" data-start="2024-12-02" data-end="2025-03-08">Dec 2024 – Mar 2025<span class="dur"></span></span>
+                        <h3>Management Trainee Officer – Maintenance</h3>
+                        <div class="co">Tristar Transport (Pvt.) Ltd.</div>
+                        <div class="where"><i class="fas fa-location-dot" aria-hidden="true"></i>Karachi, Pakistan</div>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-img"><img src="https://images.unsplash.com/photo-1756888218421-04abcc40ffe6?auto=format&fit=crop&w=800&q=70" alt="Heavy-duty trucks parked in a yard" loading="lazy" decoding="async"><div class="org"><i class="fas fa-truck" aria-hidden="true"></i><strong>Logistics &amp; fleet operations</strong></div></div>
+                        <div class="tl-body">
+                            <div class="metrics">
+                                <span class="metric"><b>80+</b> vehicle fleet</span>
+                                <span class="metric">Repairs <b>~2 days</b> faster</span>
+                            </div>
+                            <ul class="bullets">
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Ran preventive maintenance for a fleet of 80+ vehicles.</span></li>
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Cut average repair turnaround by about two days by developing vendors and tightening their workflow.</span></li>
+                                <!-- From the old page, not on the master CV: keep or delete -->
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Set up closed-loop lubricant recycling, saving 2,500+ litres of oil a year.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SM Denim -->
+                <article class="tl-item reveal" id="sm-denim">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <div class="tl-meta">
+                        <span class="when" data-start="2024-06-03" data-end="2024-11-30">Jun 2024 – Nov 2024<span class="dur"></span></span>
+                        <h3>Management Trainee Officer – Maintenance</h3>
+                        <div class="co">S.M. Denim Mills</div>
+                        <div class="where"><i class="fas fa-location-dot" aria-hidden="true"></i>Karachi, Pakistan</div>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-img"><img src="https://images.unsplash.com/photo-1770910278198-eed8b040554b?auto=format&fit=crop&w=800&q=70" alt="Spare parts store" loading="lazy" decoding="async"><span class="badge">First industry role</span><div class="org"><i class="fas fa-industry" aria-hidden="true"></i><strong>Textile manufacturing</strong></div></div>
+                        <div class="tl-body">
+                            <div class="metrics">
+                                <span class="metric">Led a <b>25-member</b> team</span>
+                                <span class="metric">Downtime <b>−15%</b></span>
+                            </div>
+                            <ul class="bullets">
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Analysed a plant shutdown and traced lost time back to how spare parts were stored and found.</span></li>
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Led a 25-member team to build a structured, automated spare-parts system, which cut downtime by 15%.</span></li>
+                                <!-- From the old page, not on the master CV: keep or delete -->
+                                <li><i class="fas fa-circle-check" aria-hidden="true"></i><span>Standardised maintenance protocols, halving repair and procurement errors.</span></li>
+                            </ul>
+                            <div class="tl-foot">
+                                <span class="lbl">Project</span>
+                                <a class="link-chip" href="https://areebrizwan.com/portfolio/projects#spare-parts-system">Spare-Parts System <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                            </div>
                         </div>
                     </div>
                 </article>
@@ -512,36 +563,93 @@
             </div>
         </section>
 
-        <!-- Journey -->
-        <section class="section" aria-labelledby="j-title">
+        <!-- Skills & recognition -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
             <div class="section-head reveal">
-                <p class="kicker">The path so far</p>
-                <h2 class="section-title" id="j-title">Ten Years of <span class="grad-text">Starting Things</span></h2>
+                <h2 class="section-title" id="skills-title">Skills &amp; <span class="grad-text">Expertise</span></h2>
+                <div class="divider"></div>
+                <p class="section-note">What I use on the job, across production, maintenance, quality and digital tools.</p>
             </div>
-            <ol class="journey reveal">
-                <li><div class="yr">2016</div><strong>Started tutoring</strong><span>O-Level Maths, Chemistry and Physics, plus free weekend classes.</span></li>
-                <li><div class="yr">2022</div><strong>Founded The AeroTechLAB</strong><span>Hands-on engineering courses during university.</span></li>
-                <li><div class="yr">2024</div><strong>500+ students trained</strong><span>Wrapped up The AeroTechLAB and moved into industry.</span></li>
-                <li class="now"><div class="yr">2026</div><strong>Launched ZaikaView</strong><span>3D and AR menus for cafés, built alongside my production job.</span></li>
-            </ol>
+            <div class="skills-wrap">
+                <div class="panel reveal">
+                    <div class="tabs" role="tablist" aria-label="Skill categories">
+                        <button type="button" class="tab" role="tab" id="t-production" aria-controls="p-production" aria-selected="true">Production</button>
+                        <button type="button" class="tab" role="tab" id="t-maintenance" aria-controls="p-maintenance" aria-selected="false" tabindex="-1">Maintenance</button>
+                        <button type="button" class="tab" role="tab" id="t-quality" aria-controls="p-quality" aria-selected="false" tabindex="-1">Quality</button>
+                        <button type="button" class="tab" role="tab" id="t-digital" aria-controls="p-digital" aria-selected="false" tabindex="-1">Digital &amp; Automation</button>
+                        <button type="button" class="tab" role="tab" id="t-software" aria-controls="p-software" aria-selected="false" tabindex="-1">Software</button>
+                    </div>
+                    <div class="skill-grid" role="tabpanel" id="p-production" aria-labelledby="t-production">
+                        <div class="skill"><i class="fas fa-scale-balanced" aria-hidden="true"></i>Line balancing</div>
+                        <div class="skill"><i class="fas fa-stopwatch" aria-hidden="true"></i>Takt &amp; cycle-time analysis</div>
+                        <div class="skill"><i class="fas fa-layer-group" aria-hidden="true"></i>Lean manufacturing</div>
+                        <div class="skill"><i class="fas fa-arrows-rotate" aria-hidden="true"></i>Kaizen &amp; 5S</div>
+                        <div class="skill"><i class="fas fa-person-walking" aria-hidden="true"></i>Time-and-motion studies</div>
+                        <div class="skill"><i class="fas fa-rocket" aria-hidden="true"></i>New model ramp-up</div>
+                    </div>
+                    <div class="skill-grid" role="tabpanel" id="p-maintenance" aria-labelledby="t-maintenance" hidden>
+                        <div class="skill"><i class="fas fa-calendar-check" aria-hidden="true"></i>Preventive maintenance</div>
+                        <div class="skill"><i class="fas fa-chart-line" aria-hidden="true"></i>Predictive maintenance</div>
+                        <div class="skill"><i class="fas fa-truck" aria-hidden="true"></i>Fleet maintenance</div>
+                        <div class="skill"><i class="fas fa-boxes-stacked" aria-hidden="true"></i>Spare-parts systems</div>
+                        <div class="skill"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i>Downtime analysis</div>
+                        <div class="skill"><i class="fas fa-handshake" aria-hidden="true"></i>Vendor development</div>
+                    </div>
+                    <div class="skill-grid" role="tabpanel" id="p-quality" aria-labelledby="t-quality" hidden>
+                        <div class="skill"><i class="fas fa-magnifying-glass" aria-hidden="true"></i>Root-cause analysis</div>
+                        <div class="skill"><i class="fas fa-clipboard-check" aria-hidden="true"></i>Production audits</div>
+                        <div class="skill"><i class="fas fa-certificate" aria-hidden="true"></i>ISO 9001:2015 auditing</div>
+                        <div class="skill"><i class="fas fa-chart-simple" aria-hidden="true"></i>Lean Six Sigma</div>
+                        <div class="skill"><i class="fas fa-eye" aria-hidden="true"></i>Vision-based QC</div>
+                        <div class="skill"><i class="fas fa-list-check" aria-hidden="true"></i>Process standardisation</div>
+                    </div>
+                    <div class="skill-grid" role="tabpanel" id="p-digital" aria-labelledby="t-digital" hidden>
+                        <div class="skill"><i class="fas fa-display" aria-hidden="true"></i>MES</div>
+                        <div class="skill"><i class="fas fa-eye" aria-hidden="true"></i>Computer vision</div>
+                        <div class="skill"><i class="fas fa-wifi" aria-hidden="true"></i>IIoT</div>
+                        <div class="skill"><i class="fas fa-vr-cardboard" aria-hidden="true"></i>Digital twins &amp; shadows</div>
+                        <div class="skill"><i class="fas fa-industry" aria-hidden="true"></i>Industry 4.0</div>
+                        <div class="skill"><i class="fas fa-chart-pie" aria-hidden="true"></i>Power BI</div>
+                    </div>
+                    <div class="skill-grid" role="tabpanel" id="p-software" aria-labelledby="t-software" hidden>
+                        <div class="skill"><i class="fas fa-cube" aria-hidden="true"></i>SOLIDWORKS</div>
+                        <div class="skill"><i class="fas fa-compass-drafting" aria-hidden="true"></i>AutoCAD</div>
+                        <div class="skill"><i class="fas fa-wave-square" aria-hidden="true"></i>Ansys</div>
+                        <div class="skill"><i class="fas fa-square-root-variable" aria-hidden="true"></i>MATLAB / Simulink</div>
+                        <div class="skill"><i class="fas fa-gamepad" aria-hidden="true"></i>Unity</div>
+                        <div class="skill"><i class="fas fa-microchip" aria-hidden="true"></i>Jetson Nano · Arduino</div>
+                        <div class="skill"><i class="fas fa-code" aria-hidden="true"></i>C++</div>
+                        <div class="skill"><i class="fas fa-diagram-project" aria-hidden="true"></i>Primavera P6</div>
+                        <div class="skill"><i class="fas fa-chart-area" aria-hidden="true"></i>Minitab</div>
+                    </div>
+                </div>
+                <div class="panel dark reveal">
+                    <h3>Recognition</h3>
+                    <div class="award">
+                        <i class="fas fa-trophy" aria-hidden="true"></i>
+                        <div><strong>Star Performer Award</strong><span>Master Motor · May 2026. For delivering two major projects and 20+ continuous-improvement initiatives.</span></div>
+                    </div>
+                    <div class="award">
+                        <i class="fas fa-arrow-trend-up" aria-hidden="true"></i>
+                        <div><strong>Trainee → Assistant Manager</strong><span>Promoted at Master Motor after one year.</span></div>
+                    </div>
+                    <div class="award">
+                        <i class="fas fa-certificate" aria-hidden="true"></i>
+                        <div><strong>Lean Six Sigma Green Belt · ISO 9001:2015 Lead Auditor</strong><span>Plus Google Project Management and manufacturing specialisations.</span>
+                        <a class="link-chip" href="https://areebrizwan.com/Certifications">All certifications <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- CTA -->
-        <section class="cta-grid">
-            <div class="cta cta-aqua reveal">
-                <i class="fas fa-cube big" aria-hidden="true"></i>
-                <h2>Run a café or restaurant?</h2>
-                <p>Let guests see your dishes on their table before they order. Start with a free two-week pilot of two signature dishes.</p>
-                <div class="btn-row"><a href="https://zaikaview.vercel.app/#contact" target="_blank" rel="noopener" class="btn"><i class="fas fa-paper-plane" aria-hidden="true"></i> Get a Free Pilot</a></div>
-            </div>
-            <div class="cta cta-green reveal">
-                <i class="fas fa-handshake big" aria-hidden="true"></i>
-                <h2>Open to collaboration</h2>
-                <p>Interested in engineering education, workshops or a new venture? I'm always happy to talk.</p>
-                <div class="btn-row">
-                    <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-linkedin-in" aria-hidden="true"></i> Connect</a>
-                    <a href="https://areebrizwan.com/portfolio/professionalexperience" class="btn btn-ghost"><i class="fas fa-briefcase" aria-hidden="true"></i> Professional Experience</a>
-                </div>
+        <section class="cta-band reveal">
+            <h2>Let's build better factories</h2>
+            <p>Open to conversations about manufacturing, industrial automation and digital factory projects.</p>
+            <div class="btn-row">
+                <a href="https://areebrizwan.com/portfolio/projects" class="btn btn-em"><i class="fas fa-gears" aria-hidden="true"></i> View Projects</a>
+                <a href="https://www.linkedin.com/in/areebrizwan" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-linkedin-in" aria-hidden="true"></i> Connect</a>
+                <a href="https://areebrizwan.com/contact" class="btn btn-dark"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a>
             </div>
         </section>
     </main>
@@ -570,7 +678,7 @@
         var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var hasIO = 'IntersectionObserver' in window;
 
-        /* ---------- Durations (keep "Present" roles current) ---------- */
+        /* ---------- Role durations (keeps "Present" roles current) ---------- */
         function months(a, b) {
             var m = (b.getFullYear() - a.getFullYear()) * 12 + (b.getMonth() - a.getMonth());
             var d = b.getDate() - a.getDate();
@@ -589,12 +697,6 @@
             if (isNaN(s) || e < s) return;
             el.querySelector('.dur').textContent = ' · ' + label(months(s, e));
         });
-        /* years-of-tutoring stat stays current too */
-        Array.prototype.forEach.call(document.querySelectorAll('[data-years-since]'), function (el) {
-            var s = new Date(el.dataset.yearsSince + 'T00:00:00');
-            var y = Math.floor(months(s, new Date()) / 12);
-            if (y > 0) { el.dataset.count = y; el.textContent = y + (el.dataset.suffix || ''); }
-        });
 
         /* ---------- Reveal on scroll ---------- */
         var reveals = document.querySelectorAll('.reveal');
@@ -607,9 +709,9 @@
             Array.prototype.forEach.call(reveals, function (el) { el.classList.add('in'); });
         }
 
-        /* ---------- Count-up numbers ---------- */
+        /* ---------- Count-up stats ---------- */
         function countUp(el) {
-            var end = parseFloat(el.dataset.count), suffix = el.dataset.suffix || '', t0 = null, dur = 1500;
+            var end = parseFloat(el.dataset.count), suffix = el.dataset.suffix || '', t0 = null, dur = 1600;
             function step(t) {
                 if (!t0) t0 = t;
                 var p = Math.min((t - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 4);
@@ -623,13 +725,34 @@
             var co = new IntersectionObserver(function (entries) {
                 entries.forEach(function (en) {
                     if (!en.isIntersecting) return;
-                    var i = Array.prototype.indexOf.call(document.querySelectorAll('[data-count]'), en.target);
-                    setTimeout(function () { countUp(en.target); }, (i % 4) * 120);
+                    Array.prototype.forEach.call(en.target.querySelectorAll('[data-count]'), function (el, i) {
+                        setTimeout(function () { countUp(el); }, i * 150);
+                    });
                     co.unobserve(en.target);
                 });
-            }, { threshold: 0.6 });
-            Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) { co.observe(el); });
+            }, { threshold: 0.4 });
+            co.observe(document.querySelector('.stats'));
         }
+
+        /* ---------- Skill tabs ---------- */
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+        function select(tab, focus) {
+            tabs.forEach(function (t) {
+                var on = t === tab;
+                t.setAttribute('aria-selected', String(on));
+                t.tabIndex = on ? 0 : -1;
+                document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+            });
+            if (focus) tab.focus();
+            tab.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+        }
+        tabs.forEach(function (t, i) {
+            t.addEventListener('click', function () { select(t); });
+            t.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowRight') { e.preventDefault(); select(tabs[(i + 1) % tabs.length], true); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
+            });
+        });
 
         /* ---------- Desktop dropdown ---------- */
         var pBtn = document.getElementById('portfolio-btn');
