@@ -165,44 +165,45 @@
         .jobs > *, .ventures > * { min-width: 0; }
         @media (min-width: 640px) { .jobs { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1280px) { .jobs { grid-template-columns: repeat(4, 1fr); gap: 32px; } }
-        .job { display: flex; flex-direction: column; text-align: center; background: #fff; border: 1px solid #f3f4f6; border-radius: 16px; padding: 20px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05); }
-        @media (min-width: 640px) { .job { padding: 24px; } }
-        .job img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; margin-bottom: 20px; border: 2px solid var(--border); background: #f3f4f6; transition: border-color 0.3s; }
+        .job { display: flex; flex-direction: column; text-align: center; background: #fff; border: 1px solid #f3f4f6; border-radius: 16px; padding: 14px 14px 20px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05); }
+        @media (min-width: 640px) { .job { padding: 16px 16px 22px; } }
+        .job img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 12px; margin-bottom: 16px; border: 2px solid var(--border); background: #fff; transition: border-color 0.3s; }
+        @media (min-width: 640px) and (max-width: 1279px) { .job img { aspect-ratio: 4 / 3; } }
         .job:hover img { border-color: rgba(76, 175, 80, 0.8); }
         .pill { align-self: center; display: inline-block; margin-bottom: 12px; padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; background: #f3f4f6; color: #4b5563; }
         .pill.now { background: rgba(76, 175, 80, 0.1); color: var(--brand); }
         .job h3 { font-size: clamp(1.1rem, 2.5vw, 1.25rem); font-weight: 700; color: #111827; margin-bottom: 4px; transition: color 0.3s; }
         .job:hover h3 { color: var(--brand); }
-        .job .co { font-size: 0.875rem; color: var(--muted); font-weight: 500; margin-bottom: 12px; }
-        .job .desc { font-size: 0.875rem; color: #4b5563; margin-bottom: 20px; flex-grow: 1; }
-        .more { align-self: center; font-size: 0.875rem; font-weight: 600; color: var(--brand); border-bottom: 1px solid rgba(76, 175, 80, 0.5); padding-bottom: 2px; }
+        .job .co { font-size: 0.875rem; color: var(--muted); font-weight: 500; margin-bottom: 14px; }
+                .more { margin-top: auto; align-self: center; font-size: 0.875rem; font-weight: 600; color: var(--brand); border-bottom: 1px solid rgba(76, 175, 80, 0.5); padding-bottom: 2px; }
 
         /* ---------- Entrepreneurial journey ---------- */
-        .ventures { max-width: 1152px; margin: 0 auto; display: grid; gap: 40px; }
+        .ventures { max-width: 1100px; margin: 0 auto; display: grid; gap: 36px; }
         .venture { display: flex; flex-direction: column; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.18); }
         @media (min-width: 1024px) { .venture { flex-direction: row; } .venture.rev { flex-direction: row-reverse; } .venture > * { width: 50%; } }
-        .v-text { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
-        @media (min-width: 640px) { .v-text { padding: 40px; } }
-        @media (min-width: 1024px) { .v-text { padding: 56px; } }
-        .v-tag { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+        .v-text { padding: 28px 24px; display: flex; flex-direction: column; justify-content: center; }
+        @media (min-width: 640px) { .v-text { padding: 44px 48px; } }
+        .v-tag { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; margin-bottom: 12px; }
         .badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 0.7rem; letter-spacing: 0.05em; }
         .badge.live { background: rgba(16, 185, 129, 0.12); color: #047857; }
         .badge.live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #10b981; }
         .badge.sold { background: #fef3c7; color: #92400e; }
-        .v-text h3 { font-size: clamp(1.9rem, 5vw, 2.25rem); font-weight: 800; color: #111827; margin-bottom: 16px; }
-        .v-text p { font-size: clamp(1rem, 2.5vw, 1.125rem); color: #374151; margin-bottom: 20px; line-height: 1.65; }
+        .v-text h3 { font-size: clamp(1.7rem, 4.5vw, 2.1rem); font-weight: 800; color: #111827; margin-bottom: 14px; }
+        .v-text p { font-size: clamp(1rem, 2.4vw, 1.08rem); color: #4b5563; margin-bottom: 24px; line-height: 1.7; }
         .v-text p.sub { font-size: clamp(0.875rem, 2.2vw, 1rem); color: var(--muted); margin-bottom: 24px; }
         .v-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
         .v-link { display: inline-flex; align-items: center; gap: 8px; color: var(--brand); font-weight: 600; }
         .v-link:hover { text-decoration: underline; }
-        .v-visual { position: relative; min-height: 220px; display: flex; align-items: center; justify-content: center; padding: 32px; color: #fff; text-align: center; overflow: hidden; }
-        @media (min-width: 640px) { .v-visual { min-height: 280px; } }
+        .v-visual { position: relative; min-height: 210px; display: flex; align-items: center; justify-content: center; padding: 24px; color: #fff; text-align: center; overflow: hidden; }
+        @media (min-width: 640px) { .v-visual { min-height: 270px; } }
         .v-visual.zaika { background: #0b1220; }
         .v-visual.zaika img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
         .v-visual.zaika::after { content: ''; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(6, 78, 59, 0.55), rgba(0, 0, 0, 0.7)); }
         .v-visual.aqua { background: linear-gradient(to bottom right, #0ea5e9, #0891b2, #1e40af); }
+        .v-visual.aqua img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .v-visual.aqua::after { content: ''; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(14, 165, 233, 0.55), rgba(30, 64, 175, 0.8)); }
         .v-visual .inner { position: relative; z-index: 1; }
-        .v-visual i { font-size: clamp(3.5rem, 10vw, 4.5rem); margin-bottom: 16px; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); }
+        .v-visual i { font-size: clamp(2.75rem, 8vw, 3.5rem); margin-bottom: 12px; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); }
         .v-visual .name { font-size: clamp(1.5rem, 4.5vw, 1.9rem); font-weight: 800; letter-spacing: 0.02em; }
         .v-visual .tagline { font-size: clamp(0.875rem, 2.2vw, 1rem); color: rgba(255, 255, 255, 0.85); margin-top: 4px; }
         .v-visual .stamp { position: absolute; z-index: 2; top: 16px; right: 16px; padding: 4px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.94); color: #92400e; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em; }
@@ -642,7 +643,7 @@
                     <p class="motto">Discipline. Integrity. Excellence.</p>
                     <h1>Portfolio.</h1>
                     <p class="role">Mechanical Engineer and Automation Specialist</p>
-                    <p class="about">I combine mechanical engineering and automation to solve industrial challenges, from leading production and process-improvement work at Master Motor to building ventures of my own: <b>ZaikaView</b> today, and before it <b>AquaMarca</b> (sold) and <b>The AeroTechLAB</b>.</p>
+                    <p class="about">I combine mechanical engineering and automation to solve industrial challenges, from leading production and process-improvement work at Master Motor to building ventures of my own: <b>ZaikaView</b> today, <b>AquaMarca</b> (sold) and <b>The AeroTechLAB</b>.</p>
                     <div class="intro-btns">
                         <a href="#projects" class="ibtn ibtn-solid">Explore My Work <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
                         <a href="https://areebrizwan.com/contact" class="ibtn ibtn-line">Get in Touch <i class="fas fa-envelope" aria-hidden="true"></i></a>
@@ -680,7 +681,6 @@
                         <span class="pill now">Mar 2026 – Present</span>
                         <h3>Assistant Manager – Production</h3>
                         <p class="co">Master Motor Corporation (Pvt.) Limited</p>
-                        <p class="desc">Scaled monthly bus output from 32 to 60 units and led the 9 m bus model introduction, cutting defects from 18 to 2.</p>
                         <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
                     <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
@@ -688,7 +688,6 @@
                         <span class="pill">Mar 2025 – Mar 2026</span>
                         <h3>Graduate Trainee Engineer – Production</h3>
                         <p class="co">Master Motor Corporation (Pvt.) Limited</p>
-                        <p class="desc">Reduced defects per unit by 70% in two weeks through Kaizen, 5S and root-cause analysis; ran 30+ production audits.</p>
                         <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
                     <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
@@ -696,7 +695,6 @@
                         <span class="pill">Dec 2024 – Mar 2025</span>
                         <h3>Management Trainee Officer – Heavy Vehicle Maintenance</h3>
                         <p class="co">Tristar Transport (Pvt.) Limited</p>
-                        <p class="desc">Ran preventive maintenance for an 80+ vehicle fleet and cut repair turnaround by about 2 days through vendor development.</p>
                         <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
                     <a href="https://areebrizwan.com/portfolio/professionalexperience" class="job card-lift">
@@ -704,7 +702,6 @@
                         <span class="pill">Jun 2024 – Nov 2024</span>
                         <h3>Management Trainee Officer – Maintenance</h3>
                         <p class="co">SM Denim Textile Mills</p>
-                        <p class="desc">Led a 25-member team to build a structured, automated spare-parts system after a shutdown analysis, cutting downtime by 15%.</p>
                         <span class="more">View Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                     </a>
                 </div>
@@ -721,8 +718,7 @@
                     <div class="v-text">
                         <span class="v-tag">Founder · Present <span class="badge live">Active</span></span>
                         <h3>ZaikaView</h3>
-                        <p>True-size 3D and AR menus for cafés and restaurants. Guests scan a QR code on their table, open the menu in their phone browser with no app, and place a dish on the table to see it before they order.</p>
-                        <p class="sub">I founded and run ZaikaView alongside my full-time engineering role: we scan a café's signature dishes, rebuild them in 3D at real-plate size, and put QR cards on every table.</p>
+                        <p>True-size 3D and AR menus for cafés and restaurants. Guests scan a QR code and see a dish on their table before they order.</p>
                         <div class="v-links">
                             <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#zaikaview" class="v-link">Read the ZaikaView Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                             <a href="https://zaikaview.vercel.app" target="_blank" rel="noopener" class="v-link">Visit Website <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
@@ -743,13 +739,13 @@
                     <div class="v-text">
                         <span class="v-tag">Founder · Jul 2026 <span class="badge sold">Sold</span></span>
                         <h3>AquaMarca</h3>
-                        <p>A bootstrapped B2B venture in Karachi that supplied customised, branded water bottles to restaurants, cafés, hotels and corporate offices, turning an everyday product into a brand touchpoint for every table and meeting room.</p>
-                        <p class="sub">I built the brand and its website from scratch, ran it alongside my engineering role, and later sold the business.</p>
+                        <p>A B2B venture supplying custom-branded water bottles to restaurants, cafés, hotels and offices in Karachi.</p>
                         <div class="v-links">
                             <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#aquamarca" class="v-link">Read the AquaMarca Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="v-visual aqua">
+                        <img src="https://images.unsplash.com/photo-1561041695-d2fadf9f318c?auto=format&fit=crop&w=800&q=70" alt="" loading="lazy" decoding="async">
                         <span class="stamp">SOLD</span>
                         <div class="inner">
                             <i class="fas fa-bottle-water" aria-hidden="true"></i>
@@ -764,8 +760,7 @@
                     <div class="v-text">
                         <span class="v-tag">My First Startup · Aug 2022 – Feb 2024</span>
                         <h3>The AeroTechLAB</h3>
-                        <p>An engineering-education startup that taught aerospace and mechanical engineering by having students build things. Using our own STEM RC-plane kits and workshops, I designed and delivered hands-on curricula in aerodynamics, control systems, mechanical design and prototyping for 500+ students.</p>
-                        <p class="sub">Running it end to end, from kit design and production to operations and teaching, taught me to lead multidisciplinary teams, turn engineering ideas into products people use, and make decisions with limited resources.</p>
+                        <p>An engineering-education startup that taught 500+ students aerodynamics, control systems and prototyping through hands-on RC-plane kits and workshops.</p>
                         <div class="v-links">
                             <a href="https://areebrizwan.com/portfolio/entrepreneurialexperience#aerotechlab" class="v-link">Read the Full Startup Story <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
